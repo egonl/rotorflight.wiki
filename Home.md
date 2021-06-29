@@ -14,6 +14,11 @@ using it for anything else than development purposes.
 Having said that, anybody willing to sacrifice the time and money is more than welcome to join the development effort!
 Please see [Contributing](https://github.com/rotorflight/rotorflight/wiki/Contributing) for details how to get started.
 
+# Current Status
+
+This Wiki is up-to-date with the latest firmware and configurator releases.
+
+**NOTE!** At the moment there are no releases. Development snapshots are available ad-hoc basis.
 
 
 
