@@ -19,7 +19,7 @@ Using the Configurator Firmware Flasher, click "Load Firmware (Local)" and selec
 Finally, click "Flash Firmware".
 
 
-## Using the Makefile in the firmware source package
+## Using _make_ with the firmware source package
 
 If you are developing the firmware, you can simply type "make dfu_flash" or "make dfu_erase_and_flash" on the command prompt in Linux.
 
