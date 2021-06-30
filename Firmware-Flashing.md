@@ -1,8 +1,6 @@
-There are multiple ways to flash the RotorFlight firmware into the flight controller.
+**Please see [Betaflight Wiki](https://github.com/betaflight/betaflight/wiki/Installing-Betaflight) for detailed instructions!**
 
-Betaflight [Wiki](https://github.com/betaflight/betaflight/wiki/Installing-Betaflight) explains the flashing process in detail.
-
-Below, the most common methods are listed shortly.
+A quick reference of the most commonly used methods can be found below.
 
 ## Using RotorFlight Configurator
 
