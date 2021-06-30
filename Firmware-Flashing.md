@@ -15,7 +15,7 @@ The easiest option is to use Configurator Firmware Flasher to select, download, 
 
 First, download a firmware [release](https://github.com/rotorflight/rotorflight-firmware/releases) or a firmware [snapshot](https://github.com/rotorflight/rotorflight-firmware/actions).
 
-Then, using the Configurator Firmware Flasher, click "Load Firmware (Local)" and select the previously downloaded firmware file.
+Using the Configurator Firmware Flasher, click "Load Firmware (Local)" and select the previously downloaded firmware file.
 Finally, click "Flash Firmware".
 
 
