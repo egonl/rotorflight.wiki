@@ -2,7 +2,10 @@
 
 The purpose of the mixer is to convert flight controls (roll,pitch,yaw,collective,throttle) into servo/motor commands.
 
-For simplicity, use one of the default mixers:
+The `mixer rule` settings define how the inputs are added together to form the outputs.
+
+The `mixer input` settings define the limits and scaling factors for the control inputs, for matching the mechanical head setup.
+
 
 ## 120deg 3-servo swash
 
@@ -24,6 +27,17 @@ For simplicity, use one of the default mixers:
 
 
 
+## Mixer inputs
 
+During the head setup, these values MUST BE adjusted to match the physical head setup.
 
+Example:
+
+    # input     IN   MIN   MAX  RATE
+    #--------------------------------
+    mixer input SR -1000  1000   800
+    mixer input SP -1000  1000   800
+    mixer input SC -1000  1000   900
+    mixer input SY -1000  1000   800
+    mixer input ST     0  1000  1000
 
