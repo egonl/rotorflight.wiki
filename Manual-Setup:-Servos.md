@@ -1,5 +1,7 @@
 # THIS IS A SKELETON WIKI PAGE - IT SHOULD BE REWRITTEN ASAP
 
+The purpose of the servo configuration is to convert the "commanded servo angle" into servo PWM signal.
+
 Read the command reference for `servo` command.
 
 - If possible, do initial setup before installing servos to the frame
