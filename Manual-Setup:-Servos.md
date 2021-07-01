@@ -12,15 +12,23 @@ Read the command reference for `servo` command.
 
 - Check that servos are connected correctly (movement & correct ports)
 
-    Set servo position to +50%: `servo override 1 500`
+    Set servo #1 position to +50%: `servo override 1 500`
 
-    Set servo potision to -50%: `servo override 1 -500`
+    Set servo #1 position to -50%: `servo override 1 -500`
 
 - Adjust trim to center the arms
 
     Force all servos to center: `servo override 0`
 
-    Adjust trim: `servo trim 1 -10`
+    Adjust servo #1 trim: `servo trim 1 -10`
+
+- OPTIONAL: Check correct scale, 100% should give 60deg deflection
+
+    Set servo #1 to 100%: `servo override 1 1000`
+
+    Measure deflection - adjust multiplier if needed:
+
+    Set multiplier to 490: `servo 1 1000 2000 1500 -10 490 0`
 
 - Install servos to the frame
 
@@ -34,5 +42,6 @@ Read the command reference for `servo` command.
 
     Set upper limit to 1900: `servo 1 1000 1900 1500 -10 500 0`
 
-- Save new settings
+- Servo limits are for avoiding mechanical issues! DO NOT use servo limits for adjusting maximum roll/pitch/collective.
 
+- Save new settings
