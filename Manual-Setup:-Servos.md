@@ -38,11 +38,13 @@ Read the command reference for `servo` command.
 
     Set servo position to +50%: `servo override 1 500`
 
-    Reverse servl #1: `servo 1 1000 2000 1500 -10 -490 0`
+    Reverse servo #1: `servo 1 1000 2000 1500 -10 -490 0`
 
 - Check free movement range - adjust limits
 
     Set high limit to 1900: `servo 1 1000 1900 1500 -10 -490 0`
+
+    Set low limit to 1100: `servo 1 1100 1900 1500 -10 -490 0`
 
 - Servo limits are for avoiding mechanical issues! DO NOT use servo limits for adjusting maximum roll/pitch/collective.
 
