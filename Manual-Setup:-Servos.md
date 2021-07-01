@@ -2,11 +2,13 @@
 
 Read the command reference for `servo` command.
 
-- Configure the initial values for each servo type: 1520us or 760us.
+- If possible, do initial setup before installing servos to the frame
 
-    Example: `servo 1 1000 2000 1500 0 500 0`
+- Configure initial values for each servo type: 1520us or 760us.
 
-    Example: `servo 1 500 1000 750 0 250 0`
+    Servo #1 is 1520us cyclis servo: `servo 1 1000 2000 1500 0 500 0`
+
+    Servo #4 is 760us tail servo: `servo 4 500 1000 750 0 250 0`
 
 - Attach servo arms
 
@@ -20,7 +22,7 @@ Read the command reference for `servo` command.
 
     Force all servos to center: `servo override 0`
 
-    Adjust servo #1 trim: `servo trim 1 -10`
+    Adjust servo #1 trim to -10: `servo 1 1000 2000 1500 -10 500 0`
 
 - OPTIONAL: Check correct scale, 100% should give 60deg deflection
 
@@ -36,11 +38,11 @@ Read the command reference for `servo` command.
 
     Set servo position to +50%: `servo override 1 500`
 
-    Reverse servo #1: `servo reverse 1`
+    Reverse servl #1: `servo 1 1000 2000 1500 -10 -490 0`
 
 - Check free movement range - adjust limits
 
-    Set upper limit to 1900: `servo 1 1000 1900 1500 -10 500 0`
+    Set high limit to 1900: `servo 1 1000 1900 1500 -10 -490 0`
 
 - Servo limits are for avoiding mechanical issues! DO NOT use servo limits for adjusting maximum roll/pitch/collective.
 
