@@ -6,8 +6,9 @@ The `mixer rule` settings define how the inputs are added together to form the o
 
 The `mixer input` settings define the limits and scaling factors for the control inputs, for matching the mechanical head setup.
 
+## Mixers for different swashplate types
 
-## 120deg 3-servo swash
+### 120deg 3-servo swash
 
     # rules    i  OP SRC DST WEIGHT OFFSET MODES
     #--------------------------------------------
@@ -23,13 +24,13 @@ The `mixer input` settings define the limits and scaling factors for the control
     mixer rule 9 set  ST  M1  1000    0
 
 
-## 140deg 3-servo swash
+### 140deg 3-servo swash
 
 
 
 ## Mixer inputs
 
-During the head setup, these values MUST BE adjusted to match the physical head setup.
+These values MUST BE adjusted to match the physical head setup.
 
 Example:
 
