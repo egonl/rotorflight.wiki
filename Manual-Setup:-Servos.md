@@ -1,28 +1,38 @@
 # THIS IS A SKELETON WIKI PAGE - IT SHOULD BE REWRITTEN ASAP
 
-See the CLI reference page for full description of the commands used.
+Read the command reference for `servo` command.
 
-1.  Configure the servo type for each servo
+- Configure the initial values for each servo type: 1520us or 760us.
 
-    Example. For normal (1520us) servos, set
+    Example: `servo 1 1000 2000 1500 0 500 0`
 
-    `servo 1 1000 2000 1500 0 500 0`
+    Example: `servo 1 500 1000 750 0 250 0`
 
-    Example. For narrow band (760us) servos, set
+- Attach servo arms
 
-    `servo 1 500 1000 750 0 250 0`
+- Check that servos are connected correctly (movement & correct ports)
 
+    Set servo position to +50%: `servo override 1 500`
 
-2.  Check that the servos are connected correctly
+    Set servo potision to -50%: `servo override 1 -500`
 
-    Set the servo override for each servo separately, and observe that the right servo is moving!
+- Adjust trim to center the arms
 
-    Example. Override servo #1 to +50% (30deg).
+    Force all servos to center: `servo override 0`
 
-    `servo override 1 500`
+    Adjust trim: `servo trim 1 -10`
 
-    Example. Disable servo #1 override.
+- Install servos to the frame
 
-    `servo override 1 off`
+- Check correct direction - reverse if needed
 
+    Set servo position to +50%: `servo override 1 500`
+
+    Reverse servo #1: `servo reverse 1`
+
+- Check free movement range - adjust limits
+
+    Set upper limit to 1900: `servo 1 1000 1900 1500 -10 500 0`
+
+- Save new settings
 
