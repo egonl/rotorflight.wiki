@@ -2,7 +2,7 @@
 
 The purpose of the servo configuration is to convert the "commanded servo angle" into servo PWM signal.
 
-Read the command reference for `servo` command.
+Read the command reference for the `servo` command.
 
 - If possible, do initial setup before installing servos to the frame
 
