@@ -25,7 +25,6 @@ Example:
     mixer input SP -1000  1000   800
     mixer input SC -1000  1000   900
     mixer input SY -1000  1000   800
-    mixer input ST     0  1000  1000
 
 
 
@@ -47,7 +46,6 @@ With the correct scaling, the default mixer rules can be used for each swash pla
     mixer rule 6 add  SP  S2  -500    0
     mixer rule 7 add  SP  S3  -500    0
     mixer rule 8 set  SY  S4  1000    0
-    mixer rule 9 set  ST  M1  1000    0
 
 
 ### 140deg 3-servo swash
