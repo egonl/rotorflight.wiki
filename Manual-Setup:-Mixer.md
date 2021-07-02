@@ -4,9 +4,35 @@
 
 The `mixer rule` settings define how the inputs are added together to form the outputs.
 
-The `mixer input` settings define the limits and scaling factors for the control inputs, for matching the mechanical head setup.
+The `mixer input` settings define the limits and scaling factors for the control inputs.
+
+
+## Mixer inputs
+
+The _mixer input_ min/max are for setting the range for the flight controls.
+
+The _mixer input_ scale is for setting the scaling factors to match the mechanical head setup. 
+
+As every rotor head is different, different scaling values are needed for each setup. For example, when the FC requests 10deg collective, the scaling must be adjusted so that the blade angle actually is 10deg.
+
+The limits are for setting the maximum allowed roll/pitch/yaw/collective. THIS IS THE RIGHT PLACE to limit your maximums!
+
+Example:
+
+    # input     IN   MIN   MAX  SCALE
+    #--------------------------------
+    mixer input SR -1000  1000   800
+    mixer input SP -1000  1000   800
+    mixer input SC -1000  1000   900
+    mixer input SY -1000  1000   800
+    mixer input ST     0  1000  1000
+
+
 
 ## Mixers for different swashplate types
+
+With the correct scaling, the default mixer rules can be used for each swash plate type.
+
 
 ### 120deg 3-servo swash
 
@@ -27,18 +53,4 @@ The `mixer input` settings define the limits and scaling factors for the control
 ### 140deg 3-servo swash
 
 
-
-## Mixer inputs
-
-These values MUST BE adjusted to match the physical head setup.
-
-Example:
-
-    # input     IN   MIN   MAX  RATE
-    #--------------------------------
-    mixer input SR -1000  1000   800
-    mixer input SP -1000  1000   800
-    mixer input SC -1000  1000   900
-    mixer input SY -1000  1000   800
-    mixer input ST     0  1000  1000
 
