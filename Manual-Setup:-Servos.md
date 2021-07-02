@@ -2,7 +2,7 @@
 
 The purpose of the servo configuration is to convert the "commanded servo angle" into servo PWM signal.
 
-Read the command reference for the `servo` command.
+See `CLI commands` for further details about the commands used.
 
 - If possible, do initial setup before installing servos to the frame
 
@@ -48,6 +48,7 @@ Read the command reference for the `servo` command.
 
     Set low limit to 1100: `servo 1 1100 1900 1500 -10 -490 0`
 
-- Servo limits are for avoiding mechanical issues! DO NOT use servo limits for adjusting maximum roll/pitch/collective.
-
 - Save new settings
+
+**NOTE!** Servo limits are for avoiding mechanical issues! **DO NOT** use servo limits for adjusting maximum roll/pitch/collective.
+
