@@ -50,5 +50,7 @@ See `CLI commands` for further details about the commands used.
 
 - Save new settings
 
-**NOTE!** Servo limits are for avoiding mechanical issues! **DO NOT** use servo limits for adjusting maximum roll/pitch/collective.
+**NOTE!** Servo limits are for avoiding mechanical issues!
+
+**DO NOT** use servo limits for adjusting maximum roll/pitch/collective.
 
