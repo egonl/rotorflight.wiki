@@ -9,13 +9,13 @@ The `mixer input` settings define the limits and scaling factors for the control
 
 ## Mixer inputs
 
-The _mixer input_ min/max are for setting the range for the flight controls.
+The _mixer input_ min/max are for setting the range for the flight controls, i.e. maximum allowed roll/pitch/yaw/collective. 
+
+**NOTE!** THIS IS THE RIGHT PLACE to limit your controls!
 
 The _mixer input_ scale is for setting the scaling factors to match the mechanical head setup. 
 
 As every rotor head is different, different scaling values are needed for each setup. For example, when the FC requests 10deg collective, the scaling must be adjusted so that the blade angle actually is 10deg.
-
-The limits are for setting the maximum allowed roll/pitch/yaw/collective. THIS IS THE RIGHT PLACE to limit your maximums!
 
 Example:
 
