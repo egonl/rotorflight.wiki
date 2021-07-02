@@ -1,4 +1,4 @@
-# THIS IS A SKELETON WIKI PAGE - IT SHOULD BE REWRITTEN ASAP
+# THIS IS A SKELETON WIKI PAGE - IT IS WORK-IN-PROGRESS
 
 The purpose of the servo configuration is to convert the "commanded servo angle" into servo PWM signal.
 
