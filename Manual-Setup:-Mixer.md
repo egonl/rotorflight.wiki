@@ -1,4 +1,4 @@
-# THIS IS A SKELETON WIKI PAGE - IT SHOULD BE REWRITTEN ASAP
+# THIS IS A SKELETON WIKI PAGE - IT IS WORK-IN-PROGRESS
 
 The purpose of the mixer is to convert flight controls (roll,pitch,yaw,collective,throttle) into servo/motor commands.
 
