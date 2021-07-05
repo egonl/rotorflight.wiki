@@ -8,7 +8,7 @@ and some things are not even working yet. Sometimes bugs are creeping into the c
 
 > **ANYBODY INVOLVED MUST UNDERSTAND THAT CRASHING UNAVOIDABLE.**
 
-Maybe it's a bug, maybe it's misconfiguration - it happens.
+Maybe it's a bug, maybe it's a misconfiguration - it happens.
 
 If you are still interested, we are currently looking for people with:
 
