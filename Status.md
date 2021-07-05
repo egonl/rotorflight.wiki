@@ -4,7 +4,7 @@ Rotorflight is currently under development. It is available to a limited number 
 
 The rotorflight-firmware is well functional, and is flying nicely. A few minor issues are being worked at, as well as a few minor features.
 
-Currently focus is in testing and minor improvements.
+Current focus is in testing and minor improvements.
 
 
 ## Already working
