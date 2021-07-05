@@ -18,9 +18,11 @@ Please see [Contributing](https://github.com/rotorflight/rotorflight/wiki/Contri
 
 # Current Status
 
-This Wiki is up-to-date with the latest firmware and configurator releases.
-
 **NOTE!** At the moment there are no releases. Development snapshots are available ad-hoc basis.
+
+Right now the devs are working on improving the documentation (this Wiki), so that more people
+can get involved more easily. Stay tuned!
+
 
 
 
