@@ -2,9 +2,11 @@ Rotorflight is currently under development. It is available to a limited number 
 
 # Firmware
 
-The rotorflight-firmware is well functional, and is flying nicely. A few minor issues are being worked at, as well as a few minor features.
+The rotorflight-firmware is already functional, and is flying nicely. 
 
-Current focus is in testing and minor improvements.
+**Current focus is in testing and minor improvements.**
+
+A few minor issues are being worked at, as well as a few minor features.
 
 
 ## Already working
@@ -41,30 +43,30 @@ Current focus is in testing and minor improvements.
 * GPS return home
 * Smith predictor
 * EKF
+* Online vibration analysis
 
 
 # Configurator
 
-The rotorflight-configurator is currently working **ONLY** in CLI mode. The GUI is functional, but changing settings is still buggy. Some heli features are missing. Config-wizard is missing.
+The rotorflight-configurator is currently working **ONLY** in CLI mode. The GUI is functional, but changing settings is still buggy. Some features are missing.
 
 Currently setup **MUST be performed via the CLI.**
 
 ## Done
 
 * Rotorflight look&feel
-* Status tab
+* Status tab (new)
 * System tab (improved)
-* Configuration tab (refactored for helis)
+* Configuration tab (refactored)
 * Receiver tab (improvements)
 * Servos tab (rewritten)
-* Profiles tab (refactored for helis)
-* Rates tab (refactored for helis)
-* Gyro tab (refactored for helis)
+* Profiles tab (refactored)
+* Rates tab (refactored)
+* Gyro tab (refactored)
 * Beepers tab (split from config)
 
 ## Under development
 
-* FIX ALL BUGS!
 * Firmware online access
 * Motors tab
 * Governor
