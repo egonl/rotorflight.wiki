@@ -6,7 +6,7 @@ If you are interested in contributing to Rotorflight, please read on.
 Rotorflight is currently in beta-testing phase. Lots of things are still changing,
 and some things are not even working yet. Sometimes bugs are creeping into the code.
 
-> **ANYBODY INVOLVED MUST UNDERSTAND THAT CRASHING UNAVOIDABLE.**
+> **ANYBODY INVOLVED MUST UNDERSTAND THAT CRASHING IS UNAVOIDABLE.**
 
 Maybe it's a bug, maybe it's a misconfiguration - it happens.
 
