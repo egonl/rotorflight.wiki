@@ -2,11 +2,9 @@
 
 # Firmware
 
-The rotorflight-firmware is already functional, and is flying nicely. 
+The Rotorflight firmware is already functional, and is flying smoothly. 
 
-**Current focus is in testing and minor improvements.**
-
-A few minor issues are being worked at, as well as a few minor features.
+**Current focus is in testing and code/documentation improvements.**
 
 
 ## Already working
