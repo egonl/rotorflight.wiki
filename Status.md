@@ -1,7 +1,8 @@
 Rotorflight is currently under development. It is available to a limited number of beta-testers.
 
+# Firmware
 
-# Already working
+## Already working
 
 * PID controller for helicopter use
 * Generic mixer (swash mixing, custom mixing)
@@ -18,17 +19,18 @@ Rotorflight is currently under development. It is available to a limited number 
 * Many minor improvements
 
 
-# Under development
+## Under development
 
 * Rescue
 * Motor tail (ready, to be tested)
 * Governor/torque assisted tail
 * Separate CW/CCW tail gains
-* Configurator in general
 
 
-# For the future
+## For the future
 
+* FD-PID autotune
+* Governor autotune
 * Altitude & attitude hold
 * GPS hold
 * GPS return home
@@ -36,5 +38,38 @@ Rotorflight is currently under development. It is available to a limited number 
 * EKF
 
 
+# Configurator
 
+The rotorflight-configurator is currently fully working **ONLY** in CLI mode. The visual GUI is functional, but changing settings is still buggy. Some heli features are missing. Config-wizard is missing.
+
+Currently setup _MUST be performed via the CLI._
+
+## Done
+
+* Rotorflight look&feel
+* Status tab
+* System tab (improved)
+* Configuration tab (refactored for helis)
+* Receiver tab (improvements)
+* Servos tab (rewritten)
+* Profiles tab (refactored for helis)
+* Rates tab (refactored for helis)
+* Gyro tab (refactored for helis)
+* Beepers tab (split from config)
+
+## Under development
+
+* FIX ALL BUGS!
+* Firmware online access
+* Motors tab
+* Governor
+* Mixer
+* Heli settings
+
+
+## For the future
+
+* Setup WIZARD
+* New logging & sensors tab
+* Vibration analysis
 
