@@ -2,6 +2,11 @@ Rotorflight is currently under development. It is available to a limited number 
 
 # Firmware
 
+The rotorflight-firmware is well functional, and is flying nicely. A few minor issues are being worked at, as well as a few minor features.
+
+Currently focus is in testing and minor improvements.
+
+
 ## Already working
 
 * PID controller for helicopter use
