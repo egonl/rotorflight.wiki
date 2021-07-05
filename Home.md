@@ -1,3 +1,5 @@
+![Rotorflight Logo](https://github.com/rotorflight/rotorflight/blob/master/images/rotorflight.png?raw=true)
+
 # Welcome to the Rotorflight Wiki!
 
 RotorFlight is a flight control software suite for single rotor RC helicopters. 
