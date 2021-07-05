@@ -45,9 +45,9 @@ Current focus is in testing and minor improvements.
 
 # Configurator
 
-The rotorflight-configurator is currently fully working **ONLY** in CLI mode. The visual GUI is functional, but changing settings is still buggy. Some heli features are missing. Config-wizard is missing.
+The rotorflight-configurator is currently working **ONLY** in CLI mode. The GUI is functional, but changing settings is still buggy. Some heli features are missing. Config-wizard is missing.
 
-Currently setup _MUST be performed via the CLI._
+Currently setup **MUST be performed via the CLI.**
 
 ## Done
 
