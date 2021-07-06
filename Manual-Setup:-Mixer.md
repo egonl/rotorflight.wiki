@@ -6,6 +6,8 @@ The `mixer rule` settings define how the inputs are added together to form the o
 
 The `mixer input` settings define the limits and scaling factors for the control inputs.
 
+The `mixer override` command is used for setup and testing purposes. The values are not stored.
+
 
 ## Mixer inputs
 
