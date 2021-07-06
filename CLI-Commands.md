@@ -24,25 +24,26 @@ Without any parameters, it will print the current input settings.
 
 The mixer input channels are:
 
-> * SR - Stabilized Roll
-> * SP - Stabilized Pitch
-> * SY - Stabilized Yaw
-> * SC - Stabilized Collective
-> * ST - Stabilized Throttle
-> * CR - Commanded Roll
-> * CP - Commanded Pitch
-> * CY - Commanded Yaw
-> * CC - Commanded Collective
-> * CT - Commanded Throttle
-> * RR - Receiver Roll channel
-> * RP - Receiver Pitch channel
-> * RY - Receiver Yaw channel
-> * RC - Receiver Collective channel
-> * RT - Receiver Throttle channel
-> * AUX1 - Receiver AUX1 channel
-> * AUX2 - Receiver AUX2 channel
-> * AUX3 - Receiver AUX3 channel
-> * CH9..CH18 - Receiver channels 9..18
+> `-`  None  
+> `SR` Stabilized Roll  
+> `SP` Stabilized Pitch  
+> `SY` Stabilized Yaw  
+> `SC` Stabilized Collective  
+> `ST` Stabilized Throttle  
+> `CR` Commanded Roll  
+> `CP` Commanded Pitch  
+> `CY` Commanded Yaw  
+> `CC` Commanded Collective  
+> `CT` Commanded Throttle  
+> `RR` Receiver Roll channel  
+> `RP` Receiver Pitch channel  
+> `RY` Receiver Yaw channel  
+> `RC`  Receiver Collective channel  
+> `RT`  Receiver Throttle channel  
+> `AUX1` Receiver AUX1 channel  
+> `AUX2` Receiver AUX2 channel  
+> `AUX3` Receiver AUX3 channel  
+> `CH9`..`CH18` Receiver channels 9..18  
 
 ### `mixer input reset`
 
@@ -69,7 +70,20 @@ This command will remove all mixer rules.
 This command will configure the mixer rule at position `<index>`; with operation `<op>` being one of `add`,`set`,`mul`;
 using the input channel `<input>`; modifying the output channel `<output>`; using rate `<rate>` and offset `<offset>`.
 
-If `<modes>` is set, it is a string of flight mode letters where the rule is going to be active.
+If `<modes>` is set, it is a string of flight mode letters where the rule is active.
+
+The mixer output channels are:
+
+>    `-`   None  
+>    `M1`  Motor #1  
+>    `M2`  Motor #2  
+>    `M3`  Motor #3  
+>    `M4`  Motor #4  
+>    `S1`  Servo #1  
+>    `S2`  Servo #2  
+>    `S3`  Servo #3  
+>    `S4`  Servo #4  
+
 
 ### `mixer rule <index> del`
 
@@ -97,13 +111,16 @@ This command will remove overrides on all mixer input channels.
 
 This command will remove override on mixer input channel `<input>`.
 
-
+***
 
 ### `servo`
 
+
+***
+
 ### `motor`
 
-
+***
 
 # Deleted CLI Commands
 
