@@ -18,10 +18,10 @@ Please see [Contributing](https://github.com/rotorflight/rotorflight/wiki/Contri
 
 # Current Status
 
-**NOTE!** At the moment there are no releases. Development snapshots are available ad-hoc basis.
+**NOTE!** At the moment there are no releases. Development snapshots will be made available soon enough.
 
 Right now the devs are working on improving the documentation (this Wiki), so that more people
-can get involved more easily. Stay tuned!
+can get involved. Stay tuned!
 
 Please see [Status](https://github.com/rotorflight/rotorflight/wiki/Status) for details.
 
