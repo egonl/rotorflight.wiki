@@ -78,3 +78,21 @@ Currently setup **MUST be performed via the CLI.**
 * New logging & sensors tab
 * Vibration analysis
 
+
+# Blackbox Explorer
+
+Rotorflight-blackbox is fully functional. It's only missing a final touch on look&feel.
+
+## Done
+
+* Motor support (for helis)
+* Servo support (for helis)
+* Governor support
+* Minor fixes
+
+## Under development
+
+* Replace drone attitude indicator with a heli
+* Rotorflight look&feel
+* Minor fixes
+
