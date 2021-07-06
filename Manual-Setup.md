@@ -35,9 +35,11 @@
     * AUX channels / Modes
     * Gyro Filtering
     * RPM Filters
+    * RC Smoothing
     * Motors
     * Servos
     * Mixer
+    * Governor
     * PID Profiles
     * Rate Profiles
 
