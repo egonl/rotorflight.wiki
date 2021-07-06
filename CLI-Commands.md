@@ -97,11 +97,11 @@ This group of commands is used to override the mixer input channel to a constant
 
 Without any parameters, it will print the currently active overrides.
 
-Mixer overrides are not stored, they will reset at the next reboot.
+Mixer overrides are not stored, they will be reset at the next reboot.
 
 ### `mixer override <value>`
 
-This command will set override for all mixer inputs to value `<value>`.
+This command will set the override for all mixer inputs to the value `<value>`.
 
 Typically this is used for setting all channels to 0, although any value can be used.
 
@@ -111,7 +111,7 @@ This command will remove overrides on all mixer input channels.
 
 ### `mixer override <input> off`
 
-This command will remove override on mixer input channel `<input>`.
+This command will remove override on the mixer input channel `<input>`.
 
 ***
 
