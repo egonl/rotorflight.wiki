@@ -18,7 +18,7 @@
     * See [Firmware Flashing](https://github.com/rotorflight/rotorflight/wiki/Firmware-Flashing)
 
 4. Create a hardware config file
-    * Download the closest match from [Betaflight Unified Targets Repo](https://github.com/betaflight/unified-targets)
+    * Download the closest match from [Betaflight Unified Targets Repo](https://github.com/betaflight/unified-targets/tree/master/configs/default)
     * Modify the file to match your hardware, possibly remap some resources
     * Load the config with the CLI / Load From File
 
@@ -41,6 +41,11 @@
     * PID Profiles
     * Rate Profiles
 
+7. Optional: Create a configuration file
+    * Collect all config changes into an annotated configuration file
+    * Maintain the file throughout testing (possibly in git)
+    * It's easier to share your config when it's well maintained!
+
 7. Bench Test
     * Check all functions on the bench
     * Check correct gyro orientation
@@ -48,6 +53,7 @@
     * Check vibrations (blackbox log)
 
 8. Flight Test
+    * Test everything!
     * Rebuild after crashing...
 
 
