@@ -18,31 +18,31 @@ This command will reset the mixer, and delete all configurations, including inpu
 
 ### `mixer input`
 
-This group of commands is used for configuring the mixer input channels.
+This group of commands is used to configure the mixer input channels.
 
 Without any parameters, it will print the current input settings.
 
 The mixer input channels are:
 
-* SR - Stabilized Roll
-* SP - Stabilized Pitch
-* SY - Stabilized Yaw
-* SC - Stabilized Collective
-* ST - Stabilized Throttle
-* CR - Commanded Roll
-* CP - Commanded Pitch
-* CY - Commanded Yaw
-* CC - Commanded Collective
-* CT - Commanded Throttle
-* RR - Receiver Roll channel
-* RP - Receiver Pitch channel
-* RY - Receiver Yaw channel
-* RC - Receiver Collective channel
-* RT - Receiver Throttle channel
-* AUX1 - Receiver AUX1 channel
-* AUX2 - Receiver AUX2 channel
-* AUX3 - Receiver AUX3 channel
-* CH9..CH18 - Receiver channels 9..18
+> * SR - Stabilized Roll
+> * SP - Stabilized Pitch
+> * SY - Stabilized Yaw
+> * SC - Stabilized Collective
+> * ST - Stabilized Throttle
+> * CR - Commanded Roll
+> * CP - Commanded Pitch
+> * CY - Commanded Yaw
+> * CC - Commanded Collective
+> * CT - Commanded Throttle
+> * RR - Receiver Roll channel
+> * RP - Receiver Pitch channel
+> * RY - Receiver Yaw channel
+> * RC - Receiver Collective channel
+> * RT - Receiver Throttle channel
+> * AUX1 - Receiver AUX1 channel
+> * AUX2 - Receiver AUX2 channel
+> * AUX3 - Receiver AUX3 channel
+> * CH9..CH18 - Receiver channels 9..18
 
 ### `mixer input reset`
 
@@ -52,24 +52,50 @@ This command will delete all mixer input settings.
 
 This command will set the minimum `<min>`, the maximum `<max>`, and the scaling `<scale>` for the input channel `<ch>`.
 
+Please see [Manual Setup: Mixer](https://github.com/rotorflight/rotorflight/wiki/Manual-Setup:-Mixer) for details.
 
 ### `mixer rule`
 
+This group of commands is used to configure the mixer rules.
+
+Without any parameters, it will print the currently configured mixer rules.
+
 ### `mixer rule reset`
 
-### `mixer rule <index> [set|add|mul] <input> <output> <rate> <offset>`
+This command will remove all mixer rules.
+
+### `mixer rule <index> <op> <input> <output> <rate> <offset> <modes>`
+
+This command will configure the mixer rule at position `<index>`; with operation `<op>` being one of `add`,`set`,`mul`;
+using the input channel `<input>`; modifying the output channel `<output>`; using rate `<rate>` and offset `<offset>`.
+
+If `<modes>` is set, it is a string of flight mode letters where the rule is going to be active.
 
 ### `mixer rule <index> del`
 
+This command will delete the mixer rule at position `<index>`.
 
 ### `mixer override`
 
+This group of commands is used to override the mixer input channel to a constant value.
+
+Without any parameters, it will print the currently active overrides.
+
+Mixer overrides are not stored, they will reset at the next reboot.
+
 ### `mixer override <value>`
+
+This command will set override for all mixer inputs to value `<value>`.
+
+Typically this is used for setting all channels to 0, although any value can be used.
 
 ### `mixer override off`
 
+This command will remove overrides on all mixer input channels.
+
 ### `mixer override <input> off`
 
+This command will remove override on mixer input channel `<input>`.
 
 
 
