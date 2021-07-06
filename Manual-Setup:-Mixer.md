@@ -60,6 +60,9 @@ For calibrating the mixer scaling, please follow the steps below.
 
 7. Save / store new settings
 
+**NOTE!** Yaw axis is rather difficult to measure, so a best guess is usually enough. It's
+not necessary to get it spot on, unlike the other axis.
+
 
 ## Mixers for different swashplate types
 
