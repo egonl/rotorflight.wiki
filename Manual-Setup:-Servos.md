@@ -8,9 +8,9 @@ See `CLI commands` for further details about the commands used.
 
 - Configure initial values for each servo type: 1520us or 760us.
 
-    Servo #1 is 1520us cyclis servo: `servo 1 1000 2000 1500 0 500 0`
+    Servo #1 is 1520us cyclis servo: `servo 1 1520 -500 500 500 0 0`
 
-    Servo #4 is 760us tail servo: `servo 4 500 1000 750 0 250 0`
+    Servo #4 is 760us tail servo: `servo 4 760 -250 250 250 0 0`
 
 - Attach servo arms
 
@@ -24,7 +24,7 @@ See `CLI commands` for further details about the commands used.
 
     Force all servos to center: `servo override 0`
 
-    Adjust servo #1 trim to -10: `servo 1 1000 2000 1500 -10 500 0`
+    Adjust servo #1 trim to -10: `servo trim 1 -10 `
 
 - OPTIONAL: Check correct scale, 100% should give 60deg deflection
 
@@ -32,7 +32,7 @@ See `CLI commands` for further details about the commands used.
 
     Measure deflection - adjust multiplier if needed:
 
-    Set multiplier to 490: `servo 1 1000 2000 1500 -10 490 0`
+    Set scale to 490: `servo 1 1520 -500 500 490 -10 0`
 
 - Install servos to the frame
 
@@ -40,13 +40,11 @@ See `CLI commands` for further details about the commands used.
 
     Set servo position to +50%: `servo override 1 500`
 
-    Reverse servo #1: `servo 1 1000 2000 1500 -10 -490 0`
+    Reverse servo #1: `servo reverse 1`
 
 - Check free movement range - adjust limits
 
-    Set high limit to 1900: `servo 1 1000 1900 1500 -10 -490 0`
-
-    Set low limit to 1100: `servo 1 1100 1900 1500 -10 -490 0`
+    Set limits to +/-400: `servo 1 1520 -400 400 -490 -10 0`
 
 - Save new settings
 
