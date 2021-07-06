@@ -24,7 +24,6 @@ Without any parameters, it will print the current input settings.
 
 The mixer input channels are:
 
-> `-`  None  
 > `SR` Stabilized Roll  
 > `SP` Stabilized Pitch  
 > `SY` Stabilized Yaw  
@@ -74,7 +73,6 @@ If `<modes>` is set, it is a string of flight mode letters where the rule is act
 
 The mixer output channels are:
 
->    `-`   None  
 >    `M1`  Motor #1  
 >    `M2`  Motor #2  
 >    `M3`  Motor #3  
@@ -83,6 +81,10 @@ The mixer output channels are:
 >    `S2`  Servo #2  
 >    `S3`  Servo #3  
 >    `S4`  Servo #4  
+>    `S5`  Servo #5  
+>    `S6`  Servo #6  
+>    `S7`  Servo #7  
+>    `S8`  Servo #8  
 
 
 ### `mixer rule <index> del`
