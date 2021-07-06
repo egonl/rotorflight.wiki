@@ -23,6 +23,7 @@ Please see [Contributing](https://github.com/rotorflight/rotorflight/wiki/Contri
 Right now the devs are working on improving the documentation (this Wiki), so that more people
 can get involved more easily. Stay tuned!
 
+Pleasee [Wiki: Status](https://github.com/rotorflight/rotorflight/wiki/Status) for details.
 
 
 
