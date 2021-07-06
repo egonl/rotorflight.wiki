@@ -16,12 +16,11 @@ Without any parameters, the `mixer` command will print the current mixer configu
 
 This command will reset the mixer, and delete all configurations, including input and rule settings.
 
-
 ### `mixer input`
 
 This group of commands is used for configuring the mixer input channels.
 
-Without any parameters, it will print the current configuration.
+Without any parameters, it will print the current input settings.
 
 The mixer input channels are:
 
@@ -47,23 +46,36 @@ The mixer input channels are:
 
 ### `mixer input reset`
 
-This command will delete all mixer input configurations.
-
+This command will delete all mixer input settings.
 
 ### `mixer input <ch> <min> <max> <scale>`
 
-This command is used for setting the minimum, maximum, and scaling values for the input.
+This command will set the minimum `<min>`, the maximum `<max>`, and the scaling `<scale>` for the input channel `<ch>`.
 
 
 ### `mixer rule`
 
+### `mixer rule reset`
+
+### `mixer rule <index> [set|add|mul] <input> <output> <rate> <offset>`
+
+### `mixer rule <index> del`
+
 
 ### `mixer override`
 
+### `mixer override <value>`
 
-## `servo`
+### `mixer override off`
 
-## `motor`
+### `mixer override <input> off`
+
+
+
+
+### `servo`
+
+### `motor`
 
 
 
@@ -71,5 +83,6 @@ This command is used for setting the minimum, maximum, and scaling values for th
 
 This is a list of Betaflight CLI commands that are not available in Rotorflight.
 
-* `smix`
+### `smix`
 
+This command is replaced with the generic mixing facility in Rotorflight.
