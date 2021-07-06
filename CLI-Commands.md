@@ -5,23 +5,22 @@ Please refer to [Betaflight Wiki](https://github.com/betaflight/betaflight/wiki)
 
 # Rotorflight specific CLI Commands
 
-## mixer
+### `mixer`
 
-The `mixer` command is used to configure the output mixing facility, that is responsible for directing control commands to the correct output ports.
+The `mixer` class of commands is used to configure the output mixing facility, that is responsible for directing the control commands to the correct output ports.
 
-### mixer
-
-The `mixer` command without any parameters will print the current mixer configuration.
+Without any parameters, the `mixer` command will print the current mixer configuration.
 
 
-### mixer reset
+### `mixer reset`
 
-The `mixer reset` command will reset the mixer, and delete all configurations.
+This command will reset the mixer, and delete all configurations, including input and rule settings.
 
 
-### mixer input
+### `mixer input`
 
-The `mixer input` command is used for configuring the mixer input channels.
+This group of commands is used for configuring the mixer input channels.
+
 Without any parameters, it will print the current configuration.
 
 The mixer input channels are:
@@ -46,24 +45,25 @@ The mixer input channels are:
 * AUX3 - Receiver AUX3 channel
 * CH9..CH18 - Receiver channels 9..18
 
-#### mixer input reset
+### `mixer input reset`
 
 This command will delete all mixer input configurations.
 
 
-#### mixer input _ch min max scale_
+### `mixer input <ch> <min> <max> <scale>`
 
 This command is used for setting the minimum, maximum, and scaling values for the input.
 
 
-### mixer rule 
-
-### mixer override
+### `mixer rule`
 
 
-## servo
+### `mixer override`
 
-## motor
+
+## `servo`
+
+## `motor`
 
 
 
@@ -71,5 +71,5 @@ This command is used for setting the minimum, maximum, and scaling values for th
 
 This is a list of Betaflight CLI commands that are not available in Rotorflight.
 
-* smix
+* `smix`
 
