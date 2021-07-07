@@ -8,6 +8,7 @@ The `mixer input` settings define the limits and scaling factors for the control
 
 The `mixer override` command is used for setup and testing purposes. The values are not stored.
 
+Please see the wiki page [CLI Commands](https://github.com/rotorflight/rotorflight/wiki/CLI-Commands#mixer) for full reference.
 
 ## Mixer inputs
 
