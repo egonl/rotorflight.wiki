@@ -4,9 +4,9 @@ Today the first public snapshot of Rotorflight has been made available online. T
 
 The firmware is available to download [here](https://github.com/rotorflight/rotorflight-firmware/actions/runs/1008012661).
 
-The configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/actions/runs/1008108890)
+The configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/actions/runs/1008108890).
 
-The blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/actions/runs/1008069336)
+The blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/actions/runs/1008069336).
 
 If anybody has enough courage to try this out, please report back in the Rotorflight Discord chat!
 
