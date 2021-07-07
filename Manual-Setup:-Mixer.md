@@ -22,7 +22,7 @@ As every rotor head is different, different scaling values are needed for each s
 
 Example:
 
-    # input     IN   MIN   MAX  SCALE
+    # input     IN   MIN   MAX  RATE
     #--------------------------------
     mixer input SR -1000  1000   800
     mixer input SP -1000  1000   800
@@ -45,11 +45,11 @@ For calibrating the mixer scaling, please follow the steps below.
 
 3.  Measure the pitch blade angle.
 
-4.  Adjust the scaling until blade angle is 8deg
+4.  Adjust the scaling rate until blade angle is 8deg
     
     For example - change pitch scaling to 800:
 
-    `mixer input SP -1000 1000 800`
+    `mixer rate SP 800`
 
 5.  Repeat for all stabilized control axis
     * ROLL (SR)
