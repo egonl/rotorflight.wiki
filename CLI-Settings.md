@@ -63,7 +63,7 @@ Renamed from `level_limit`
 
 
 
-# Deleted settings
+# Removed settings
 
 Below is a list of settings that are not available in Rotorflight.
 
