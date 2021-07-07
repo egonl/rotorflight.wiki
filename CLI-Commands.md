@@ -48,11 +48,33 @@ The mixer input channels are:
 
 This command will delete all mixer input settings.
 
-### `mixer input <ch> <min> <max> <scale>`
+### `mixer input <ch> <min> <max> <rate>`
 
-This command will set the minimum `<min>`, the maximum `<max>`, and the scaling `<scale>` for the input channel `<ch>`.
+This command will set the minimum `<min>`, the maximum `<max>`, and the scaling `<rate>` for the input channel `<ch>`.
 
 Please see [Manual Setup: Mixer](https://github.com/rotorflight/rotorflight/wiki/Manual-Setup:-Mixer) for details.
+
+### `mixer limit`
+
+This command is a subset of `mixer input`. It only shows the input channel limits, but not the scaling.
+
+Without any parameters, it will print the current input limits.
+
+### `mixer limit <ch> <min> <max>`
+
+This command will set the minimum `<min>`, the maximum `<max>`, for the input channel `<ch>`.
+
+
+### `mixer rate`
+
+This command is a subset of `mixer input`. It only shows the input scaling rates, but not the limits.
+
+Without any parameters, it will print the current input scaling rate values.
+
+### `mixer rate <ch> <rate>`
+
+This command will set the scaling to `<rate>`, for the input channel `<ch>`.
+
 
 ### `mixer rule`
 
@@ -86,32 +108,36 @@ The mixer output channels are:
 >    `S7`  Servo #7  
 >    `S8`  Servo #8  
 
-
 ### `mixer rule <index> del`
 
 This command will delete the mixer rule at position `<index>`.
 
+
 ### `mixer override`
 
-This group of commands is used to override the mixer input channel to a constant value.
+This group of commands is used to override the mixer input channels to constant values.
 
 Without any parameters, it will print the currently active overrides.
 
-Mixer overrides are not stored, they will be reset at the next reboot.
+Mixer overrides are not stored, they will be reset in the next reboot.
+
+### `mixer override <input> <value>`
+
+This command will set the override on input `<input>` to the value `<value>`.
+
+### `mixer override <input> off`
+
+This command will remove override on the mixer input channel `<input>`.
 
 ### `mixer override <value>`
 
-This command will set the override for all mixer inputs to the value `<value>`.
+This command will set the override for all mixer input channels to the value `<value>`.
 
 Typically this is used for setting all channels to 0, although any value can be used.
 
 ### `mixer override off`
 
 This command will remove overrides on all mixer input channels.
-
-### `mixer override <input> off`
-
-This command will remove override on the mixer input channel `<input>`.
 
 ***
 
@@ -129,5 +155,6 @@ This command will remove override on the mixer input channel `<input>`.
 This is a list of Betaflight CLI commands that are not available in Rotorflight.
 
 ### `smix`
+### `mmix`
 
-This command is replaced with the generic mixing facility in Rotorflight.
+These commands are replaced with the generic mixing facility in Rotorflight.
