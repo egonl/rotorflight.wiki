@@ -12,11 +12,6 @@ Master on/off switch for Absolute Control.
 
 Renamed from `level_limit`
 
-#### `dterm_dyn_lpf_max_hz`
-
-
-#### `dterm_dyn_lpf_min_hz`
-
 #### `gov_autorotation_bailout_time`
 #### `gov_autorotation_min_entry_time`
 #### `gov_autorotation_timeout`
@@ -39,27 +34,46 @@ Renamed from `level_limit`
 #### `gov_spoolup_time`
 #### `gov_tracking_time`
 #### `gov_vbat_offset`
-#### `gyro_dyn_lpf_max_hz`
-#### `gyro_dyn_lpf_min_hz`
 #### `gyro_rpm_filter_bank_gear_ratio`
 #### `gyro_rpm_filter_bank_max_hz`
 #### `gyro_rpm_filter_bank_min_hz`
 #### `gyro_rpm_filter_bank_motor_index`
 #### `gyro_rpm_filter_bank_notch_q`
-#### `iterm_decay`
-#### `main_rotor_dir`
-#### `motor_rpm_lpf`
-#### `motor_tail`
-#### `normalization_mode`
-#### `pitch_lpf`
-#### `roll_lpf`
+
+#### `iterm_decay = <value>`
+
+I-term decay rate when not fully spooled up. Prevents tipping over on the ground.
+
+#### `main_rotor_dir = CW|CCW`
+
+Main rotor rotation direction: Clock-wise (CW) or counter-clock-wise (CCW).
+
+#### `motor_rpm_lpf = <Hz>`
+
+LPF cutoff for motor RPM measurement filter.
+
+#### `motor_tail = ON|OFF`
+
+Set to ON if tail has a separate motor.
+
+#### `normalization_mode = NONE|LINEAR|ABSOLUTE`
+
+Type of normalization applied to PID gains vs. rotor speed.
+
+#### `pitch_lpf = <Hz>`
+
+Extra filtering on PID pitch axis.
+
+#### `roll_lpf = <Hz>`
+
+Extra filtering on PID roll axis.
+
 #### `yaw_center_offset`
 #### `yaw_collective_ff_gain`
 #### `yaw_collective_ff_impulse_freq`
 #### `yaw_collective_ff_impulse_gain`
 #### `yaw_cyclic_ff_gain`
 #### `yaw_lpf`
-
 
 
 
