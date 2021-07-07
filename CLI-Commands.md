@@ -143,10 +143,103 @@ This command will remove overrides on all mixer input channels.
 
 ### `servo`
 
+The `servo` group of commands is used to configure the servos.
+
+Without any parameters, the `servo` command will print the current servo configuration.
+
+### `servo status`
+
+This command will print the current servo positions in [us].
+
+### `servo <index> <center> <min> <max> <rate> <trim> <speed>`
+
+This command will configure servo number `<index>`; with center point at `<center>` microseconds; with mimumum position `<min>` relative to the center; with maximum position `<max>` relative to the center; with rate `<rate>`; with center trim `<trim>`; and with speed `<speed>`.
+
+The `<center>` is the PWM signal lenght that will move the servo to its center position.
+
+The `<min>` and `<max>` are the travel limits of the servo, relative to the center position.
+
+The `<rate>` is a scaling factor - the pulse length required to move the servo 60deg. Negative value reverses the servo movement.
+
+The `<speed>` is a speed limit, measured in ms/60deg. A value 0 disables the limit.
+
+### `servo trim <index> <value>`
+
+This command will change the trim of the servo number `<index>` to the value `<value>`.
+
+### `servo speed <index> <value>`
+
+This command will change the speed of the servo number `<index>` to the value `<value>`.
+
+### `servo reverse <index>`
+
+This command will reverse the servo number `<index>`, by negating the `<rate>` value.
+
+### `servo override`
+
+This group of commands is used to override the servo inputs to constant values.
+
+Without any parameters, it will print the currently active overrides.
+
+Servo overrides are not stored, they will be reset in the next reboot.
+
+### `servo override <index> <value>`
+
+This command will set the override on the servo `<index>` to the value `<value>`.
+
+### `servo override <index> off`
+
+This command will remove override on the servo `<index>`.
+
+### `servo override <value>`
+
+This command will set the override for all servos to the value `<value>`.
+
+Typically this is used for setting all servos to 0, although any value can be used.
+
+### `servo override off`
+
+This command will remove overrides on all servos.
+
 
 ***
 
 ### `motor`
+
+The `motor` group of commands is used for configuring the motors.
+
+Without any parameters, the `motor` command will print the current motor output values.
+
+### `motor status`
+
+Same as above.
+
+### `motor override`
+
+This group of commands is used to override the motor outputs to constant values.
+
+Without any parameters, it will print the currently active overrides.
+
+Motor overrides are not stored, they will be reset in the next reboot.
+
+### `motor override <index> <value>`
+
+This command will set the override on the motor `<index>` to the value `<value>`.
+
+### `motor override <index> off`
+
+This command will remove override on the motor `<index>`.
+
+### `motor override <value>`
+
+This command will set the override for all motors to the value `<value>`.
+
+Typically this is used for setting all motors to 0 throttle, although any value can be used.
+
+### `motor override off`
+
+This command will remove overrides on all motors.
+
 
 ***
 
