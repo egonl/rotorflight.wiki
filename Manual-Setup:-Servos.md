@@ -2,7 +2,7 @@
 
 > The purpose of the servo configuration is to convert the _commanded servo angle_ into _servo PWM signal_.
 
-See `CLI commands` for further details about the commands used.
+See [CLI Commands](https://github.com/rotorflight/rotorflight/wiki/CLI-Commands#servo) for further details about the commands used.
 
 - If possible, do initial setup before installing servos to the frame
 
