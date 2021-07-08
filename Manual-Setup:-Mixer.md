@@ -79,8 +79,8 @@ With the correct scaling, the default mixer rules can be used for each swash pla
     mixer rule 0 add  SC  S1   500    0
     mixer rule 1 add  SC  S2   500    0
     mixer rule 2 add  SC  S3   500    0
-    mixer rule 3 add  SR  S2   877    0
-    mixer rule 4 add  SR  S3  -877    0
+    mixer rule 3 add  SR  S2   866    0
+    mixer rule 4 add  SR  S3  -866    0
     mixer rule 5 add  SP  S1  1000    0
     mixer rule 6 add  SP  S2  -500    0
     mixer rule 7 add  SP  S3  -500    0
@@ -88,6 +88,33 @@ With the correct scaling, the default mixer rules can be used for each swash pla
 
 
 ### 140deg 3-servo swash
+
+    # rules    i  OP SRC DST WEIGHT OFFSET MODES
+    #--------------------------------------------
+    mixer rule 0 add  SC  S1   500    0
+    mixer rule 1 add  SC  S2   500    0
+    mixer rule 2 add  SC  S3   500    0
+    mixer rule 3 add  SR  S2   643    0
+    mixer rule 4 add  SR  S3  -643    0
+    mixer rule 5 add  SP  S1  1000    0
+    mixer rule 6 add  SP  S2  -766    0
+    mixer rule 7 add  SP  S3  -766    0
+    mixer rule 8 set  SY  S4  1000    0
+
+
+### 135deg 3-servo swash
+
+    # rules    i  OP SRC DST WEIGHT OFFSET MODES
+    #--------------------------------------------
+    mixer rule 0 add  SC  S1   500    0
+    mixer rule 1 add  SC  S2   500    0
+    mixer rule 2 add  SC  S3   500    0
+    mixer rule 3 add  SR  S2   707    0
+    mixer rule 4 add  SR  S3  -707    0
+    mixer rule 5 add  SP  S1  1000    0
+    mixer rule 6 add  SP  S2  -707    0
+    mixer rule 7 add  SP  S3  -707    0
+    mixer rule 8 set  SY  S4  1000    0
 
 
 
