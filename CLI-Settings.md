@@ -4,15 +4,6 @@ Please refer to [Betaflight Wiki](https://github.com/betaflight/betaflight/wiki)
 
 # Rotorflight specific CLI settings
 
-#### `abs_control = ON|OFF`
-
-Master on/off switch for Absolute Control.
-
-#### `angle_level_limit`
-
-Renamed from `level_limit`
-
-
 ## Helicopter settings
 
 #### `main_rotor_dir = CW|CCW`
@@ -34,18 +25,6 @@ Type of normalization applied to PID gains vs. rotor speed.
 #### `iterm_decay = <value>`
 
 I-term decay rate when not fully spooled up. Prevents tipping over on the ground.
-
-#### `pitch_lpf = <Hz>`
-
-Extra filtering on PID pitch axis.
-
-#### `roll_lpf = <Hz>`
-
-Extra filtering on PID roll axis.
-
-#### `yaw_lpf`
-
-Extra filtering on PID yaw axis.
 
 
 ## Governor settings
@@ -153,15 +132,35 @@ Offset for battery voltage compensation. Leave it to zero unless you have plenty
 #### `gyro_rpm_filter_bank_motor_index`
 #### `gyro_rpm_filter_bank_notch_q`
 
+## PID/F Profile Settings
+
+#### `pitch_lpf = <Hz>`
+#### `roll_lpf = <Hz>`
+#### `yaw_lpf = <Hz>`
+
+Extra filtering on PID pitch/roll/yaw axis.
+
+#### `yaw_cyclic_ff_gain`
+#### `yaw_collective_ff_gain`
+#### `yaw_collective_ff_impulse_freq`
+#### `yaw_collective_ff_impulse_gain`
+
+Feedforward gains from cyclic/collective to yaw.
+
 #### `yaw_center_offset`
 
 An extra offset for yaw, if zero yaw command does not yield zero yaw rate.
 
-#### `yaw_collective_ff_gain`
-#### `yaw_collective_ff_impulse_freq`
-#### `yaw_collective_ff_impulse_gain`
-#### `yaw_cyclic_ff_gain`
 
+## Misc settings
+
+#### `abs_control = ON|OFF`
+
+Master on/off switch for Absolute Control.
+
+#### `angle_level_limit`
+
+Renamed from `level_limit`
 
 
 # Removed settings
