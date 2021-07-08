@@ -35,6 +35,18 @@ Type of normalization applied to PID gains vs. rotor speed.
 
 I-term decay rate when not fully spooled up. Prevents tipping over on the ground.
 
+#### `pitch_lpf = <Hz>`
+
+Extra filtering on PID pitch axis.
+
+#### `roll_lpf = <Hz>`
+
+Extra filtering on PID roll axis.
+
+#### `yaw_lpf`
+
+Extra filtering on PID yaw axis.
+
 
 ## Governor settings
 
@@ -44,12 +56,17 @@ The main rotor speed governor operating mode.
 
 #### `gov_gear_ratio = <value>`
 
-The gearing ratio between the main rotor and the motor, x1000. 
-For example, TREX-450 with 150:14 gears would have value 10714.
+The gearing ratio between the main rotor and the motor, x1000.
+
+For example, a TREX-450 with 150:14 gears would have a value 10714.
 
 #### `gov_max_headspeed`
 
-The maximum headspeed for the helicopter, matching 100% throttle input.
+The maximum reasonable headspeed for this helicopter, matching 100% throttle input.
+
+Please set this to a value that is known to be the maximum for the type of helicopter in question. 
+
+**NOTE!** Don't change it after that, as it is used for scaling in multiple places in the flight controller.
 
 #### `gov_spoolup_time`
 
@@ -65,28 +82,68 @@ For example, value 30 would mean it takes 3sec for the main rotor to change spee
 
 #### `gov_recovery_time = <value>`
 
-#### `gov_autorotation_bailout_time`
-#### `gov_autorotation_min_entry_time`
+As above, but for an error recovery situation.
+
+#### `gov_autorotation_bailout_time = <value>`
+
+As above, but for autoration bailout.
+
+#### `gov_autorotation_min_entry_time = <value>`
+
+Minimum flight time before autorotation can be engaged. In 0.1s steps.
+
 #### `gov_autorotation_timeout`
 
+Maximum time to stay in autorotation before moving over to idle state.
+
 #### `gov_lost_headspeed_timeout`
+
+Maximum time to wait for headspeed signal to return, before going to idle.
+
 #### `gov_lost_throttle_timeout`
 
-#### `gov_pwr_filter`
-#### `gov_rpm_filter`
+Maximum time to way for throttle signal to return, before going to idle.
+
+#### `gov_pwr_filter = <Hz>`
+#### `gov_rpm_filter = <Hz>`
+
+LPF filter cutoffs for voltage and RPM inputs, in Hz.
 
 #### `gov_collective_ff_weight`
+
+Collective feedforward weight for PID/F.
+
 #### `gov_cyclic_ff_weight`
 
+Cyclic feedforward weight for PID/F.
+
 #### `gov_gain`
+
+Master governor PID/F gain.
+
 #### `gov_p_gain`
+
+P-term gain for speed control PID/F.
+
 #### `gov_i_gain`
+
+I-term gain for speed control PID/F.
+
 #### `gov_d_gain`
+
+D-term gain for speed control PID/F.
+
 #### `gov_f_gain`
 
-#### `gov_ff_exponent`
+F-term gain for speed control PID/F.
 
-#### `gov_vbat_offset`
+#### `gov_ff_exponent = <value>`
+
+Feedforward exponent (x100) for the blade angle to drag estimation. Typically 1.4..1.8.
+
+#### `gov_vbat_offset = <value>`
+
+Offset for battery voltage compensation. Leave it to zero unless you have plenty of logs to support other values.
 
 ## RPM Filter settings
 
@@ -95,18 +152,6 @@ For example, value 30 would mean it takes 3sec for the main rotor to change spee
 #### `gyro_rpm_filter_bank_min_hz`
 #### `gyro_rpm_filter_bank_motor_index`
 #### `gyro_rpm_filter_bank_notch_q`
-
-#### `pitch_lpf = <Hz>`
-
-Extra filtering on PID pitch axis.
-
-#### `roll_lpf = <Hz>`
-
-Extra filtering on PID roll axis.
-
-#### `yaw_lpf`
-
-Extra filtering on PID yaw axis.
 
 #### `yaw_center_offset`
 
