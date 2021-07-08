@@ -88,14 +88,6 @@ Maximum time to way for throttle signal to return, before going to idle.
 
 LPF filter cutoffs for voltage and RPM inputs, in Hz.
 
-#### `gov_collective_ff_weight`
-
-Collective feedforward weight for PID/F.
-
-#### `gov_cyclic_ff_weight`
-
-Cyclic feedforward weight for PID/F.
-
 #### `gov_gain`
 
 Master governor PID/F gain.
@@ -116,6 +108,14 @@ D-term gain for speed control PID/F.
 
 F-term gain for speed control PID/F.
 
+#### `gov_collective_ff_weight`
+
+Collective feedforward weight for PID/F.
+
+#### `gov_cyclic_ff_weight`
+
+Cyclic feedforward weight for PID/F.
+
 #### `gov_ff_exponent = <value>`
 
 Feedforward exponent (x100) for the blade angle to drag estimation. Typically 1.4..1.8.
@@ -124,13 +124,15 @@ Feedforward exponent (x100) for the blade angle to drag estimation. Typically 1.
 
 Offset for battery voltage compensation. Leave it to zero unless you have plenty of logs to support other values.
 
+
 ## RPM Filter settings
 
-#### `gyro_rpm_filter_bank_gear_ratio`
-#### `gyro_rpm_filter_bank_max_hz`
-#### `gyro_rpm_filter_bank_min_hz`
-#### `gyro_rpm_filter_bank_motor_index`
-#### `gyro_rpm_filter_bank_notch_q`
+#### `gyro_rpm_filter_bank_gear_ratio = <value>,<value>,...`
+#### `gyro_rpm_filter_bank_max_hz = <value>,<value>,...`
+#### `gyro_rpm_filter_bank_min_hz = <value>,<value>,...`
+#### `gyro_rpm_filter_bank_motor_index = <value>,<value>,...`
+#### `gyro_rpm_filter_bank_notch_q = <value>,<value>,...`
+
 
 ## PID/F Profile Settings
 
@@ -150,9 +152,6 @@ Feedforward gains from cyclic/collective to yaw.
 #### `yaw_center_offset`
 
 An extra offset for yaw, if zero yaw command does not yield zero yaw rate.
-
-
-## Misc settings
 
 #### `abs_control = ON|OFF`
 
