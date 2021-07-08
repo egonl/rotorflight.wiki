@@ -13,12 +13,34 @@ Master on/off switch for Absolute Control.
 Renamed from `level_limit`
 
 
+## Helicopter settings
+
+#### `main_rotor_dir = CW|CCW`
+
+Main rotor rotation direction: Clock-wise (CW) or counter-clock-wise (CCW).
+
+#### `motor_tail = ON|OFF`
+
+Set to ON if tail has a separate motor.
+
+#### `motor_rpm_lpf = <Hz>,<Hz>,<Hz>,<Hz>`
+
+LPF cutoffs for motor RPM measurement filters, one for each (possible) motor.
+
+#### `normalization_mode = NONE|LINEAR|ABSOLUTE`
+
+Type of normalization applied to PID gains vs. rotor speed.
+
+#### `iterm_decay = <value>`
+
+I-term decay rate when not fully spooled up. Prevents tipping over on the ground.
+
+
 ## Governor settings
 
 #### `gov_mode = OFF|PASSTHROUGH|NORMAL|MODE1|MODE2`
 
 The main rotor speed governor operating mode. 
-
 
 #### `gov_gear_ratio = <value>`
 
@@ -43,8 +65,6 @@ For example, value 30 would mean it takes 3sec for the main rotor to change spee
 
 #### `gov_recovery_time = <value>`
 
-
-
 #### `gov_autorotation_bailout_time`
 #### `gov_autorotation_min_entry_time`
 #### `gov_autorotation_timeout`
@@ -68,32 +88,13 @@ For example, value 30 would mean it takes 3sec for the main rotor to change spee
 
 #### `gov_vbat_offset`
 
+## RPM Filter settings
 
 #### `gyro_rpm_filter_bank_gear_ratio`
 #### `gyro_rpm_filter_bank_max_hz`
 #### `gyro_rpm_filter_bank_min_hz`
 #### `gyro_rpm_filter_bank_motor_index`
 #### `gyro_rpm_filter_bank_notch_q`
-
-#### `iterm_decay = <value>`
-
-I-term decay rate when not fully spooled up. Prevents tipping over on the ground.
-
-#### `main_rotor_dir = CW|CCW`
-
-Main rotor rotation direction: Clock-wise (CW) or counter-clock-wise (CCW).
-
-#### `motor_rpm_lpf = <Hz>`
-
-LPF cutoff for motor RPM measurement filter.
-
-#### `motor_tail = ON|OFF`
-
-Set to ON if tail has a separate motor.
-
-#### `normalization_mode = NONE|LINEAR|ABSOLUTE`
-
-Type of normalization applied to PID gains vs. rotor speed.
 
 #### `pitch_lpf = <Hz>`
 
@@ -103,12 +104,18 @@ Extra filtering on PID pitch axis.
 
 Extra filtering on PID roll axis.
 
+#### `yaw_lpf`
+
+Extra filtering on PID yaw axis.
+
 #### `yaw_center_offset`
+
+An extra offset for yaw, if zero yaw command does not yield zero yaw rate.
+
 #### `yaw_collective_ff_gain`
 #### `yaw_collective_ff_impulse_freq`
 #### `yaw_collective_ff_impulse_gain`
 #### `yaw_cyclic_ff_gain`
-#### `yaw_lpf`
 
 
 
