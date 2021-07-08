@@ -7,7 +7,7 @@ In addition, different size helicopters, e.g. a small 100-size vs. 700-size, hav
 
 ## Typical filter setup
 
-Always use RPM based filters. They really help removing the main rotor harmonics, without affecting other frequencies, or causing too much additional delay. There's a separate wiki [page](https://github.com/rotorflight/rotorflight/wiki/Manual-Setup:-RPM-Filter) for details. 
+Always use RPM based filters. They really help removing the rotor harmonics, without affecting other frequencies, or causing too much additional delay. There's a separate wiki [page](https://github.com/rotorflight/rotorflight/wiki/Manual-Setup:-RPM-Filter) for details. 
 
 In addition, two lowpass filters (LPF) are needed for removing any residual high frequency noise.
 
@@ -20,7 +20,7 @@ Also, it's recommended to have an extra PT1 filter on thte D-term, typically at 
 
 ## Filter tuning
 
-It's always better to have less filtering and thus less additional delay. But it is not possible to compromise - any unwannted vibrations entering the PID-loop will cause much more damage than any extra delay would.
+It's always better to have less filtering and thus less additional delay. But it is not possible to compromise - any unwannted vibrations entering the PID-loop will cause much more damage than any extra delay ever would.
 
 Tuning the filters is straightforward.
 
