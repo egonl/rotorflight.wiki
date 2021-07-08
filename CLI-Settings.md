@@ -12,28 +12,63 @@ Master on/off switch for Absolute Control.
 
 Renamed from `level_limit`
 
+
+## Governor settings
+
+#### `gov_mode = OFF|PASSTHROUGH|NORMAL|MODE1|MODE2`
+
+The main rotor speed governor operating mode. 
+
+
+#### `gov_gear_ratio = <value>`
+
+The gearing ratio between the main rotor and the motor, x1000. 
+For example, TREX-450 with 150:14 gears would have value 10714.
+
+#### `gov_max_headspeed`
+
+The maximum headspeed for the helicopter, matching 100% throttle input.
+
+#### `gov_spoolup_time`
+
+The time constant when spooling up from idle [x10].
+
+For example, value 150 would mean it takes 15sec for the main rotor to spool up from zero to max headspeed.
+
+#### `gov_tracking_time = <value>`
+
+The time constant for throttle signal changing speed [x10]. This value indicates the time for the full range throttle change.
+
+For example, value 30 would mean it takes 3sec for the main rotor to change speed from zero to max headspeed.
+
+#### `gov_recovery_time = <value>`
+
+
+
 #### `gov_autorotation_bailout_time`
 #### `gov_autorotation_min_entry_time`
 #### `gov_autorotation_timeout`
-#### `gov_collective_ff_weight`
-#### `gov_cyclic_ff_weight`
-#### `gov_d_gain`
-#### `gov_ff_exponent`
-#### `gov_f_gain`
-#### `gov_gain`
-#### `gov_gear_ratio`
-#### `gov_i_gain`
+
 #### `gov_lost_headspeed_timeout`
 #### `gov_lost_throttle_timeout`
-#### `gov_max_headspeed`
-#### `gov_mode`
-#### `gov_p_gain`
+
 #### `gov_pwr_filter`
-#### `gov_recovery_time`
 #### `gov_rpm_filter`
-#### `gov_spoolup_time`
-#### `gov_tracking_time`
+
+#### `gov_collective_ff_weight`
+#### `gov_cyclic_ff_weight`
+
+#### `gov_gain`
+#### `gov_p_gain`
+#### `gov_i_gain`
+#### `gov_d_gain`
+#### `gov_f_gain`
+
+#### `gov_ff_exponent`
+
 #### `gov_vbat_offset`
+
+
 #### `gyro_rpm_filter_bank_gear_ratio`
 #### `gyro_rpm_filter_bank_max_hz`
 #### `gyro_rpm_filter_bank_min_hz`
