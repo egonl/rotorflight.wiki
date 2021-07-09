@@ -53,27 +53,27 @@ Please set this to a value that is known to be the maximum for the type of helic
 
 #### `gov_spoolup_time = <value>`
 
-The time constant for spooling up from idle [x10].
+The time constant for spooling up [0.1s steps].
 
 For example, value 150 means it would take 15sec for the main rotor to spool up from zero to max headspeed.
 
 #### `gov_tracking_time = <value>`
 
-The time constant for throttle signal changing speed [x10]. This value indicates the time for the full range throttle change.
+The time constant for throttle signal changing speed [0.1s steps]. This value indicates the time for the full range throttle change.
 
 For example, value 30 means it would take 3sec for the main rotor to change speed from zero to max headspeed.
 
 #### `gov_recovery_time = <value>`
 
-As above, but for an error recovery situation.
+As above, but for an error recovery situation. [0.1s steps]
 
 #### `gov_autorotation_bailout_time = <value>`
 
-As above, but for autoration bailout.
+As above, but for autoration bailout. [0.1s steps]
 
 #### `gov_autorotation_min_entry_time = <value>`
 
-Minimum flight time before autorotation can be engaged. In 0.1s steps.
+Minimum flight time before autorotation can be engaged. [1s steps]
 
 #### `gov_autorotation_timeout = <value>`
 
@@ -81,11 +81,11 @@ Maximum time to stay in autorotation before moving over to idle state.
 
 #### `gov_lost_headspeed_timeout = <value>`
 
-Maximum time to wait for headspeed signal to return, before going to idle.
+Maximum time to wait for headspeed signal to return, before going to idle. [0.1s steps]
 
 #### `gov_lost_throttle_timeout = <value>`
 
-Maximum time to way for throttle signal to return, before going to idle.
+Maximum time to way for throttle signal to return, before going to idle. [0.1s steps]
 
 #### `gov_pwr_filter = <Hz>`
 #### `gov_rpm_filter = <Hz>`
@@ -146,14 +146,14 @@ Offset for battery voltage compensation. Leave it to zero unless you have plenty
 
 Extra filtering on PID pitch/roll/yaw axis.
 
-#### `yaw_cyclic_ff_gain`
-#### `yaw_collective_ff_gain`
-#### `yaw_collective_ff_impulse_freq`
-#### `yaw_collective_ff_impulse_gain`
+#### `yaw_cyclic_ff_gain = <value>`
+#### `yaw_collective_ff_gain  = <value>`
+#### `yaw_collective_ff_impulse_freq  = <hz>`
+#### `yaw_collective_ff_impulse_gain  = <value>`
 
 Feedforward gains from cyclic/collective to yaw.
 
-#### `yaw_center_offset`
+#### `yaw_center_offset = <value>`
 
 An extra offset for yaw. Typically used for trimming out any rate mode drift.
 
@@ -161,14 +161,9 @@ An extra offset for yaw. Typically used for trimming out any rate mode drift.
 
 Master on/off switch for Absolute Control.
 
-#### `angle_level_limit`
+#### `angle_level_limit = <value>`
 
 Renamed from `level_limit`
-
-
-## Filter Settings
-
-
 
 
 # Removed settings
