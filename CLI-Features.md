@@ -6,7 +6,7 @@ Please refer to [Betaflight Wiki](https://github.com/betaflight/betaflight/wiki)
 
 In Beta/Rotorflight, certain features can be turned OFF/ON with the `feature` CLI command or Feature switches in the GUI.
 
-There are minor differences in Rotorflight vs. Betaflight. Below is a list with all the features supported by Rotorflight.
+There are minor differences in Rotorflight vs. Betaflight. Below is a list of all features supported by Rotorflight.
 
 #### `RX_PPM`
 #### `RX_PARALLEL_PWM`
