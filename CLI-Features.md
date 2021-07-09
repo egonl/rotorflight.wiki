@@ -42,9 +42,9 @@ Enable frequency sensor (RPM input)
 
 #### `DYNAMIC_FILTER`
 
-Enable notch filtering based on spectrum analysis.
+Enable gyro signal notch filtering based on spectrum analysis.
 
 #### `RPM_FILTER`
 
-Enable notch filtering based on motor/rotor RPM.
+Enable gyro signal notch filtering based on motor/rotor RPM.
 
