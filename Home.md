@@ -29,5 +29,8 @@ Please see [Status](https://github.com/rotorflight/rotorflight/wiki/Status) for 
 Please see [News](https://github.com/rotorflight/rotorflight/wiki/News) for details.
 
 
+# Discussion & Help
+
+Please get in touch in Discord: [Rotorflight Chat Invition](https://discord.gg/FyfMF4RwSA)
 
 
