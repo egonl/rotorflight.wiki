@@ -9,6 +9,15 @@ In github, snapshots are automatically built, and have associated binaries avail
 
 As snapshots are generated during the development cycle, there can be lots of changes in the software between any two snapshots. It is important **NOT** to mix components from different snapshots - usually they are not compatible.
 
+Please find the snapshots here:
+
+- rotorflight-firmware [snapshots](https://github.com/rotorflight/rotorflight-firmware/actions/workflows/snapshot.yml) 
+
+- rotorflight-configurator [snapshots](https://github.com/rotorflight/rotorflight-configurator/actions/workflows/snapshot.yml)
+
+- rotorflight-blackgox [snapshots](https://github.com/rotorflight/rotorflight-blackbox/actions/workflows/snapshot.yml)
+
+
 ### WARNING! Flashing a snapshot will erase your configuration
 
 Snapshots are generated with an option to erase the FC configuration during flashing. This is because the configuration format, the configuration options or their meaning, are still changing during the development. Leaving the old configuration in the FC would cause corruption, and usually just break everything.
