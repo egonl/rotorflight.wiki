@@ -20,8 +20,6 @@ Also, it's recommended to have an extra PT1 filter on thte D-term, typically at 
 
 ## Differences
 
-In Rotorflight, all filter parameters are global - rather than part of a PID profile in Betaflight.
-
 The dynamic lowpass filters are also working differently. In Betaflight, the LPF cutoff frequency is adjusted with throttle. 
 In Rotorflight, it is adjusted with headspeed, so that the filter's default cutoff frequency matches the governor maximum headspeed, and the `lpf_min_hz` and `lpf_max_hz` are simply setting limits how much the cutoff point can move around.
 
@@ -35,10 +33,13 @@ set gyro_dyn_lpf_min_hz = 25
 set gyro_dyn_lpf_max_hz = 150
 ```
 
+In Rotorflight, all filter parameters are global - rather than part of a PID profile.
+
+
 ## Filter tuning
 
-It's always better to have less filtering and thus less additional delay. But it is not possible to compromise - any unwannted vibrations entering the PID-loop will cause much more damage than any extra delay ever would.
+It's always better to have less filtering and thus less additional delay. But it is not possible to compromise - any unwannted vibrations entering the PID loop will cause much more damage than any extra delay ever would.
 
-Please search YouTube for some excellent Betaflight videos about tuning the filters.
+Please search YouTube for some excellent Betaflight videos about filter tuning.
 
 
