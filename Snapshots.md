@@ -13,5 +13,5 @@ As snapshots are generated during the development cycle, there can be lots of ch
 
 Snapshots are generated with an option to erase the FC configuration during flashing. This is because the configuration format, the configuration options or their meaning, are still changing during the development. Leaving the old configuration in the FC would cause corruption, and usually just break everything.
 
-**Beta-testers *MUST* keep their configuration stored in a file, and loading it into the FC once flashed. This will help detecting any errors (showing red in CLI) or other issues.**
+**Beta-testers *MUST* keep their configuration stored in a file, and loading it into the FC once flashed. This will help detecting any errors (showing in red in CLI) or other issues.**
 
