@@ -14,6 +14,10 @@ Main rotor rotation direction: Clock-wise (CW) or counter-clock-wise (CCW).
 
 Set to ON if tail has a separate motor.
 
+#### `motor_poles = <value>,<value>,<value>,<value>`
+
+Number of magnetic poles in the motor. One value for each (possible) motor.
+
 #### `motor_rpm_lpf = <Hz>,<Hz>,<Hz>,<Hz>`
 
 LPF cutoffs for motor RPM measurement filters, one for each (possible) motor.
@@ -31,7 +35,7 @@ I-term decay rate when not fully spooled up. Prevents tipping over on the ground
 
 #### `gov_mode = OFF|PASSTHROUGH|NORMAL|MODE1|MODE2`
 
-The main rotor speed governor operating mode. 
+The main rotor governor operating mode. 
 
 #### `gov_gear_ratio = <value>`
 
@@ -39,7 +43,7 @@ The gearing ratio between the main rotor and the motor, x1000.
 
 For example, a TREX-450 with 150:14 gears would have a value 10714.
 
-#### `gov_max_headspeed`
+#### `gov_max_headspeed = <value>`
 
 The maximum reasonable headspeed for this helicopter, matching 100% throttle input.
 
@@ -47,17 +51,17 @@ Please set this to a value that is known to be the maximum for the type of helic
 
 **NOTE!** Don't change it after that, as it is used for scaling in multiple places in the flight controller.
 
-#### `gov_spoolup_time`
+#### `gov_spoolup_time = <value>`
 
-The time constant when spooling up from idle [x10].
+The time constant for spooling up from idle [x10].
 
-For example, value 150 would mean it takes 15sec for the main rotor to spool up from zero to max headspeed.
+For example, value 150 means it would take 15sec for the main rotor to spool up from zero to max headspeed.
 
 #### `gov_tracking_time = <value>`
 
 The time constant for throttle signal changing speed [x10]. This value indicates the time for the full range throttle change.
 
-For example, value 30 would mean it takes 3sec for the main rotor to change speed from zero to max headspeed.
+For example, value 30 means it would take 3sec for the main rotor to change speed from zero to max headspeed.
 
 #### `gov_recovery_time = <value>`
 
@@ -71,54 +75,54 @@ As above, but for autoration bailout.
 
 Minimum flight time before autorotation can be engaged. In 0.1s steps.
 
-#### `gov_autorotation_timeout`
+#### `gov_autorotation_timeout = <value>`
 
 Maximum time to stay in autorotation before moving over to idle state.
 
-#### `gov_lost_headspeed_timeout`
+#### `gov_lost_headspeed_timeout = <value>`
 
 Maximum time to wait for headspeed signal to return, before going to idle.
 
-#### `gov_lost_throttle_timeout`
+#### `gov_lost_throttle_timeout = <value>`
 
 Maximum time to way for throttle signal to return, before going to idle.
 
 #### `gov_pwr_filter = <Hz>`
 #### `gov_rpm_filter = <Hz>`
 
-LPF filter cutoffs for voltage and RPM inputs, in Hz.
+LPF filter cutoffs for voltage and RPM inputs.
 
-#### `gov_gain`
+#### `gov_gain = <value>`
 
-Master governor PID/F gain.
+Governor master PID/F gain.
 
-#### `gov_p_gain`
+#### `gov_p_gain = <value>`
 
-P-term gain for speed control PID/F.
+P-term gain for governod PID/F.
 
-#### `gov_i_gain`
+#### `gov_i_gain = <value>`
 
-I-term gain for speed control PID/F.
+I-term gain for governor PID/F.
 
-#### `gov_d_gain`
+#### `gov_d_gain = <value>`
 
-D-term gain for speed control PID/F.
+D-term gain for governor PID/F.
 
-#### `gov_f_gain`
+#### `gov_f_gain = <value>`
 
-F-term gain for speed control PID/F.
+Feedforward gain for governor PID/F.
 
-#### `gov_collective_ff_weight`
+#### `gov_collective_ff_weight = <value>`
 
 Collective feedforward weight for PID/F.
 
-#### `gov_cyclic_ff_weight`
+#### `gov_cyclic_ff_weight = <value>`
 
 Cyclic feedforward weight for PID/F.
 
 #### `gov_ff_exponent = <value>`
 
-Feedforward exponent (x100) for the blade angle to drag estimation. Typically 1.4..1.8.
+Feedforward exponent (x100) for the blade angle to drag estimation. Typically 120..180 (1.4..1.8).
 
 #### `gov_vbat_offset = <value>`
 
@@ -127,11 +131,11 @@ Offset for battery voltage compensation. Leave it to zero unless you have plenty
 
 ## RPM Filter settings
 
+#### `gyro_rpm_filter_bank_motor_index = <value>,<value>,...`
 #### `gyro_rpm_filter_bank_gear_ratio = <value>,<value>,...`
+#### `gyro_rpm_filter_bank_notch_q = <value>,<value>,...`
 #### `gyro_rpm_filter_bank_max_hz = <value>,<value>,...`
 #### `gyro_rpm_filter_bank_min_hz = <value>,<value>,...`
-#### `gyro_rpm_filter_bank_motor_index = <value>,<value>,...`
-#### `gyro_rpm_filter_bank_notch_q = <value>,<value>,...`
 
 
 ## PID/F Profile Settings
@@ -151,7 +155,7 @@ Feedforward gains from cyclic/collective to yaw.
 
 #### `yaw_center_offset`
 
-An extra offset for yaw, if zero yaw command does not yield zero yaw rate.
+An extra offset for yaw. Typically used for trimming out any rate mode drift.
 
 #### `abs_control = ON|OFF`
 
@@ -160,6 +164,11 @@ Master on/off switch for Absolute Control.
 #### `angle_level_limit`
 
 Renamed from `level_limit`
+
+
+## Filter Settings
+
+
 
 
 # Removed settings
