@@ -1,11 +1,12 @@
 The RPM-filter is a feature in the gyro filtering framework that uses the motor RPM information to identify and filter out vibrations that are coming from the rotating parts in a helicopter, i.e. motor, main rotor, tail rotor. Notch filters are automatically configured for each estimated vibration frequency and the it's harmonics. This allows less overall low-pass filtering on the gyro signal, as the notch filters are surgically removing the peaks only on the actual vibration frequencies.
 
-The HF3D RPM-filter is _based on_ the BetaFlight RPM-filter, but is _more versatile and configurable_.
+The RPM-filter is _based on_ the BetaFlight RPM-filter, but is _more versatile and configurable_.
 
 The RPM-filter requires motor speed information to be available in the flight controller. There are two ways for obtaining it. 
 These must be first configured for each motor.
 * Frequency sensor
 * Dshot bidirectional RPM telemetry
+* ESC telemetry
 
 ## Configuration
 
@@ -27,15 +28,15 @@ The CLI settings are the following. Each settings contains 16 values, one for ea
     set gyro_rpm_filter_bank_min_hz = 20,20,...
     set gyro_rpm_filter_bank_max_hz = 1000,1000,...
 
-_motor_index_ selects which motor the RPM information is obtained from. Value 0 disables the bank. Usually 1 is main motor (M1), and 2 is tail motor (M2).
+`motor_index` selects which motor the RPM information is obtained from. Value 0 disables the bank. Usually 1 is main motor (M1), and 2 is tail motor (M2).
 
-_gear_ratio_ defines the speed/frequency ratio between the RPM source and the peak frequency (x1000). For example, Trex-450 with 14T pinion and 150T main gear would be `150/14*1000 = 10714`. Likewise, the main rotor second harmonic would be `150/14*1000/2 = 5357`, etc. This allows arbitrary combinations of harmonics or sub-harmonics.
+`gear_ratio` defines the speed/frequency ratio between the RPM source and the peak frequency (x1000). For example, Trex-450 with 14T pinion and 150T main gear would be `150/14*1000 = 10714`. Likewise, the main rotor second harmonic would be `150/14*1000/2 = 5357`, etc. This allows arbitrary combinations of harmonics or sub-harmonics.
 
-_filter_q_ selects the Q-value for the notch filter (x100). Typically 150..300.
+`filter_q` selects the Q-value for the notch filter (x100). Typically 150..300.
 
-_min_hz_ sets the minimum allowed frequency for the bank.
+`min_hz` sets the minimum allowed frequency for the bank.
 
-_max_hz_ sets the maximum allowed frequency for the bank.
+`max_hz` sets the maximum allowed frequency for the bank.
 
 
 ## Filter Configurator Spreadsheet
