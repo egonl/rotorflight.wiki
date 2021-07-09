@@ -17,16 +17,36 @@ There are minor differences between Rotorflight vs. Betaflight. Below is a list 
 Types of RX supported. Same as in Betaflight.
 
 #### `RSSI_ADC`
+
+Enable RSSI voltage level input from the receiver.
+
 #### `LED_STRIP`
+
+Enable LED strip control.
+
 #### `DISPLAY`
+
+Enable OLED display support.
+
 #### `OSD`
+
+Enable Video OSD support.
+
 #### `GPS`
+
+Enable GPS support.
+
 #### `TELEMETRY`
+
+Enable RX/TX telemetry (serial output).
+
 #### `RANGEFINDER`
+
+Enable sonar/rangefinder support.
+
 #### `SOFTSERIAL`
 
-Same as Betaflight.
-
+Enable extra serial ports implemented in software.
 
 #### `GOVERNOR`
 
