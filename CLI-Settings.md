@@ -24,7 +24,7 @@ LPF cutoffs for motor RPM measurement filters, one for each (possible) motor.
 
 #### `normalization_mode = NONE|LINEAR|ABSOLUTE`
 
-Type of normalization applied to PID gains vs. rotor speed.
+Type of normalization applied to rates vs. rotor speed.
 
 #### `iterm_decay = <value>`
 
