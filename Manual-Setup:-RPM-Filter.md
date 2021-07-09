@@ -2,10 +2,10 @@ The RPM-filter is a feature in the gyro filtering framework that uses the motor 
 
 The Rotorflight RPM-filter is _based on_ the BetaFlight RPM-filter, but is _more versatile and configurable_.
 
-The RPM-filter requires motor speed information to be available in the flight controller. There are two ways for obtaining it. 
-These must be first configured for each motor.
-* Frequency sensor
+The RPM-filter requires motor speed information to be available in the flight controller. There are three ways for obtaining it. 
+One of these must be first configured and available.
 * Dshot bidirectional RPM telemetry
+* Frequency sensor
 * ESC telemetry
 
 ## Configuration
@@ -41,7 +41,7 @@ The CLI settings are the following. Each settings contains 16 values, one for ea
 
 ## Filter Configurator Spreadsheet
 
-There is a [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1okLBce-oCK-Da0NBib7aiJ-PN9dEPEPXW6i4CoU36iA)  for auto-generating the filter configuration.
+There is a [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1okLBce-oCK-Da0NBib7aiJ-PN9dEPEPXW6i4CoU36iA) for auto-generating the filter configuration.
 
 
 ## Typical configurations
@@ -63,7 +63,7 @@ There are 7 filter banks in use. Four for main rotor, two for tail rotor, and on
 
 An older heli with worn out bearings (or bad build!) may have more vibrations. The frequency band could also be wider.
 It would help to have a dual notch on the main rotor fundamental and second harmonic (at least). It also helps to set
-the dual notches somewhat apart, e.g. +-5%. If this is still not enough, lowering the Q-value is an options, but it
+the dual notches somewhat apart, e.g. +-1%. If this is still not enough, lowering the Q-value is an options, but it
 will increase the filter delay!
 
 A config could look like this:
