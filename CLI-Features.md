@@ -17,7 +17,6 @@ There are minor differences in Rotorflight vs. Betaflight. Below is a list with 
 Types of RX supported. Same as in Betaflight.
 
 #### `RSSI_ADC`
-#### `INFLIGHT_ACC_CAL`
 #### `LED_STRIP`
 #### `DISPLAY`
 #### `OSD`
