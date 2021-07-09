@@ -24,10 +24,6 @@ Enable RSSI voltage level input from the receiver.
 
 Enable LED strip control.
 
-#### `DISPLAY`
-
-Enable OLED display support.
-
 #### `OSD`
 
 Enable Video OSD support.
