@@ -17,11 +17,11 @@ The governor does not control headspeed, but provides all the other functions, l
 
 #### `STANDARD`
 
-The governor is stabilizing the headspeed with the _standard_ PID control, similar to most ESCs. All aux functions are also available.
+The governor is stabilizing the headspeed with a _standard_ PID control, similar to most ESCs. All aux functions are also available.
 
 #### `MODE1`
 
-Like _standard_, but with collective/cyclic feedforward. This is similar to the governor in most FBL systems.
+Like _standard_, but with collective/cyclic feedforward. This is similar to governors in most FBL systems.
 
 #### `MODE2`
 
@@ -50,7 +50,7 @@ This is usually **the best choice**.
 
 * Configure your transmitter throttle output for the desired headspeed.
 
-* Tweak the timeouts and spoolup speeds/times to your liking. See below.
+* Tweak the timeouts and spoolup acceleration to your liking. See below.
 
 
 ## Governor acceleration limits and timeouts
