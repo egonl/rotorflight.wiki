@@ -2,4 +2,58 @@
 
 In Rotorflight, the governor also provides other headspeed and motor related features, like slow spoolup, autorotation control, battery voltage drop compensation, and fault detection and recovery.
 
+The governor has multiple operating _modes_, each using a slightly different equation for the throttle control. All governed modes are based on a PID control loop.
+
+
+## Governor Modes
+
+#### `OFF`
+
+The governor is disabled, and the stabilized throttle output `ST` is always zero. The throttle signal must be routed to the ESC from another source, for example from the receiver throttle channel (`RT`).
+
+#### `PASSTHROUGH`
+
+The governor does not control headspeed, but provides all the other functions, like slow spool up, autorotation bailout, error recovery. In the _active_ state, the receiver throttle channel is passed through directly to the stabilized throttle output `ST`.
+
+#### `STANDARD`
+
+The governor is stabilizing the headspeed with the _standard_ PID control, similar to most ESCs. All aux functions are also available.
+
+#### `MODE1`
+
+Like _standard_, but with collective/cyclic feedforward. This is similar to the governor in most FBL systems.
+
+#### `MODE2`
+
+Like _mode1_, but with battery voltage compensation. The PID loop does not need to react to battery voltage fluctuations, as it is taken into account outside the PID loop.
+
+This is usually **the best choice**.
+
+
+## Governor Setup
+
+* First enable `feature GOVERNOR`. Without the feature flag, no governor code gets executed.
+
+* Set the governor mode to the desired operating mode, as above.
+
+    `set gov_mode = MODE2`
+
+* Set the motor-to-head gearing ratio. For example, a TREX-450 with 150:14T gearing would be
+
+    `set gov_gear_ratio = 10714`
+
+* Set maximum headspeed. Use a value that is known to be a maximum reasonable headspeed for this type of helicopter.
+
+    **NOTE!** This value is also used for PID gain normalization. Please don't change it afterwards, as your gains will also change.
+
+    `set gov_max_headspeed = 3400`
+
+* Configure your transmitter throttle output for the desired headspeed.
+
+* Tweak the timeouts and spoolup speeds/times to your liking. See below.
+
+
+## Governor timeouts and speeds
+
+
 
