@@ -53,7 +53,31 @@ This is usually **the best choice**.
 * Tweak the timeouts and spoolup speeds/times to your liking. See below.
 
 
-## Governor timeouts and speeds
+## Governor acceleration limits and timeouts
 
+There are multiple settings for controlling the acceleration limits and various timeouts.
+
+#### `gov_spoolup_time`
+
+This is a acceleration value used in spool up. It sets the total time for spooling up from zero to max headspeed.
+
+The unit is 0.1s.
+
+For example, with the value 30 and max headspeed of 3000, the acceleration would be 1000 rpm/s.
+
+Note! This parameter sets the acceleration value (to max), not the actual time to spool up to your target headspeed.
+
+
+#### `gov_tracking_time`
+
+#### `gov_recovery_time`
+
+#### `gov_autorotation_bailout_time`
+
+#### `gov_autorotation_min_entry_time`
+
+#### `gov_lost_headspeed_timeout`
+
+#### `gov_lost_throttle_timeout`
 
 
