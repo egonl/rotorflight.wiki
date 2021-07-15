@@ -13,7 +13,7 @@ The governor is disabled, and the stabilized throttle output `ST` is always zero
 
 #### `PASSTHROUGH`
 
-The governor does not control headspeed, but provides all the other functions, like slow spool up, autorotation bailout, error recovery. In the _active_ state, the receiver throttle channel is passed through directly to the stabilized throttle output `ST`.
+The governor does not control headspeed, but provides all the aux functions, like slow spool up, autorotation bailout, error recovery. In the _active_ state, the receiver throttle channel is passed through directly to the stabilized throttle output `ST`.
 
 #### `STANDARD`
 
