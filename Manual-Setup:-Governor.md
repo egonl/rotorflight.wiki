@@ -59,20 +59,28 @@ There are multiple settings for controlling the acceleration limits and various 
 
 #### `gov_spoolup_time`
 
-This is a acceleration value used in spool up. It sets the total time for spooling up from zero to max headspeed. The unit is 0.1s.
+This is an acceleration limit used for spooling up. It sets the acceleration limit that is equivalent to total time for spooling up from zero to max headspeed. The unit is 0.1s.
 
-For example, with value 30 and max headspeed 3000rpm, the acceleration would be 1000 rpm/s.
-
-Note! This parameter sets the acceleration value (to max), not the actual time to spool up to your target headspeed.
+For example, with a value of 30 and max headspeed of 3000rpm, the acceleration would be 1000 rpm/s.
 
 
 #### `gov_tracking_time`
 
+Acceleration limit for normal operation. When the requested headspeed changes when the governor is active, this parameter limits the rpm change speed (acceleration). Units as above.
+
+Usuable value range would be 5..50.
+
 #### `gov_recovery_time`
+
+Acceleration limit for error recovery. When the governor is recovering from lost headspeed or lost throttle signal, this is the max acceleration for the following (faster) spoolup. Units as above.
 
 #### `gov_autorotation_bailout_time`
 
+Acceleration limit for autorotation bailout. When the governor is spooling up from autorotation, it is limiting the spoolup speed with this parameter. Units as above.
+
 #### `gov_autorotation_min_entry_time`
+
+
 
 #### `gov_lost_headspeed_timeout`
 
