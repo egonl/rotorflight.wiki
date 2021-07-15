@@ -117,13 +117,15 @@ This throttle value indicates _throttle hold_ (throttle cut) condition. It's gua
 
 **NOTE!** Throttle hold **SHOULD NOT** be used for autorotation.
 
-#### `min_check` < `THROTTLE` < `10%`
+#### `0%` < `THROTTLE` < `10%`
 
 
 
 #### `10%` < `THROTTLE` < `20%`
 
- 
+
+#### `THROTTLE` > `20%`
+
 
 ## Governor PID Tuning
 
