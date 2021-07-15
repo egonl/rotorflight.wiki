@@ -61,7 +61,7 @@ There are multiple settings for controlling the acceleration limits and various 
 
 This is an acceleration limit used for spooling up. It sets the acceleration limit that is equivalent to total time for spooling up from zero to max headspeed. The unit is 0.1s.
 
-For example, with a value of 30 and max headspeed of 3000rpm, the acceleration would be 1000 rpm/s.
+For example, with a value of 30 and max headspeed of 3000rpm, the acceleration would be 3000 / (30 * 0.1) = 1000 rpm/s.
 
 
 #### `gov_tracking_time`
@@ -80,10 +80,17 @@ Acceleration limit for autorotation bailout. When the governor is spooling up fr
 
 #### `gov_autorotation_min_entry_time`
 
+The governor must have been active at least this many seconds, before autoration state can be entered. Unit is seconds.
 
 
 #### `gov_lost_headspeed_timeout`
 
+If headspeed rpm signal is lost, the governor enters a intermediate state where it is waiting for the rpm signal to return. If the signal returns before this timeout expires, the spoolup is done with the recovery acceleration. If this timeout expires, the governor enters the _idle_ state, and any future spoolup would happen with the slow spoolup acceleration.
+
 #### `gov_lost_throttle_timeout`
+
+When the throttle input (from receiver) goes to zero, the governor enters an intermediate state where it is waiting for the throttle to return. If the throttle returns before this timeout expires, the spoolup is done with the recovery acceleration. If the timeout expirs, the governor enters _off_ state, and any future spoolup will be slow.
+
+**NOTE!** The purpose of this feature is to allow fast spoolup in case the throttle cut (hold) is hit accidentally. If high throttle is returned very soon after, the heli will spool up quickly and hopefully keep on flying.
 
 
