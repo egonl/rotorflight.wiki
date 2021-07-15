@@ -63,12 +63,11 @@ This is an acceleration limit used for spooling up. It sets the acceleration lim
 
 For example, with a value of 30 and max headspeed of 3000rpm, the acceleration would be 3000 / (30 * 0.1) = 1000 rpm/s.
 
-
 #### `gov_tracking_time`
 
 Acceleration limit for normal operation. When the requested headspeed changes when the governor is active, this parameter limits the rpm change speed (acceleration). Units as above.
 
-Usuable value range would be 5..50.
+Typical value is 5..50.
 
 #### `gov_recovery_time`
 
@@ -80,12 +79,18 @@ Acceleration limit for autorotation bailout. When the governor is spooling up fr
 
 #### `gov_autorotation_min_entry_time`
 
-The governor must have been active at least this many seconds, before autoration state can be entered. Unit is seconds.
+The governor must have been active at least this many seconds, before autoration state can be entered. 
+
+Unit is seconds.
 
 
 #### `gov_lost_headspeed_timeout`
 
-If headspeed rpm signal is lost, the governor enters a intermediate state where it is waiting for the rpm signal to return. If the signal returns before this timeout expires, the spoolup is done with the recovery acceleration. If this timeout expires, the governor enters the _idle_ state, and any future spoolup would happen with the slow spoolup acceleration.
+If headspeed rpm signal is lost, the governor enters a intermediate state where it is waiting for the rpm signal to return. If the signal returns before this timeout expires, the spoolup is done with the recovery acceleration. If this timeout expires, the governor enters the _idle_ state, and any future spoolup would happen with the slow spoolup acceleration. 
+
+Unit is 0.1s.
+
+Typical value is 5..50.
 
 #### `gov_lost_throttle_timeout`
 
@@ -93,4 +98,19 @@ When the throttle input (from receiver) goes to zero, the governor enters an int
 
 **NOTE!** The purpose of this feature is to allow fast spoolup in case the throttle cut (hold) is hit accidentally. If high throttle is returned very soon after, the heli will spool up quickly and hopefully keep on flying.
 
+Unit is 0.1s.
+
+Typical value is 5..50.
+
+
+## Governor PID Tuning
+
+#### `gov_gain`
+#### `gov_p_gain`
+#### `gov_i_gain`
+#### `gov_d_gain`
+#### `gov_f_gain`
+
+#### `gov_cyclic_ff_weight`
+#### `gov_collective_ff_weight`
 
