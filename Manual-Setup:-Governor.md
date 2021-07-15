@@ -117,23 +117,51 @@ This throttle value indicates _throttle hold_ (throttle cut) condition. It's gua
 
 **NOTE!** Throttle hold **SHOULD NOT** be used for autorotation.
 
-#### `0%` < THROTTLE < `10%`
+#### `min_check` < THROTTLE < `1100us`
+
+In this range, the governor is in _idle_ or _autorotation_ state, and the output is zero - the main motor is stopped. 
+
+**NOTE!** Motorized tail is fully active in this range.
+
+**NOTE!** If you want to perform autorotation with the main motor stopped, use this range!
 
 
+#### `1100us` < THROTTLE < `1200us`
 
-#### `10%` < THROTTLE < `20%`
+In this range, the governor is in _idle_ or _autorotation_ state, and the output is in 0% - 10%, increasing linearly through the range.
+
+**NOTE!** Motorized tail is fully active in this range.
+
+**NOTE!** If you want to perform autorotation with the main motor running, use this range!
 
 
-#### THROTTLE > `20%`
+#### `1200us` < THROTTLE < `2000us`
+
+In this range, the governor is in _active_ state, and the requested rpm is 20%..100% of the `gov_max_headspeed`.
 
 
 ## Governor PID Tuning
 
 #### `gov_gain`
+
+Master gain for the governor PID loop.
+
 #### `gov_p_gain`
+
+P-gain for the governor PID loop.
+
 #### `gov_i_gain`
+
+I-gain for the governor PID loop.
+
 #### `gov_d_gain`
+
+D-gain for the governor PID loop.
+
 #### `gov_f_gain`
+
+Feedforward gain for the governor PID loop.
+
 
 #### `gov_cyclic_ff_weight`
 #### `gov_collective_ff_weight`
