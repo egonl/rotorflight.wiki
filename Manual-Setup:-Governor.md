@@ -32,7 +32,7 @@ This is usually **the best choice**.
 
 ## Governor Setup
 
-* First enable `feature GOVERNOR`. Without the feature flag, no governor code gets executed.
+* First enable `feature GOVERNOR`. Without the feature flag, all governor functions are disabled.
 
 * Set the governor mode to the desired operating mode, as above.
 
@@ -42,7 +42,7 @@ This is usually **the best choice**.
 
     `set gov_gear_ratio = 10714`
 
-* Set maximum headspeed. Use a value that is known to be a maximum reasonable headspeed for this type of helicopter.
+* Set maximum headspeed. Use a value that is known to be a maximum reasonable headspeed for the type of a helicopter.
 
     **NOTE!** This value is also used for PID gain normalization. Please don't change it afterwards, as your gains will also change.
 
@@ -102,6 +102,28 @@ Unit is 0.1s.
 
 Typical value is 5..50.
 
+
+## Governor throttle input ranges
+
+With the governor, the transmitter throttle channel is controlling the governor, rather than the ESC directly.
+
+Depending in which range the throttle value falls into, the governor will function differently.
+
+#### `THROTTLE` < `min_check`
+
+This throttle value indicates _throttle hold_ (throttle cut) condition. It's guaranteed that all motors are stopped immediately. The throttle output from the governor is guaranteed to be zero.
+
+**NOTE!** Make sure your transmitter is sending a value lower than `min_check` when _throttle hold_ is activated.
+
+**NOTE!** Throttle hold **SHOULD NOT** be used for autorotation.
+
+#### `min_check` < `THROTTLE` < `10%`
+
+
+
+#### `10%` < `THROTTLE` < `20%`
+
+ 
 
 ## Governor PID Tuning
 
