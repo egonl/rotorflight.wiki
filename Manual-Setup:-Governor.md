@@ -86,7 +86,7 @@ Unit is seconds.
 
 #### `gov_lost_headspeed_timeout`
 
-If headspeed rpm signal is lost, the governor enters a intermediate state where it is waiting for the rpm signal to return. If the signal returns before this timeout expires, the spoolup is done with the recovery acceleration. If this timeout expires, the governor enters the _idle_ state, and any future spoolup would happen with the slow spoolup acceleration. 
+If the headspeed rpm signal is lost, the governor enters an intermediate state where it is waiting for the rpm signal to return. If the signal returns before this timeout expires, the spoolup is done with the recovery acceleration. If the timeout expires, the governor enters the _idle_ state, and any future spoolup would happen with the default (slow) spoolup acceleration. 
 
 Unit is 0.1s.
 
