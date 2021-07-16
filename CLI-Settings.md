@@ -122,7 +122,7 @@ Cyclic feedforward weight for PID/F.
 
 #### `gov_ff_exponent = <value>`
 
-Feedforward exponent (x100) for the blade angle to drag estimation. Typically 120..180 (1.4..1.8).
+Feedforward exponent (x100) for the blade angle to drag estimation. Typically 120..180 (1.2..1.8).
 
 #### `gov_vbat_offset = <value>`
 
