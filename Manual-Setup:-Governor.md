@@ -166,3 +166,9 @@ Feedforward gain for the governor PID loop.
 #### `gov_cyclic_ff_weight`
 #### `gov_collective_ff_weight`
 
+TBD
+
+
+## Governor State
+
+TBD
