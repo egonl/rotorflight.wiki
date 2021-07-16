@@ -83,6 +83,14 @@ The governor must have been active at least this many seconds, before autoration
 
 Unit is seconds.
 
+#### `gov_autorotation_timeout`
+
+In the _autorotation _state, if high throttle returns before this timeout expires, the spoolup is done with bailout acceleration.
+After the expiration, the governor enters the _idle_ state, and any subsequent spoolup is slow.
+
+Unit is 0.1s.
+
+Typical value is 10..100.
 
 #### `gov_lost_headspeed_timeout`
 
@@ -166,7 +174,17 @@ Feedforward gain for the governor PID loop.
 #### `gov_cyclic_ff_weight`
 #### `gov_collective_ff_weight`
 
-TBD
+The relative weights for cyclic and collective feedforward, respectively.
+
+Typical value 10..100.
+
+
+#### `gov_pwr_filter`
+#### `gov_rpm_filter`
+
+The inputs to the governor must be clean from excess noise. Both the voltage and RPM input are filtered with a BIQUAD filter, with the frequency cutoffs set by these variables.
+
+Typical values 5..50Hz
 
 
 ## Governor State
