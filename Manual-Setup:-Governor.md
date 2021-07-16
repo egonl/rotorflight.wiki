@@ -148,7 +148,7 @@ In this range, the governor is in _idle_ or _autorotation_ state, and the output
 In this range, the governor is in _active_ state, and the requested rpm is 20%..100% of the `gov_max_headspeed`.
 
 
-## Governor PID Tuning
+## Governor Tuning
 
 #### `gov_gain`
 
@@ -170,7 +170,6 @@ D-gain for the governor PID loop.
 
 Feedforward gain for the governor PID loop.
 
-
 #### `gov_cyclic_ff_weight`
 #### `gov_collective_ff_weight`
 
@@ -178,13 +177,12 @@ The relative weights for cyclic and collective feedforward, respectively.
 
 Typical value 10..100.
 
-
 #### `gov_pwr_filter`
 #### `gov_rpm_filter`
 
-The inputs to the governor must be clean from excess noise. Both the voltage and RPM input are filtered with a BIQUAD filter, with the frequency cutoffs set by these variables.
+The inputs to the governor must be clean from excess noise. Both the voltage and RPM input are filtered with a BIQUAD filter, with the frequency cutoffs set by these variables. 
 
-Typical values 5..50Hz
+For TREX-450, 10Hz is a suitable value. Smaller helis may need higher cutoffs, as they have less momentum in the rotor.
 
 
 ## Governor State
