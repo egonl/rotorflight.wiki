@@ -41,7 +41,7 @@ The CLI settings are the following. Each settings contains 16 values, one for ea
 
 ## Filter Configurator Spreadsheet
 
-There is a [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1okLBce-oCK-Da0NBib7aiJ-PN9dEPEPXW6i4CoU36iA) for auto-generating the filter configuration. You need to take a private copy of it before you can use it.
+There is a [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1nUFxGSgTblNafTECh5KYxpQvJMWZ4Nu-AmBK6aDAcXw) for auto-generating the filter configuration. You need to take a private copy of it before you can use it.
 
 
 ## Typical configurations
