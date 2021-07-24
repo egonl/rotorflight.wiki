@@ -1,5 +1,4 @@
-
-In Rotorflight, the governor also provides other headspeed and motor related features, like slow spoolup, autorotation control, battery voltage drop compensation, and fault detection and recovery.
+> ### The purpose of the governor is to maintain constant headspeed regardless of flight inputs, flying conditions, battery voltage, external disturbances, etc.
 
 See the [Governor Wiki page](https://github.com/rotorflight/rotorflight/wiki/Governor) for details.
 
