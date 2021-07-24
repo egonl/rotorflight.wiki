@@ -1,6 +1,6 @@
-> ### The purpose of the governor is to maintain constant headspeed regardless of flight inputs, flying conditions, battery voltage, external disturbances, etc.
+> ### The purpose of the governor is to maintain a constant headspeed regardless of flight inputs, flying conditions, battery voltage, external disturbances, etc.
 
-In Rotorflight, the governor also provides other headspeed and motor related features, like slow spoolup, autorotation control, battery voltage drop compensation, and fault detection and recovery.
+In Rotorflight, the governor also provides other motor related features, like slow spoolup, autorotation control, battery voltage drop compensation, and fault detection and recovery.
 
 
 ## Governor Feature
@@ -8,7 +8,6 @@ In Rotorflight, the governor also provides other headspeed and motor related fea
 The governor can be turned ON/OFF with the feature flag `feature GOVERNOR`. 
 
 If the feature flag is disabled, all governor functions are disabled, and there is no output to `STABILIZED_THROTTLE` in the mixer.
-
 
 
 ## Governor Modes
