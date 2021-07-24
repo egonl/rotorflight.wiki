@@ -2,10 +2,18 @@
 
 In Rotorflight, the governor also provides other headspeed and motor related features, like slow spoolup, autorotation control, battery voltage drop compensation, and fault detection and recovery.
 
-The governor has multiple operating _modes_, each using a slightly different equation for the throttle control. All governed modes are based on a PID control loop.
+
+## Governor Feature
+
+The governor can be turned ON/OFF with the feature flag `feature GOVERNOR`. 
+
+If the feature flag is disabled, all governor functions are disabled, and there is no output to `STABILIZED_THROTTLE` in the mixer.
+
 
 
 ## Governor Modes
+
+The governor has multiple operating _modes_, each using a slightly different method for the throttle control in the PID loop.
 
 #### `OFF`
 
@@ -29,28 +37,20 @@ Like _mode1_, but with battery voltage compensation. The PID loop does not need 
 
 This is usually **the best choice**.
 
+## Governor Basic Settings
 
-## Governor Setup
+#### `gov_max_headspeed`
 
-* First enable `feature GOVERNOR`. Without the feature flag, all governor functions are disabled.
+The governor target headspeed is calculated by multiplying the `gov_max_headspeed` setting with the throttle input signal. Thus, this is the highest headspeed that the governor would ever try to maintain, when the throttle input is at 100%.
 
-* Set the governor mode to the desired operating mode, as above.
+This setting is _also_ used in the PID loop, as a reference for gain normalization.
 
-    `set gov_mode = MODE2`
+It is preferable to set this to a known maximum value for the type of the helicopter, and try not to change it afterwards, as it will affect the PID loop gains and normalization.
 
-* Set the motor-to-head gearing ratio. For example, a TREX-450 with 150:14T gearing would be
 
-    `set gov_gear_ratio = 10714`
+#### `gov_gear_ratio`
 
-* Set maximum headspeed. Use a value that is known to be a maximum reasonable headspeed for the type of a helicopter.
-
-    **NOTE!** This value is also used for PID gain normalization. Please don't change it afterwards, as your gains will also change.
-
-    `set gov_max_headspeed = 3400`
-
-* Configure your transmitter throttle output for the desired headspeed.
-
-* Tweak the timeouts and spoolup acceleration to your liking. See below.
+This setting defines the gearing ratio between the motor #1 and the main rotor (x1000). For example, Trex-450 with 150:14 gearing would have `set gov_gear_ratio = 10714`.
 
 
 ## Governor acceleration limits and timeouts
@@ -111,41 +111,6 @@ Unit is 0.1s.
 Typical value is 5..50.
 
 
-## Governor throttle input ranges
-
-With the governor, the transmitter throttle channel is controlling the governor, rather than the ESC directly.
-
-Depending in which range the throttle value falls into, the governor will function differently.
-
-#### THROTTLE < `min_check`
-
-This throttle value indicates _throttle hold_ (throttle cut) condition. It's guaranteed that all motors are stopped immediately. The throttle output from the governor is guaranteed to be zero.
-
-**NOTE!** Make sure your transmitter is sending a value lower than `min_check` when _throttle hold_ is activated.
-
-**NOTE!** Throttle hold **SHOULD NOT** be used for autorotation.
-
-#### `min_check` < THROTTLE < `1100us`
-
-In this range, the governor is in _idle_ or _autorotation_ state, and the output is zero - the main motor is stopped. 
-
-**NOTE!** Motorized tail is fully active in this range.
-
-**NOTE!** If you want to perform autorotation with the main motor stopped, use this range!
-
-
-#### `1100us` < THROTTLE < `1200us`
-
-In this range, the governor is in _idle_ or _autorotation_ state, and the output is in 0% - 10%, increasing linearly through the range.
-
-**NOTE!** Motorized tail is fully active in this range.
-
-**NOTE!** If you want to perform autorotation with the main motor running, use this range!
-
-
-#### `1200us` < THROTTLE < `2000us`
-
-In this range, the governor is in _active_ state, and the requested rpm is 20%..100% of the `gov_max_headspeed`.
 
 
 ## Governor Tuning
@@ -183,6 +148,43 @@ Typical value 10..100.
 The inputs to the governor must be clean from excess noise. Both the voltage and RPM input are filtered with a BIQUAD filter, with the frequency cutoffs set by these variables. 
 
 For TREX-450, 10Hz is a suitable value. Smaller helis may need higher cutoffs, as they have less momentum in the rotor.
+
+
+## Governor throttle input ranges
+
+With the governor, the transmitter throttle channel is controlling the governor, rather than the ESC directly.
+
+Depending in which range the throttle value falls into, the governor will function differently.
+
+#### THROTTLE < `min_check`
+
+This throttle value indicates _throttle hold_ (throttle cut) condition. It's guaranteed that all motors are stopped immediately. The throttle output from the governor is guaranteed to be zero.
+
+**NOTE!** Make sure your transmitter is sending a value lower than `min_check` when _throttle hold_ is activated.
+
+**NOTE!** Throttle hold **SHOULD NOT** be used for autorotation.
+
+#### `min_check` < THROTTLE < `1100us`
+
+In this range, the governor is in _idle_ or _autorotation_ state, and the output is zero - the main motor is stopped. 
+
+**NOTE!** Motorized tail is fully active in this range.
+
+**NOTE!** If you want to perform autorotation with the main motor stopped, use this range!
+
+
+#### `1100us` < THROTTLE < `1200us`
+
+In this range, the governor is in _idle_ or _autorotation_ state, and the output is in 0% - 10%, increasing linearly through the range.
+
+**NOTE!** Motorized tail is fully active in this range.
+
+**NOTE!** If you want to perform autorotation with the main motor running, use this range!
+
+
+#### `1200us` < THROTTLE < `2000us`
+
+In this range, the governor is in _active_ state, and the requested rpm is 20%..100% of the `gov_max_headspeed`.
 
 
 ## Governor State
