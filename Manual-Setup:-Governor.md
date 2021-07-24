@@ -1,6 +1,8 @@
 > ### The purpose of the governor is to maintain constant headspeed regardless of flight inputs, flying conditions, battery voltage, external disturbances, etc.
 
-See the [Governor Wiki page](https://github.com/rotorflight/rotorflight/wiki/Governor) for details.
+This page provides minimal instructions how to get started with the governor.
+
+For details, see the [Governor Wiki page](https://github.com/rotorflight/rotorflight/wiki/Governor).
 
 
 ## Governor Setup
