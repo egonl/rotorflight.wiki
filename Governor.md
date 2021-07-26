@@ -14,7 +14,7 @@ If the feature flag is disabled, all governor functions are disabled, and there 
 
 The governor has multiple operating _modes_, each using a slightly different method for the throttle control in the PID loop.
 
-The mode is set with the `gov_mode` setting, e.g. `set gov_mode = MODE2`
+The mode is selected with the `gov_mode` setting, e.g. `set gov_mode = MODE2`
 
 #### `OFF`
 
@@ -22,15 +22,15 @@ The governor is disabled, and the stabilized throttle output `ST` is always zero
 
 #### `PASSTHROUGH`
 
-The governor does not control headspeed, but provides all the aux functions, like slow spool up, autorotation bailout, error recovery. In the _active_ state, the receiver throttle channel is directly passed through to the stabilized throttle output `ST`.
+The governor does not control the headspeed, but provides all the aux functions, like slow spool up, autorotation bailout, and error recovery. In the _active_ state, the receiver throttle channel is directly passed through to the stabilized throttle output `ST`.
 
 #### `STANDARD`
 
-The governor is stabilizing the headspeed with a _standard_ PID control, similar to most ESCs. All aux functions are also available.
+The governor is stabilizing the headspeed with a _standard_ PID control, similar to most ESCs. All aux functions are also active.
 
 #### `MODE1`
 
-Like _standard_, but with collective/cyclic feedforward. This is similar to governors in most FBL systems.
+Like _standard_, but with collective/cyclic precompensation. This is similar to governors in most FBL systems.
 
 #### `MODE2`
 
