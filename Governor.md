@@ -14,7 +14,7 @@ If the feature flag is disabled, all governor functions are disabled, and there 
 
 The governor has multiple operating _modes_, each using a slightly different method for the throttle control in the PID loop.
 
-The mode is selected with the `gov_mode` setting, e.g. `set gov_mode = MODE2`
+The mode is selected with the `gov_mode` setting with one of the values below, e.g. `set gov_mode = MODE2`
 
 #### `OFF`
 
