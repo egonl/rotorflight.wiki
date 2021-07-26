@@ -190,7 +190,7 @@ In this range, the governor is in _active_ state, and the requested rpm is 20%..
 
 ## Governor State
 
-The governor state can be observed in the blackbox log. It is a good indication what the governor is trying to do.
+The governor internal state can be observed in the blackbox log. It is a good indication what the governor is trying to do.
 
 #### `OFF`
 
