@@ -188,4 +188,54 @@ In this range, the governor is in _active_ state, and the requested rpm is 20%..
 
 ## Governor State
 
-TBD
+The governor state can be observed in the blackbox log. It is a good indication what the governor is trying to do.
+
+#### `OFF`
+
+The governor is disabled and the throttle output is zero.
+
+#### `IDLE`
+
+The governor is idle, because the input throttle is in the _idle_ range. The throttle ouput is as described above - 0..10%.
+
+#### `SPOOLING_UP`
+
+The input throttle has transitioned from low to high, and the governor is spooling up slowly.
+
+#### `ACTIVE`
+
+The governor has reached the target headspeed and is actively maintaining it.
+
+#### `LOST_THROTTLE`
+
+The throttle signal has suddenly dropped from high to low. If the throttle returns quickly, a recovery spoolup is performed.
+
+This state is for convenience, when the pilot accidentially hits throttle hold, and then realises the mistake.
+
+#### `LOST_HEADSPEED`
+
+The RPM input signal is lost. The governor will wait for a little while for the signal to return, before spooling down.
+
+It the signal returns quickly, a recovery spoolup is performed.
+
+#### `RECOVERY`
+
+The governor is performing a recovery spoolup after one of the conditiona above.
+
+#### `AUTOROTATION`
+
+The throttle has dropped from high to the autorotation range. The governor is expecting the throttle to return once the autorotation has been performed. Once the throttle return, the governor moves to the state below.
+
+#### `AUTOROTATION_BAILOUT`
+
+Throttle has returned while in `AUTOROTATION` state, and the governor is performing a autorotation bailout.
+
+
+
+
+
+
+
+
+
+
