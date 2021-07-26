@@ -19,6 +19,6 @@ Finally, click "Flash Firmware".
 
 ## Using _make_ with the firmware source package
 
-If you are developing the firmware, you can simply type "make dfu_flash" or "make dfu_erase_and_flash" on the command prompt in Linux.
+If you are developing the firmware, you can simply type `make dfu_flash` or `make dfu_erase_and_flash` on the command prompt in Linux.
 
 
