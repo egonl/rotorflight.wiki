@@ -7,7 +7,13 @@ For details, see the [Governor Wiki page](https://github.com/rotorflight/rotorfl
 
 ## Governor Setup
 
-* First enable `feature GOVERNOR`. Without the feature flag, all governor functions are disabled.
+* Set the motor magnetic pole count for each motor in use (total four motors possible).
+
+    `set motor_poles = 14,12,8,8`
+
+    **NOTE!** DOUBLE CHECK that your values are correct!
+
+* Enable `feature GOVERNOR`. Without the feature flag, all governor functions are disabled.
 
 * Set the governor mode to the desired operating mode. Usually you want `MODE2`.
 
