@@ -14,6 +14,8 @@ If the feature flag is disabled, all governor functions are disabled, and there 
 
 The governor has multiple operating _modes_, each using a slightly different method for the throttle control in the PID loop.
 
+The mode is set with the `gov_mode` setting, e.g. `set gov_mode = MODE2`
+
 #### `OFF`
 
 The governor is disabled, and the stabilized throttle output `ST` is always zero. The throttle signal must be routed to the ESC from another source, for example from the receiver throttle channel (`RT`).
