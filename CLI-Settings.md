@@ -148,12 +148,6 @@ Offset for battery voltage compensation. Leave it to zero unless you have plenty
 
 ## PID/F Profile Settings
 
-#### `pitch_lpf = <Hz>`
-#### `roll_lpf = <Hz>`
-#### `yaw_lpf = <Hz>`
-
-Extra filtering on PID pitch/roll/yaw axis.
-
 #### `yaw_cyclic_ff_gain = <value>`
 #### `yaw_collective_ff_gain  = <value>`
 #### `yaw_collective_ff_impulse_freq  = <hz>`
