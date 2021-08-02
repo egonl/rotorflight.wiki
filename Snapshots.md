@@ -9,13 +9,17 @@ In github, snapshots are automatically built, and have associated binaries avail
 
 As snapshots are generated during the development cycle, there can be lots of changes in the software between any two snapshots. It is important **NOT** to mix components from different snapshots - usually they are not compatible.
 
-Please find the snapshots here:
+Please find links to the snapshots builds below.
 
 - rotorflight-firmware [snapshots](https://github.com/rotorflight/rotorflight-firmware/actions/workflows/snapshot.yml) 
 
 - rotorflight-configurator [snapshots](https://github.com/rotorflight/rotorflight-configurator/actions/workflows/snapshot.yml)
 
 - rotorflight-blackgox [snapshots](https://github.com/rotorflight/rotorflight-blackbox/actions/workflows/snapshot.yml)
+
+> **NOTE!** Please pay attention that you are downloading the _build_ _artifacts_, i.e. the installers for the apps, or the firmware zip file, rather than the source code! 
+
+> **NOTE!** You must be logged into github for accessing the snapshots.
 
 
 ### WARNING! Flashing a snapshot will erase your configuration
