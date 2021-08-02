@@ -6,6 +6,7 @@
 - The configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/actions/runs/1090184083).
 - The blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/actions/runs/1090188030).
 
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
 
 Changes to the firmware:
 - Add _rescue_ function
