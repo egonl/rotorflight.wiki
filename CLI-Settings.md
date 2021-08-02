@@ -14,6 +14,10 @@ Main rotor rotation direction: Clock-wise (CW) or counter-clock-wise (CCW).
 
 Set to `MOTORIZED` you your tail has a separate motor.
 
+#### `tail_motor_idle = <value>`
+
+Minimum throttle for the tail motor, for preventing it to stop in flight.
+
 #### `motor_poles = <value>,<value>,<value>,<value>`
 
 Number of magnetic poles in the motor. One value for each (possible) motor.
