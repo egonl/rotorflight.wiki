@@ -34,6 +34,10 @@ Type of normalization applied to rates vs. rotor speed.
 
 I-term decay rate when not fully spooled up. Prevents tipping over on the ground.
 
+#### `rescue_collective = <value>`
+
+Collective value for rescue function.
+
 
 ## Governor settings
 
