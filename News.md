@@ -8,7 +8,6 @@
 
 
 Changes to the firmware:
-
 - Add _rescue_ function
 - Add motorized tail support
 - Add rate normalization with three options: absolute, linear, natural
@@ -17,7 +16,6 @@ Changes to the firmware:
 - Adjust PID default values
 
 Changes to the Configurator:
-
 - Visual fixes
 - Refactor Motors tab
 - Add 250Hz and 125Hz Blackbox log speed
@@ -27,7 +25,6 @@ Changes to the Configurator:
 - Fix welcome page links
 
 Changes to the Blackbox:
-
 - Rebase to latest Betaflight Blackbox
 - Add Rotorflight icons and colours
 - Fix Rotorflight firmware detection
