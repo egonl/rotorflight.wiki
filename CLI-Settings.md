@@ -10,9 +10,9 @@ Please refer to [Betaflight Wiki](https://github.com/betaflight/betaflight/wiki)
 
 Main rotor rotation direction: Clock-wise (CW) or counter-clock-wise (CCW).
 
-#### `motor_tail = ON|OFF`
+#### `tail_rotor_mode = VARIABLE|MOTORIZED`
 
-Set to ON if tail has a separate motor.
+Set to `MOTORIZED` you your tail has a separate motor.
 
 #### `motor_poles = <value>,<value>,<value>,<value>`
 
@@ -22,7 +22,7 @@ Number of magnetic poles in the motor. One value for each (possible) motor.
 
 LPF cutoffs for motor RPM measurement filters, one for each (possible) motor.
 
-#### `normalization_mode = NONE|LINEAR|ABSOLUTE`
+#### `rate_normalizatione = ABSOLUTE|LINEAR|NATURAL`
 
 Type of normalization applied to rates vs. rotor speed.
 
