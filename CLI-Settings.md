@@ -26,7 +26,7 @@ Number of magnetic poles in the motor. One value for each (possible) motor.
 
 LPF cutoffs for motor RPM measurement filters, one for each (possible) motor.
 
-#### `rate_normalizatione = ABSOLUTE|LINEAR|NATURAL`
+#### `rate_normalization = ABSOLUTE|LINEAR|NATURAL`
 
 Type of normalization applied to rates vs. rotor speed.
 
