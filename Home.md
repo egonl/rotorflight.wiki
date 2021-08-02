@@ -16,6 +16,10 @@ using it for anything else than development purposes.
 Having said that, anybody willing to sacrifice the time and money is more than welcome to join the development effort!
 Please see [Contributing](https://github.com/rotorflight/rotorflight/wiki/Contributing) for details how to get started.
 
+# Download Latest Version
+
+Please see [News](https://github.com/rotorflight/rotorflight/wiki/News) for snapshot information and download links.
+
 # Current Status
 
 Right now the devs are working on improving the documentation (this Wiki), so that more people
