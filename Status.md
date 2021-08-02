@@ -13,6 +13,7 @@ The Rotorflight firmware is already functional, and is flying smoothly.
 * Generic mixer (swash mixing, custom mixing)
 * Flexible servo configuration
 * Tail feedforward (from roll, pitch, and collective)
+* Motorized tail
 * Governor (multiple modes, lots of config options)
 * Piro compensation
 * RPM sensor input
@@ -26,8 +27,7 @@ The Rotorflight firmware is already functional, and is flying smoothly.
 
 ## Under development
 
-* Rescue
-* Motor tail (ready, to be tested)
+* Rescue (first iteration is working!)
 * Governor/torque assisted tail
 * Separate CW/CCW tail gains
 
@@ -46,7 +46,8 @@ The Rotorflight firmware is already functional, and is flying smoothly.
 
 # Configurator
 
-The rotorflight-configurator is currently working **ONLY** in CLI mode. The GUI is functional, but changing settings is still buggy. Some features are missing.
+The rotorflight-configurator is now working, but many helicopter features are **ONLY** available in CLI mode.
+The GUI is functional, and everything you see is supposed to be working.
 
 Currently setup **MUST be performed via the CLI.**
 
@@ -62,13 +63,14 @@ Currently setup **MUST be performed via the CLI.**
 * Rates tab (refactored)
 * Gyro tab (refactored)
 * Beepers tab (split from config)
+* Motors tab (refactored)
+* Governor (added to Motors tab)
+* Adjustments (fixed)
 
 ## Under development
 
 * Firmware online access
-* Motors tab
-* Governor
-* Mixer
+* Mixer & swash config
 * Heli settings
 
 
@@ -81,18 +83,19 @@ Currently setup **MUST be performed via the CLI.**
 
 # Blackbox Explorer
 
-Rotorflight-blackbox is fully functional. It's only missing a final touch on look&feel.
+Rotorflight-blackbox is fully functional. There should be not major issues.
 
 ## Done
 
 * Motor support (for helis)
 * Servo support (for helis)
 * Governor support
-* Minor fixes
+* Rotorflight look&feel
+* Rotorflight firmware detection
+* Minor fixes here and there
 
 ## Under development
 
 * Replace drone attitude indicator with a heli
-* Rotorflight look&feel
-* Minor fixes
+* Use headspeed instead of throttle in the FFT waterfall
 
