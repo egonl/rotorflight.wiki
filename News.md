@@ -1,3 +1,30 @@
+## Rotorflight snapshot 20210808 available
+
+**NOTE!** You must be logged in to Github before you can download the snapshot build artifacts.
+
+**NOTE!** This snapshot is for fixing a few bugs in the previous snapshot. There are no new features.
+
+- The firmware is available to download [here](https://github.com/rotorflight/rotorflight-firmware/actions/runs/1110111656).
+- The configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/actions/runs/1110142523).
+- The blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/actions/runs/1110129898).
+
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+
+Changes to the firmware:
+- Fix governor spoolup bug with lost RPM
+- Fix motor output saturation check
+- Add governor ramp disable option
+- Add extra filter on PID error term
+
+Changes to the Configurator:
+- Fix Profiles tab corrupting the config
+- Generate win64 binary instead of win32
+
+Changes to the Blackbox:
+- NO CHANGES
+
+***
+
 ## Rotorflight snapshot 20210802 available
 
 **NOTE!** You must be logged in to Github in order to download the snapshot build artifacts.
