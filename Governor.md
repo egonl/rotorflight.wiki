@@ -18,7 +18,7 @@ The mode is selected with the `gov_mode` setting with one of the values below, e
 
 #### `OFF`
 
-The governor is disabled, and the stabilized throttle output `ST` is always zero. The throttle signal must be routed to the ESC from another source, for example from the receiver throttle channel (`RT`).
+The governor is disabled, and the stabilized throttle output `ST` is always zero. In the mixer, the throttle signal must be routed to the ESC from another source, for example from the receiver throttle channel (`RT`).
 
 #### `PASSTHROUGH`
 
@@ -60,7 +60,7 @@ There are multiple settings for controlling the acceleration limits and various 
 
 #### `gov_spoolup_time`
 
-This is an acceleration limit used for spooling up. It sets the acceleration limit that is equivalent to total time for spooling up from zero to max headspeed. The unit is 0.1s.
+This is an acceleration limit used for spooling up. It sets the acceleration limit that is equivalent to total time for spooling up from zero to max headspeed. The unit is 0.1s. Value 0 disables the limit.
 
 For example, with a value of 30 and max headspeed of 3000rpm, the acceleration would be 3000 / (30 * 0.1) = 1000 rpm/s.
 
@@ -110,8 +110,6 @@ When the throttle input (from receiver) goes to zero, the governor enters an int
 Unit is 0.1s.
 
 Typical value is 5..50.
-
-
 
 
 ## Governor Tuning
