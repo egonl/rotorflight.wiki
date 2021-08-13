@@ -28,8 +28,9 @@ The Rotorflight firmware is already functional, and is flying smoothly.
 ## Under development
 
 * Rescue (first iteration is working!)
-* Governor/torque assisted tail
+* Governor/torque assisted tail (TALY)
 * Separate CW/CCW tail gains
+* Swashring
 
 
 ## For the future
@@ -65,7 +66,7 @@ Currently setup **MUST be performed via the CLI.**
 * Beepers tab (split from config)
 * Motors tab (refactored)
 * Governor (added to Motors tab)
-* Adjustments (fixed)
+* Adjustments (refactored)
 
 ## Under development
 
