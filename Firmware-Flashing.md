@@ -2,13 +2,6 @@
 
 A quick reference of the most commonly used methods can be found below.
 
-## Using RotorFlight Configurator
-
-The easiest option is to use Configurator Firmware Flasher to select, download, and flash the firmware all-in-one go.
-
-**NOTE!** This is not implemented YET.
-
-
 ## Using RotorFlight Configurator Firmware Flasher with a firmware file
 
 First, download a firmware [release](https://github.com/rotorflight/rotorflight-firmware/releases) or a firmware [snapshot](https://github.com/rotorflight/rotorflight-firmware/actions).
