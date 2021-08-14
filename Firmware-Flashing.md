@@ -2,6 +2,11 @@
 
 A quick reference of the most commonly used methods can be found below.
 
+## Using RotorFlight Configurator automatic Firmware Flasher
+
+#### This feature has not been implemented yet - it's still showing Betaflight firmware files!
+
+
 ## Using RotorFlight Configurator Firmware Flasher with a firmware file
 
 First, download a firmware [release](https://github.com/rotorflight/rotorflight-firmware/releases) or a firmware [snapshot](https://github.com/rotorflight/rotorflight-firmware/actions).
