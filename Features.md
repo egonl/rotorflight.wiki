@@ -1,4 +1,3 @@
-
 In Betaflight and Rotorflight, certain features can be turned OFF/ON with the `feature` CLI command or Feature switches in the GUI.
 
 There are minor differences between Rotorflight and Betaflight. Below is a list of all features supported by Rotorflight.
@@ -6,33 +5,33 @@ There are minor differences between Rotorflight and Betaflight. Below is a list 
 Please refer to [Betaflight Wiki](https://github.com/betaflight/betaflight/wiki) for further details.
 
 
+### Types of RX supported. 
+
 #### `RX_PPM`
 #### `RX_PARALLEL_PWM`
 #### `RX_SERIAL`
 #### `RX_SPI`
 #### `RX_MSP`
 
-Types of RX supported. Same as in Betaflight.
+Same functionality as in Betaflight. These can be accessed via the Receiver tab in Rotorflight configurator from the Receiver Mode drop down.
 
 #### `RSSI_ADC`
 
-Enable RSSI voltage level input from the receiver.
+Enable RSSI voltage level input from the receiver. This is used to provide [[RSSI|https://github.com/betaflight/betaflight/blob/master/docs/Rssi.md#rssi-adc]] telemetry.
 
 #### `LED_STRIP`
 
-Enable LED strip control.
+Enable LED strip control. [[https://github.com/betaflight/betaflight/blob/master/docs/LedStrip.md]]
 
 #### `OSD`
-
 Enable Video OSD support.
 
 #### `GPS`
-
 Enable GPS support.
 
 #### `TELEMETRY`
 
-Enable RX/TX telemetry (serial output).
+Enable RX/TX [[Telemetry|https://github.com/betaflight/betaflight/blob/master/docs/Telemetry.md]] (serial output).
 
 #### `RANGEFINDER`
 
@@ -40,15 +39,15 @@ Enable sonar/rangefinder support.
 
 #### `SOFTSERIAL`
 
-Enable extra serial ports implemented in software.
+Enable extra [[serial|https://github.com/betaflight/betaflight/blob/master/docs/Serial.md]] ports implemented in software.
 
 #### `GOVERNOR`
 
-Enable rotor speed governor.
+Enable the [[governor|https://github.com/rotorflight/rotorflight/wiki/Governor]] to control rotor head speed via the flight controller.
 
 #### `ESC_SENSOR`
 
-Enable ESC sensor (telemetry serial input).
+Enable [[ESC_sensor|https://github.com/betaflight/betaflight/wiki/ESC-Telemetry]] (telemetry of ESC data via serial input).
 
 #### `FREQ_SENSOR`
 
@@ -61,4 +60,3 @@ Enable gyro signal notch filtering based on spectrum analysis.
 #### `RPM_FILTER`
 
 Enable gyro signal notch filtering based on motor/rotor RPM.
-
