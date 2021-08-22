@@ -18,11 +18,11 @@ Set to `MOTORIZED` you your tail has a separate motor.
 
 Minimum throttle for the tail motor, for preventing it to stop in flight.
 
-#### `motor_poles = <value>,<value>,<value>,<value>`
+#### `motor_poles = <value>,...`
 
 Number of magnetic poles in the motor. One value for each (possible) motor.
 
-#### `motor_rpm_lpf = <Hz>,<Hz>,<Hz>,<Hz>`
+#### `motor_rpm_lpf = <Hz>,...`
 
 LPF cutoffs for motor RPM measurement filters, one for each (possible) motor.
 
@@ -37,6 +37,10 @@ I-term decay rate when not fully spooled up. Prevents tipping over on the ground
 #### `rescue_collective = <value>`
 
 Collective value for rescue function.
+
+#### `swash_ring = <value>`
+
+Circular limiter for pitch&roll. Value 0 indicates no limit. Value 100 is full circle.
 
 
 ## Governor settings
