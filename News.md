@@ -21,6 +21,7 @@ Changes to the Configurator:
 - Important Betaflight changes integrated
 - Adjustments tab rewritten to match the firmware
 - Servo tab rewritten with Servo Override
+- Rates tab reorganized
 - Enable Arming added to System tab
 - Misc fixes
 
