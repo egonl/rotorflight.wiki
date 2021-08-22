@@ -1,3 +1,34 @@
+## Rotorflight snapshot 20210822 available
+
+**NOTE!** You must be logged in to Github before you can download the snapshot build artifacts.
+
+**NOTE!** This snapshot has a few new features. You will need to adjust your config to match!
+
+- The firmware is available to download [here](https://github.com/rotorflight/rotorflight-firmware/actions/runs/1155828726).
+- The configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/actions/runs/1155829282).
+- The blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/actions/runs/1155829473).
+
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+
+Changes to the firmware:
+- Fix ANGLE and HORIZON modes bug
+- Rc adjustments rewritten. Easier to configure and more features.
+- Swash ring functionality added.
+- A few fixes not affecting normal operation
+
+Changes to the Configurator:
+- Many framework updates
+- Important Betaflight changes integrated
+- Adjustments tab rewritten to match the firmware
+- Servo tab rewritten with Servo Override
+- Enable Arming added to System tab
+- Misc fixes
+
+Changes to the Blackbox:
+- NO CHANGES
+
+***
+
 ## Rotorflight snapshot 20210808 available
 
 **NOTE!** You must be logged in to Github before you can download the snapshot build artifacts.
