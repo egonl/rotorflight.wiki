@@ -1,4 +1,5 @@
 (pkaig)
+
 Several features of Rotorflight require telemetry data for the motor speed such as the Govenor and RPM Filtering. One method for the FC to get this motor Speed is via Bi_directional Dshot  [[More details on Bi-directional Dshot and RPM filtering at betaflight |https://github.com/betaflight/betaflight/wiki/Bidirectional-DSHOT-and-RPM-Filter]]  
 
 ### Bi-directional Dshot
