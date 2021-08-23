@@ -3,7 +3,7 @@
 To control the main motor of your model, the mixer must be configured using the CLI:
 
     # Mix the Stabilized Throttle (ST) into Motor 1:
-    mixer rule 9 set ST M1 1000 0
+    mixer rule 8 set ST M1 1000 0
 
     # Use the Stabilized Throttle at full range:
     mixer input ST 0 1000 1000
