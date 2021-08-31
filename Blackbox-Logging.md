@@ -1,5 +1,3 @@
-(egonl)
-
 Blackbox data can be logged to:
 * An SD card on the FC. This is probably the best way to log: it's fast and storage is only limited by the capacity of the SD card.
 * A flash chip on the FC. Logging is fast, but storage is limited and copying log files can be slow.
@@ -16,16 +14,6 @@ OpenLog is a [data logger developed by SparkFun](https://www.sparkfun.com/produc
 
 ### OpenLager
 OpenLager is a Blackbox [data logger developed by dRonin](https://github.com/d-ronin/openlager/wiki). It can log a lot faster (up to 2470kbps) and uses a write buffer. It's superior to OpenLog, and unless you're on a very tight budget there's no excuse not to use OpenLager.
-
-### F4 boards only: connecting uninverted SBUS to an RX pad to free up a TX pad
-Both OpenLog and OpenLager need to be connected to the TX pin of a free UART on the FC. That UART can't be used for anything else. Some F4 boards also have an SBUS input. This is usually an inverted RX input. For example, the JHEMCU GHF13AIO has a TX2 output pad and an SBUS input pad. However, that SBUS input pad is actually an inverted RX2. Since it's not possible to have two devices on the same UART, it's not possible to connect the logging device to TX2 and a receiver to SBUS/RX2. Either connect the logger to another TX or the SBUS receiver to another RX.
-
-SBUS is an inverted signal. The F4 processor can't invert input signals, so it needs an uninverted SBUS signal. For this you might need an external inverter, or maybe you can get an uninverted signal from the receiver itself. Then you can connect that uninverted signal to an RX pad. In case of the GHF13AIO you can connect the uninverted SBUS signal to RX1. This frees TX2 which you can then use for OpenLog/OpenLager.
-
-Uninverted SBUS / SmartPort signals:
-* [On FrSky receivers](https://oscarliang.com/uninverted-sbus-smart-port-frsky-receivers/)
-* [Simple external inverter](https://quadmeup.com/simplest-hardware-inverter-for-flight-controller/)
-* [External SmartPort Inverter](https://quadmeup.com/smartport-inverter-for-f4-flight-controllers/)
 
 ## Configure blackbox logging
 After you've connected OpenLog/OpenLager, you should configure your helicopter for logging in Rotorflight Configurator. First you have to specify which UART is connected to OpenLog/OpenLager. Go to _Serial Ports_ tab, then select _Blackbox logging_ under _Peripherals_ for the UART used for logging. For OpenLog, select a baudrate of 250kbps, for OpenLager select 2000kbps. Click _Save and Reboot_.
