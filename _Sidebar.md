@@ -18,6 +18,8 @@
  - [Mixer Inputs](Manual-Setup-Mixer-Inputs)
  - [Mixer Rules](Manual-Setup-Mixer-Rules)
  - [Servo Calibration](TODO)
+ - [Main Motor Setup](Setup-Main-Motor)
+ - [Tail Motor Setup](Setup-Tail-Motor)
 
 # Motors and ESC
 
