@@ -14,9 +14,9 @@
 # Configuration
 
  - [Receiver Setup](TODO)
- - [Servos](Manual-Setup:-Servos)
- - [Mixer Input](Manual-Setup: Mixer)
- - [Mixer Rules](Manual-Setup:-Mixer)
+ - [Servos](Manual-Setup-Servos)
+ - [Mixer Input](Manual-Setup-Mixer)
+ - [Mixer Rules](Manual-Setup-Mixer)
  - [Servo Calibration](TODO)
 
 # Motors and ESC
