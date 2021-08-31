@@ -24,7 +24,7 @@ See [CLI Commands](https://github.com/rotorflight/rotorflight/wiki/CLI-Commands#
 
     Adjust servo #1 trim to -10: `servo trim 1 -10 `
 
-- OPTIONAL: Check correct scale, 100% should give 60deg deflection
+- OPTIONAL: Check correct scale, 100% should give 60deg deflection, or 50% should give 30deg.
 
     Set servo #1 to 100%: `servo override 1 1000`
 
