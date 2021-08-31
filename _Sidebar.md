@@ -15,8 +15,8 @@
 
  - [Receiver Setup](TODO)
  - [Servos](Manual-Setup-Servos)
- - [Mixer Input](Manual-Setup-Mixer)
- - [Mixer Rules](Manual-Setup-Mixer)
+ - [Mixer Inputs](Manual-Setup-Mixer-Inputs)
+ - [Mixer Rules](Manual-Setup-Mixer-Rules)
  - [Servo Calibration](TODO)
 
 # Motors and ESC
