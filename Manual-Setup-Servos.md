@@ -1,5 +1,7 @@
 > The purpose of the servo configuration is to convert the _commanded servo angle_ into _servo PWM signal_.
 
+First you need to define servo resources and timers. Then connect the servos to the correct pads in the FC. Small servos can usually be powered by the FC, but for larger servos you might need a BEC. 
+
 See [CLI Commands](https://github.com/rotorflight/rotorflight/wiki/CLI-Commands#servo) for further details about the commands used.
 
 - If possible, do initial setup before installing servos to the frame
