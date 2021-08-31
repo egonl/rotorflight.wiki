@@ -2,8 +2,8 @@
 
 # Release Notes
 
+ - [News](News)
  - [Current Status](Status)
- - [Rotorflight Snapshots](News)
  - [Rotorflight Releases](Releases)
 
 # Getting Started
