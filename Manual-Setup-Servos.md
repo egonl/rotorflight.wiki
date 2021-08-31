@@ -1,5 +1,3 @@
-# THIS IS A SKELETON WIKI PAGE - IT IS WORK-IN-PROGRESS
-
 > The purpose of the servo configuration is to convert the _commanded servo angle_ into _servo PWM signal_.
 
 See [CLI Commands](https://github.com/rotorflight/rotorflight/wiki/CLI-Commands#servo) for further details about the commands used.
