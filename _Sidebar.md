@@ -27,11 +27,11 @@
 # PID Tuning, Rates & Filters
 
  - [Initial Tuning](TODO)
- - [Black Box Logging](External-Logging)
+ - [Blackbox Logging](Blackbox-Logging)
 
 # Receivers
 
- - [F4 Boards: Connecting Uninverted Signals](TODO)
+ - [F4 Boards: Connecting Uninverted Signals](F4-Uninverted-Signals)
 
 # Troubleshooting
 
