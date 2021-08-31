@@ -13,7 +13,7 @@
 
 # Configuration
 
- - [Receiver Setup](TODO)
+ - [Receiver Setup](Setup-Receiver)
  - [Servos](Manual-Setup-Servos)
  - [Mixer Inputs](Manual-Setup-Mixer-Inputs)
  - [Mixer Rules](Manual-Setup-Mixer-Rules)
