@@ -1,0 +1,1 @@
+One of the first things you should do is connect a receiver to the FC. Then, connect the FC to your computer and go to the *Receiver* tab in Rotorflight Configurator and configure your receiver. This is essentially the same procedure as in Betaflight. Check *Channel Map* and make sure the *Receiver Channels* respond as expected.
