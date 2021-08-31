@@ -9,7 +9,7 @@
 # Getting Started
  - [Downloading Snapshots](Snapshots)
  - [Installing Rotorflight Firmware](https://github.com/pkaig/rotorflight-wiki/wiki/Flashing-firmware-and-base-configuration)
- - [Installing ESC firmware](Bi-Directional-Dshot)
+ - [Installing ESC firmware](TODO)
 
 # Configuration
 
