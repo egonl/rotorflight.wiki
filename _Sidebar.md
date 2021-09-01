@@ -8,7 +8,7 @@
 
 # Getting Started
  - [Downloading Snapshots](Snapshots)
- - [Installing Rotorflight Firmware](https://github.com/pkaig/rotorflight-wiki/wiki/Flashing-firmware-and-base-configuration)
+ - [Installing Rotorflight Firmware](Installing-Rotorflight-Firmware)
  - [Installing ESC firmware](TODO)
 
 # Configuration
@@ -21,7 +21,7 @@
  - [Mixer Calibration](Manual-Setup-Mixer-Calibration)
  - [Motor Setup](Manual-Setup-Motors)
  - [Governor Setup](Governor)
- - [Filter Setup](Filtering)
+ - [Filter Setup](Filter)
 
 # Tuning
 
