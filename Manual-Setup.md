@@ -15,7 +15,7 @@
     * Rotorflight snapshots are [here](https://github.com/rotorflight/rotorflight-firmware/actions)
 
 3. Flash the firmware
-    * See [Firmware Flashing](https://github.com/rotorflight/rotorflight/wiki/Firmware-Flashing)
+    * See [Firmware Flashing](https://github.com/rotorflight/rotorflight/wiki/Installing-Rotorflight-Firmware)
 
 4. Create a hardware config file
     * Download the closest match from [Betaflight Unified Targets Repo](https://github.com/betaflight/unified-targets/tree/master/configs/default)
