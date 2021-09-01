@@ -9,7 +9,6 @@
 # Getting Started
  - [Downloading Snapshots](Snapshots)
  - [Installing Rotorflight Firmware](Installing-Rotorflight-Firmware)
- - [Firmware Flashing](Firmware-Flashing)
  - [Installing ESC Firmware](TODO)
 
 # Configuration
