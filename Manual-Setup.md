@@ -30,7 +30,7 @@
     * Serial ports
     * [System Features](Features)
     * [Gyro & board orientation](System-Configuration)
-    * Power: Voltage & current sensors
+    * Power: [Voltage & current sensors](Voltage-&-current-sensors)
     * [Receiver & Failsafe](Setup-Receiver)
     * AUX channels / Modes
     * Gyro Filtering
