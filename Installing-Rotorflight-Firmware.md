@@ -44,6 +44,6 @@ Ok, so after rebooting you are no longer able to connect to the FC via USB. This
     
 ![Boot Pins](https://github.com/rotorflight/rotorflight/blob/master/wiki/Firmware%20flashing%20and%20configuring/pic9.png)
 
-Rotorflight Configurator will display **DFU  - STM32 BOOTLOADER ** at the top of the page after a successful DFU connection. Click on the **Update Firmware** and follow the steps above to re-flash the firmware as required. 
+Rotorflight Configurator will display **DFU - STM32 BOOTLOADER** at the top of the page after a successful DFU connection. Click on the **Update Firmware** and follow the steps above to re-flash the firmware as required. 
   
 ![Boot Pins](https://github.com/rotorflight/rotorflight/blob/master/wiki/Firmware%20flashing%20and%20configuring/pic10.png)
