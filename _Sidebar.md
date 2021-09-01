@@ -17,9 +17,9 @@
  - [Servos](Manual-Setup-Servos)
  - [Mixer Inputs](Manual-Setup-Mixer-Inputs)
  - [Mixer Rules](Manual-Setup-Mixer-Rules)
- - [Servo Calibration](TODO)
- - [Main Motor Setup](Manually-Setup-Motors)
- - [Tail Motor Setup](Manually-Setup-Motors)
+ - [Servo Calibration](Manual-Setup-Servo-Calibration)
+ - [Main Motor Setup](Manual-Setup-Motors)
+ - [Tail Motor Setup](Manual-Setup-Motors)
 
 # Motors and ESC
 
