@@ -44,3 +44,8 @@
 # Development
  - [Compiling the Firmware](TODO)
  - [Contributing](https://github.com/rotorflight/rotorflight/wiki/Contributing)
+
+# Boards and Configuration Files
+ - [Play F4](TODO)
+ - [GHF13AIO](TODO)
+ - [iFlight SucceX-D Mini F7](TODO)
