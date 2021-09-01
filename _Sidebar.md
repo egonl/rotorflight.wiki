@@ -22,6 +22,7 @@
  - [Motor Setup](Manual-Setup-Motors)
  - [Governor Setup](Governor)
  - [Filter Setup](Filtering)
+ - [RPM Filters](RPM-Filter)
 
 # Tuning
 
