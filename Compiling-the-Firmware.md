@@ -13,7 +13,7 @@ Navigate to your local Rotorflight repository and use the following steps to pul
 
 ```
 $ git pull
-$ make clean STM32F411
+$ make clean TARGET=STM32F411
 $ make STM32F411
 ```
 
