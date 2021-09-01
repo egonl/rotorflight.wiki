@@ -39,7 +39,7 @@
 # Various
 
  - [Bidirectional DSHOT](Bi-Directional-Dshot)
- - [F4 and Inverted SignalsSignals](F4-and-Inverted-Signals)
+ - [F4 and Inverted Signals](F4-and-Inverted-Signals)
 
 # Development
  - [Compiling the Firmware](TODO)
