@@ -40,7 +40,7 @@
 
 # Various
 
- - [Bidirectional DSHOT](Bi-Directional-Dshot)
+ - [Bidirectional DSHOT](Bidirectional-Dshot)
  - [F4 and Inverted Signals](F4-and-Inverted-Signals)
 
 # Development
