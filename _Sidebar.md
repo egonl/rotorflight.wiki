@@ -44,8 +44,8 @@
  - [F4 and Inverted Signals](F4-and-Inverted-Signals)
 
 # Development
- - [Compiling the Firmware](TODO)
- - [Contributing](https://github.com/rotorflight/rotorflight/wiki/Contributing)
+ - [Compiling the Firmware](Compiling-the-Firmware)
+ - [Contributing](Contributing)
 
 # Boards and Configuration Files
  - [Play F4](TODO)
