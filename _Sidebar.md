@@ -12,24 +12,28 @@
  - [Installing ESC firmware](TODO)
 
 # Configuration
-
+ - [Overview](Manual-Setup)
  - [Receiver Setup](Setup-Receiver)
  - [Servos](Manual-Setup-Servos)
  - [Mixer Inputs](Manual-Setup-Mixer-Inputs)
  - [Mixer Rules](Manual-Setup-Mixer-Rules)
+ - [Mixer Rules for Different Swashplate Types](Mixers-for-different-swashplate-types)
  - [Mixer Calibration](Manual-Setup-Mixer-Calibration)
  - [Motor Setup](Manual-Setup-Motors)
  - [Governor Setup](Governor)
+ - [Filter Setup](Filter)
 
-# PID Tuning, Rates & Filters
+# Tuning
 
  - [Initial Tuning](Initial-Tuning)
+ - [PID Tuning](PID-Tuning)
  - [Blackbox Logging](Blackbox-Logging)
  - [Working with Blackbox Eplorer](TODO)
 
 # CLI reference
  - [Commands](CLI-Commands)
  - [Settings](CLI-Settings)
+ - [Features](Features)
 
 # Various
 
@@ -37,5 +41,5 @@
  - [F4 Boards: Connecting Uninverted Signals](F4-Uninverted-Signals)
 
 # Development
-
+ - [Compiling the Firmware](TODO)
  - [Contributing](https://github.com/rotorflight/rotorflight/wiki/Contributing)
