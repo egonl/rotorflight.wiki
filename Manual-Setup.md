@@ -28,16 +28,16 @@
 
 6. Configure you hardware
     * Serial ports
-    * System Features
-    * Gyro & board orientation
+    * [System Features](Features)
+    * [Gyro & board orientation](System-Configuration)
     * Power: Voltage & current sensors
-    * Receiver & Failsafe
+    * [Receiver & Failsafe](Setup-Receiver)
     * AUX channels / Modes
     * Gyro Filtering
     * RPM Filters
     * RC Smoothing
     * Motors
-    * Servos
+    * [Servos](Manual-Setup-Servos)
     * Mixer
     * Governor
     * PID Profiles
