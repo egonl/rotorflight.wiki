@@ -31,7 +31,7 @@
  - [Initial Tuning](Initial-Tuning)
  - [PID Tuning](PID-Tuning)
  - [Blackbox Logging](Blackbox-Logging)
- - [Working with Blackbox Eplorer](TODO)
+ - [Working with Blackbox Explorer](TODO)
 
 # CLI reference
  - [Commands](CLI-Commands)
