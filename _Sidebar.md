@@ -17,7 +17,7 @@
  - [Servos](Manual-Setup-Servos)
  - [Mixer Inputs](Manual-Setup-Mixer-Inputs)
  - [Mixer Rules](Manual-Setup-Mixer-Rules)
- - [Servo Calibration](Manual-Setup-Mixer-Calibration)
+ - [Mixer Calibration](Manual-Setup-Mixer-Calibration)
  - [Main Motor Setup](Manual-Setup-Motors)
  - [Tail Motor Setup](Manual-Setup-Motors)
 
