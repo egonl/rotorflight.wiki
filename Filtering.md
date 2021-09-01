@@ -1,5 +1,3 @@
-# THIS IS A SKELETON WIKI PAGE - IT IS WORK-IN-PROGRESS
-
 Gyro filtering is even more important with helicopters than it is with multi-rotors, as the helicopter main rotor speed is much lower than the multi-rotor motor speed. Also, the vibrations are much stronger and on lower frequencies.
 
 In addition, different size helicopters, e.g. a small 100-size vs. 700-size, have very different rotor speeds - up to 10x difference. This makes filtering difficult, as every setup has different kinds of vibrations.
@@ -7,7 +5,7 @@ In addition, different size helicopters, e.g. a small 100-size vs. 700-size, hav
 
 ## Typical filter setup
 
-Always use RPM based filters. They really help removing the rotor harmonics, without affecting other frequencies, or causing too much additional delay. There's a separate wiki [page](https://github.com/rotorflight/rotorflight/wiki/Manual-Setup:-RPM-Filter) for details. 
+Always use RPM based filters. They really help removing the rotor harmonics, without affecting other frequencies, or causing too much additional delay. There's a separate wiki [page](https://github.com/rotorflight/rotorflight/wiki/RPM-Filter) for details. 
 
 In addition, two lowpass filters (LPF) are needed for removing any residual high frequency noise.
 
