@@ -12,7 +12,7 @@
     * BEC
 
 2. Download the firmware
-    * Rotorflight snapshots are [here](News)
+    * Rotorflight snapshots are [here](Snapshots)
 
 3. Flash the firmware
     * See [Firmware Flashing](https://github.com/rotorflight/rotorflight/wiki/Installing-Rotorflight-Firmware)
