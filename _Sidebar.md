@@ -21,7 +21,7 @@
  - [Mixer Calibration](Manual-Setup-Mixer-Calibration)
  - [Motor Setup](Manual-Setup-Motors)
  - [Governor Setup](Governor)
- - [Filter Setup](Filter)
+ - [Filter Setup](Filtering)
 
 # Tuning
 
