@@ -14,6 +14,8 @@
 # Configuration
  - [Overview](Manual-Setup)
  - [Receiver Setup](Setup-Receiver)
+ - [Gyro & board orientation](System-Configuration)
+ - [Voltage & current sensors](Voltage-&-current-sensors)
  - [Servos](Manual-Setup-Servos)
  - [Mixer Inputs](Manual-Setup-Mixer-Inputs)
  - [Mixer Rules](Manual-Setup-Mixer-Rules)
