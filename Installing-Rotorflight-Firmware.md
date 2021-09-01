@@ -8,7 +8,7 @@ On Windows, install the STM USB Drivers from the links on the Rotorflight Config
 
 ![Step 1](https://github.com/rotorflight/rotorflight/blob/master/wiki/Firmware%20flashing%20and%20configuring/pic1.png)
 
-Connect the flight controller to your computer with an USB cable and click on **Update Firmware** then **Load Firmware Local**. Select the **Full Chip Erase** option from the switch. This will remove all previous configurations. Choose a firmware HEX file, either downloaded from a [snapshot](Snapshots) or compiled from the source code (## Link needed. As per heliflight3D). Make sure the target HEX is built for your flight controllers processor (e.g. STM32F411, STM32F405, STM32F722 etc)  
+Connect the flight controller to your computer with an USB cable and click on **Update Firmware** then **Load Firmware (Local)**. Select the **Full Chip Erase** option from the switch. This will remove all previous configurations. Choose a firmware HEX file, either downloaded from a [snapshot](Snapshots) or compiled from the source code (## Link needed. As per heliflight3D). Make sure the target HEX is built for your flight controllers processor (e.g. STM32F411, STM32F405, STM32F722 etc)  
 
 ![Step 2](https://github.com/rotorflight/rotorflight/blob/master/wiki/Firmware%20flashing%20and%20configuring/pic2.png)
 
