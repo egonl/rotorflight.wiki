@@ -9,7 +9,7 @@
 # Getting Started
  - [Downloading Snapshots](Snapshots)
  - [Installing Rotorflight Firmware](Installing-Rotorflight-Firmware)
- - [Installing ESC firmware](TODO)
+ - [Installing ESC Firmware](TODO)
 
 # Configuration
  - [Overview](Manual-Setup)
