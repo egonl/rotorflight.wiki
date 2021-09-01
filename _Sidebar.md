@@ -18,24 +18,24 @@
  - [Mixer Inputs](Manual-Setup-Mixer-Inputs)
  - [Mixer Rules](Manual-Setup-Mixer-Rules)
  - [Mixer Calibration](Manual-Setup-Mixer-Calibration)
- - [Main Motor Setup](Manual-Setup-Motors)
- - [Tail Motor Setup](Manual-Setup-Motors)
-
-# Motors and ESC
-
- - [Bidirectional DSHOT](Bi-Directional-Dshot)
- - [Other ESCs](TODO)
+ - [Motor Setup](Manual-Setup-Motors)
+ - [Governor Setup](Governor)
 
 # PID Tuning, Rates & Filters
 
  - [Initial Tuning](Initial-Tuning)
  - [Blackbox Logging](Blackbox-Logging)
+ - [Working with Blackbox Eplorer](TODO)
 
-# Receivers
+# CLI reference
+ - [Commands](CLI-Commands)
+ - [Settings](CLI-Settings)
 
+# Various
+
+ - [Bidirectional DSHOT](Bi-Directional-Dshot)
  - [F4 Boards: Connecting Uninverted Signals](F4-Uninverted-Signals)
 
-# Troubleshooting
+# Development
 
- - [Debug Modes](TODO)
- - [Failsafe](TODO)
+ - [Contributing](https://github.com/rotorflight/rotorflight/wiki/Contributing)
