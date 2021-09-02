@@ -9,10 +9,10 @@
 # Getting Started
  - [Downloading Snapshots](Snapshots)
  - [Installing Rotorflight Firmware](Installing-Rotorflight-Firmware)
- - [Installing ESC Firmware](TODO)
 
 # Configuration
  - [Overview](Manual-Setup)
+ - [ESC Setup](TODO)
  - [Receiver Setup](Setup-Receiver)
  - [Gyro & board orientation](System-Configuration)
  - [Voltage & current sensors](Voltage-&-current-sensors)
