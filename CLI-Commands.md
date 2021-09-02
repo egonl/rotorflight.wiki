@@ -248,7 +248,7 @@ The `adjfunc` command is used to configure the RC Adjustments, i.e. the ability 
 
 The RC Adjustments are configured with a new CLI command `adjfunc`, which replaces the old BF command `adjrange`.
 
-#### `adjfunc <index> <enable ch> <low> <high> <func> <adj.ch> <step> <min> <max>`
+### `adjfunc <index> <enable ch> <low> <high> <func> <adj.ch> <step> <min> <max>`
 
 It is possible to have up to 32 adjustments configured, each identified with an unique `<index>`.
 
