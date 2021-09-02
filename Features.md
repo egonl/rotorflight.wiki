@@ -53,10 +53,6 @@ Enable [[ESC_sensor|https://github.com/betaflight/betaflight/wiki/ESC-Telemetry]
 
 Enable frequency sensor (RPM input)
 
-#### `DYNAMIC_FILTER`
-
-Enable gyro signal notch filtering based on spectrum analysis.
-
 #### `RPM_FILTER`
 
 Enable gyro signal notch filtering based on motor/rotor RPM.
