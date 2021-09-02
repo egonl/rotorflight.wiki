@@ -240,6 +240,21 @@ Typically this is used for setting all motors to 0 throttle, although any value 
 
 This command will remove overrides on all motors.
 
+***
+
+### `adjfunc`
+
+The `adjfunc` command is used to configure the RC Adjustments, i.e. the ability to change tuning parameters with the tx, using AUX channels.
+
+The RC Adjustments are configured with a new CLI command `adjfunc`, which replaces the old BF command `adjrange`.
+
+#### `adjfunc <index> <enable ch> <low> <high> <func> <adj.ch> <step> <min> <max>`
+
+It is possible to have up to 32 adjustments configured, each identified with an unique `<index>`.
+
+The _adjustment_ is active, when the AUX channel `<enable ch>` is withint range `<low>`..`<high>`. Then, the adjustment function `<func>` is applied. If `<step>` is zero, the channel `<adj.ch>` position (1000..2000us) is scaled to the parameter range `<min>`..`<max>`. If `<step>` is non-zero, the AUX channel `<adj.ch>` is handled as a three position switch (usually a trim switch), incrementing/decrementing the tuning parameter with stepsize, limited by `<min>` and `<max>`.
+
+All inflight adjustments take effect immediately, and are saved to the config. They are also included in the blackbox log.
 
 ***
 
@@ -249,5 +264,6 @@ This is a list of Betaflight CLI commands that are not available in Rotorflight.
 
 ### `smix`
 ### `mmix`
+### `adjrange`
 
-These commands are replaced with the generic mixing facility in Rotorflight.
+These commands are replaced with a more generic implemetation in Rotorflight.
