@@ -20,6 +20,11 @@ $ make STM32F411
 You can now find the firmware HEX files in the obj directory, e.g. obj/rotorflight_4.2.9_STM32F411.hex.
 
 # Switch to a Different Branch
+De default branch is *master*. However, most development is done in the *devel* branch. To switch to the *devel* branch, navigate to your local Rotorflight directory and type:
 ```
 $ git checkout devel
+```
+Switching back to the *master* branch is just as easy:
+```
+$ git checkout master
 ```
