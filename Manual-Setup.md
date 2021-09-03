@@ -1,6 +1,4 @@
-# THIS IS A SKELETON WIKI PAGE - IT IS WORK-IN-PROGRESS
-
-> At the moment, setup must be done via the CLI. Rotorflight-configurator GUI is not functional YET.
+> At the moment, setup must partly be done via the CLI. Rotorflight Configurator GUI is not fully functional yet.
 
 ## Setup Steps
 
