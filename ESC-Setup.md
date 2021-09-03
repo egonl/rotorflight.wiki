@@ -5,7 +5,7 @@
 * Frequency sensor
 
 # 1. Bidirectional DSHOT RPM telemetry
-BLHeli_32 and some BLHeli_S alternatives -like Bluejay- support [bidirectional DSHOT](Bidirectional-Dshot). For helicopters it's important that *braking* **and** *damped light* are disabled on the ESC for the main motor, else the main motor will stop too abrupt. Not nice, even if your helicopter doesn't support autorotation. In BLHeli_32, disable *Brake on Stop* and enable *Non damped mode*, like this:
+BLHeli_32 and some BLHeli_S alternatives -like Bluejay- support [bidirectional DSHOT](Bidirectional-Dshot). For helicopters it's important that *braking* **and** *damped light* are disabled on the ESC for the main motor, else the main motor will stop too abrupt. Not nice, even if your helicopter doesn't support autorotation. In BLHeli_32, disable *Brake On Stop* and enable *Non Damped Mode*, like this:
 
 ![BLHeli_32](https://github.com/rotorflight/rotorflight/blob/master/wiki/esc-setup/blheli_32%20main%20motor.png)
 
