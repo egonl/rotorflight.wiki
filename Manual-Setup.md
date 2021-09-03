@@ -34,12 +34,13 @@
     * [Receiver & Failsafe](Setup-Receiver)
     * AUX channels / Modes
     * Gyro Filtering
-    * RPM Filters
+    * [RPM Filters](RPM-Filters)
     * RC Smoothing
-    * Motors
+    * [Motors](Manual-Setup-Motors)
     * [Servos](Manual-Setup-Servos)
-    * Mixer
-    * Governor
+    * [Mixer Inputs](Manual-Setup-Mixer-Inputs)
+    * [Mixer Rules](Manual-Setup-Mixer-Rules)
+    * [Governor](Governor)
     * PID Profiles
     * Rate Profiles
 
@@ -49,8 +50,8 @@
     * It's easier to share your config when it's well maintained!
 
 7. Bench Test
+    * Calibrate the accelerometer
     * Check all functions on the bench
-    * Check correct gyro orientation
     * Fire up without blades
     * Check vibrations (blackbox log)
 
