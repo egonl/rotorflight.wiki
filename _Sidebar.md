@@ -12,7 +12,7 @@
 
 # Configuration
  - [Overview](Manual-Setup)
- - [ESC Setup](TODO)
+ - [ESC Setup](ESC-Setup)
  - [Receiver Setup](Setup-Receiver)
  - [Gyro & board orientation](System-Configuration)
  - [Voltage & current sensors](Voltage-&-current-sensors)
