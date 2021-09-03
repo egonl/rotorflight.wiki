@@ -30,11 +30,12 @@
     * [Gyro & board orientation](System-Configuration)
     * Power: [Voltage & current sensors](Voltage-&-current-sensors)
     * [Receiver & Failsafe](Setup-Receiver)
+    * RC Smoothing
     * AUX channels / Modes
     * Gyro Filtering
-    * [RPM Filters](RPM-Filters)
-    * RC Smoothing
+    * [ESC or ESC's](Setup-ESC)
     * [Motors](Manual-Setup-Motors)
+    * [RPM Filters](RPM-Filters)
     * [Servos](Manual-Setup-Servos)
     * [Mixer Inputs](Manual-Setup-Mixer-Inputs)
     * [Mixer Rules](Manual-Setup-Mixer-Rules)
