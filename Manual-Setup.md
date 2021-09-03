@@ -35,11 +35,11 @@
     * Gyro Filtering
     * [ESC or ESC's](Setup-ESC)
     * [Motors](Manual-Setup-Motors)
+    * [Governor](Governor)
     * [RPM Filters](RPM-Filters)
     * [Servos](Manual-Setup-Servos)
     * [Mixer Inputs](Manual-Setup-Mixer-Inputs)
     * [Mixer Rules](Manual-Setup-Mixer-Rules)
-    * [Governor](Governor)
     * PID Profiles
     * Rate Profiles
 
