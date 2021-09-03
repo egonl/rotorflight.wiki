@@ -15,8 +15,10 @@ BLHeli_S doesn't support bidirectional DSHOT, but there's one [very specific ver
 
 # 2. ESC telemetry
 Some ESC's have a seperate signal wire for RPM telemetry, like some Hobbywing ESC's. Connect that signal wire to an RX pad of a free UART.
+
 TODO: Check support in Rotorflight for `set esc_sensor_protocol = HOBBYWINGV4` and test.
 
 # 3. Frequency sensor
 If your ESC doesn't support telemetry, you can use an RPM sensor. [Hobbywing has one](https://www.hobbywingdirect.com/products/rpm-sensor) for brushless motors. Attach the sensor to two of the three motor wires, and connect the signal wire of the sensor to an RX pad of a free UART. 
+
 TODO: Check support in Rotorflight for `set esc_sensor_protocol = HOBBYWINGV4` and test.
