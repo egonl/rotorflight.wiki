@@ -12,19 +12,19 @@
 
 # Configuration
  - [Overview](Manual-Setup)
- - [ESC Setup](ESC-Setup)
  - [Receiver Setup](Setup-Receiver)
  - [Gyro & board orientation](System-Configuration)
  - [Voltage & current sensors](Voltage-&-current-sensors)
+ - [ESC Setup](ESC-Setup)
+ - [Motor Setup](Manual-Setup-Motors)
+ - [Governor Setup](Governor)
+ - [Filter Setup](Filtering)
+ - [RPM Filters](RPM-Filter)
  - [Servos](Manual-Setup-Servos)
  - [Mixer Inputs](Manual-Setup-Mixer-Inputs)
  - [Mixer Rules](Manual-Setup-Mixer-Rules)
  - [Mixer Rules for Different Swashplate Types](Mixers-for-different-swashplate-types)
  - [Mixer Calibration](Manual-Setup-Mixer-Calibration)
- - [Motor Setup](Manual-Setup-Motors)
- - [Governor Setup](Governor)
- - [Filter Setup](Filtering)
- - [RPM Filters](RPM-Filter)
 
 # Tuning
 
