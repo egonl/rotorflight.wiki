@@ -15,7 +15,7 @@ BLHeli_S doesn't support bidirectional DSHOT, but there's one [very specific ver
 # 2. Frequency sensor
 If your ESC doesn't support telemetry, you can use an RPM sensor. [Hobbywing has one](https://www.hobbywingdirect.com/products/rpm-sensor) for brushless motors. [This page](Frequency-Sensor) describes how to configure it.
 
-# Wait... Can't I use that ESC telemetry wire?
+# Wait... Can't I Use That ESC Telemetry Wire?
 Some ESCs have a seperate signal wire for telemetry, like some BLHeli_32 and KISS ESCs. These ESCs use the KISS protocol, which contains RPM information. However, it's too slow to be usefull for RPM filtering. See [this article](https://brushlesswhoop.com/dshot-and-bidirectional-dshot/#what-is-esc-telemetry) from Chris Landa.
 
 Some Hobbywing ESCs also have telemetry output, see for example the Developers Guide in the [Platinum 50A/100A V3 user manual](https://www.hobbywing.com/products/enpdf/Platinum50AV3-100AV3.pdf). This signal too can't be used for RPM filtering, since it's not fast enough.
