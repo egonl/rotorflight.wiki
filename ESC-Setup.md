@@ -1,7 +1,6 @@
-[RPM-Filtering](RPM-Filter) is recommended when using Rotorflight: it uses motor RPM information to identify and filter out vibrations that are coming from the main and tail rotors. There are three ways for obtaining it:
+[RPM Filtering](RPM-Filter) is recommended when using Rotorflight: it uses motor RPM information to identify and filter out vibrations that are coming from the main and tail rotors. There are two ways for obtaining it:
 
 * Bidirectional DSHOT RPM telemetry
-* ESC telemetry
 * Frequency sensor
 
 # 1. Bidirectional DSHOT RPM telemetry
@@ -13,12 +12,10 @@ However, enable damping on the ESC for the tail motor if you have one. It will i
 
 BLHeli_S doesn't support bidirectional DSHOT, but there's one [very specific version of Bluejay](Bidirectional-Dshot#1-bluejay) that supports both bidirectional DSHOT *and* non damped mode.
 
-# 2. ESC telemetry
-Some ESC's have a seperate signal wire for RPM telemetry, like some Hobbywing ESC's. Connect that signal wire to an RX pad of a free UART.
+# 2. Frequency sensor
+If your ESC doesn't support telemetry, you can use an RPM sensor. [Hobbywing has one](https://www.hobbywingdirect.com/products/rpm-sensor) for brushless motors. [This page](Frequency-Sensor) describes how to configure it.
 
-TODO: Check support in Rotorflight for `set esc_sensor_protocol = HOBBYWINGV4` and test.
+# Wait... Can't I use that ESC telemetry wire?
+Some ESCs have a seperate signal wire for telemetry, like some BLHeli_32 and KISS ESCs. These ESCs use the KISS protocol, which contains RPM information. However, it's too slow to be usefull for RPM filtering. See [this article](https://brushlesswhoop.com/dshot-and-bidirectional-dshot/#what-is-esc-telemetry) from Chris Landa.
 
-# 3. Frequency sensor
-If your ESC doesn't support telemetry, you can use an RPM sensor. [Hobbywing has one](https://www.hobbywingdirect.com/products/rpm-sensor) for brushless motors. Attach the sensor to two of the three motor wires, and connect the signal wire of the sensor to an RX pad of a free UART. 
-
-TODO: Check support in Rotorflight for `set esc_sensor_protocol = HOBBYWINGV4` and test.
+Some Hobbywing ESCs also have telemetry output, see for example the Developers Guide in the [Platinum 50A/100A V3 user manual](https://www.hobbywing.com/products/enpdf/Platinum50AV3-100AV3.pdf). This signal too can't be used for RPM filtering, since it's not fast enough.
