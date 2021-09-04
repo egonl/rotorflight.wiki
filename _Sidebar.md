@@ -15,6 +15,7 @@
  - [Receiver Setup](Setup-Receiver)
  - [Gyro & board orientation](System-Configuration)
  - [Voltage & current sensors](Voltage-&-current-sensors)
+ - [Frequency Sensor](Frequency-Sensor)
  - [ESC Setup](ESC-Setup)
  - [Motor Setup](Manual-Setup-Motors)
  - [Governor Setup](Governor)
