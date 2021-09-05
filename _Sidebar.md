@@ -13,8 +13,8 @@
 # Configuration
  - [Overview](Manual-Setup)
  - [Receiver Setup](Setup-Receiver)
- - [Gyro & board orientation](System-Configuration)
- - [Voltage & current sensors](Voltage-&-current-sensors)
+ - [Gyro & Board Orientation](System-Configuration)
+ - [Voltage & Current Sensors](Voltage-&-Current-Sensors)
  - [Frequency Sensor](Frequency-Sensor)
  - [ESC Setup](ESC-Setup)
  - [Motor Setup](Manual-Setup-Motors)
