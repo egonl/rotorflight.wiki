@@ -17,7 +17,7 @@ OpenLager is a Blackbox [data logger developed by dRonin](https://github.com/d-r
 
 <img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/OpenLager-slide-in-fix.png" width="25%">
 
-## Configure blackbox logging
+## Configure Blackbox Logging
 After you've connected OpenLog/OpenLager, you should configure your helicopter for logging in Rotorflight Configurator. First you have to specify which UART is connected to OpenLog/OpenLager. Go to _Serial Ports_ tab, then select _Blackbox logging_ under _Peripherals_ for the UART used for logging. For OpenLog, select a baudrate of 250kbps, for OpenLager select 2000kbps. Click _Save and Reboot_.
 
 Now you can assign a transmitter switch for logging under the _Modes_ tab. Find the _Blackbox_ mode and assign a range. You can choose a very broad range in order to log always. Click _Save_.
