@@ -2,7 +2,7 @@
 
 # Welcome to the Rotorflight Wiki!
 
-RotorFlight is a flight control software suite for single rotor RC helicopters. 
+Rotorflight is a flight control software suite for single rotor RC helicopters. 
 It is based on Betaflight, with many advanced features added for helicopters. 
 
 Rotorflight does NOT support multi-rotor 'drones', nor airplanes; it is only for traditinal RC helicopters.
