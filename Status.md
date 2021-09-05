@@ -47,7 +47,7 @@ The Rotorflight firmware is already functional, and is flying smoothly.
 
 # Configurator
 
-The rotorflight-configurator is now working, but many helicopter features are **ONLY** available in CLI mode.
+The Rotorflight Configurator is now working, but many helicopter features are **ONLY** available in CLI mode.
 The GUI is functional, and everything you see is supposed to be working.
 
 Currently setup **MUST be performed via the CLI.**
@@ -84,7 +84,7 @@ Currently setup **MUST be performed via the CLI.**
 
 # Blackbox Explorer
 
-Rotorflight-blackbox is fully functional. There should be not major issues.
+Rotorflight Blackbox is fully functional. There should be not major issues.
 
 ## Done
 
