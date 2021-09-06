@@ -40,6 +40,7 @@
     * [Servos](Manual-Setup-Servos)
     * [Mixer Inputs](Manual-Setup-Mixer-Inputs)
     * [Mixer Rules](Manual-Setup-Mixer-Rules)
+    * [Blackbox-Logging](Blackbox Logging)
     * PID Profiles
     * Rate Profiles
 
