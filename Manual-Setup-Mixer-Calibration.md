@@ -1,4 +1,4 @@
-### Mixer input scaling setup procedure
+## Mixer Input Scaling Setup Procedure
 
 For calibrating the mixer scaling, please follow the steps below.
 
