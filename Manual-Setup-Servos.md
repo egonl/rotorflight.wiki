@@ -50,5 +50,5 @@ See [CLI Commands](https://github.com/rotorflight/rotorflight/wiki/CLI-Commands#
 
 **NOTE!** Servo limits are for avoiding mechanical issues!
 
-**DO NOT** use servo limits for adjusting maximum roll/pitch/collective.
+**DO NOT** use servo limits for adjusting maximum roll/pitch/collective. Use mixer min/max for this.
 
