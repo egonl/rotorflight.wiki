@@ -25,8 +25,8 @@ A servo driven tail can provide thrust in two directions. Although it's technica
 
 The K110 is an example of an helicopter with a motorized tail. The tail motor can only provide thrust for right yaw, not for left. If you give right rudder, the tail motor will speed up and the tail will move to the left. If you steer left, the tail motor will slow down and the tail will be swung in the right position due to the main motor torque. At least, that's the plan. There are situations where this doesn't always work, e.g. if you unload the main rotors and thereby decreasing torque: this can lead to weathervaning in some situations. Running a governor might make things even worse.
 
-Rotorflight offers a feature called Tail Torque Assist to make the tail more effective by increasing and decreasing main motor torque at the right moment. It can be used with servo and motor driven tails, though motor driven tails benefit a lot more from it. To activate it `set gov_mode = MODE4' (TODO). There are two settings that affect TTA:
+Rotorflight offers a feature called Tail Torque Assist to make the tail more effective by increasing and decreasing main motor torque at the right moment. It can be used with servo and motor driven tails, though motor driven tails benefit a lot more from it. To activate it `set gov_mode = MODE4` (TODO). There are two settings that affect TTA:
 - `gov_tta_gain`: defines the gain used, 0 - 200, typical value 5..50.
 - `gov_tta_limit`: the upper bound for the RPM/throttle increase in %. The resulting headspeed might be more than `gov_max_headspeed`.
 
-The concept of TTA was introduced in Heliflight 3D, and is also used in the OMP M1 and M2 V2. Jonas Wackershauser calls it TALY, or *Torque Assisted Left Yaw*, and he has a great [video describing the benefits of TALY](https://youtu.be/f5IlMeguhLw). 
+The concept of TTA was introduced in Heliflight 3D, and is also used in the OMP M1 and M2 V2. Jonas Wackershauser calls it TALY, or *Torque Assisted Left Yaw*, and he has a great [video describing the benefits of it](https://youtu.be/f5IlMeguhLw). 
