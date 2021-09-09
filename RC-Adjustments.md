@@ -75,11 +75,19 @@ The supported functions are listed below. The last four are special functions fo
 > `OSD_PROFILE`  
 > `LED_PROFILE`  
 
+### Parameter Change Functions
 
-### Profile Change Function
+The parameter change functions are adjusting the associated configuration parameters, taking effect immediately. This allows changing the most fundamental tuning parameter inflight.
 
-The special function to change a configuration profile works exactly the same as the parameter functions, except that the possible values are limited to the number of profiles. 
+Each parameter has a min and max limit that the user can set to safeguard against unreasonable or unsafe values. In addition, the system has absolute limits for each parameter.
 
-For example, there are size Rate Profiles available, thus the parameter limits could be `min = 0` and `max = 5`.
+### Profile Change Functions
+
+The special functions to change configuration profiles works exactly the same as the parameter functions, except that the possible values are limited to the number of profiles. Both step and continuous adjustments can be used.
+
+For example, there are six Rate Profiles available, thus the parameter limits should be `min = 0` and `max = 5`.
+
+
+## Examples
 
 
