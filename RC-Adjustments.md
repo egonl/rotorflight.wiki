@@ -80,7 +80,7 @@ The supported functions are listed below. The last four are special functions fo
 
 ### Parameter Change Functions
 
-The parameter change functions are adjusting the associated configuration parameters, taking effect immediately. This allows changing the most fundamental tuning parameter inflight.
+The parameter change functions are adjusting the associated configuration parameters, taking effect immediately. This allows changing the fundamental tuning parameter inflight.
 
 Each parameter has a min and max limit that the user can set to safeguard against unreasonable or unsafe values. In addition, the system has absolute limits for each parameter.
 
@@ -88,9 +88,11 @@ Each parameter has a min and max limit that the user can set to safeguard agains
 
 The special functions to change configuration profiles works exactly the same as the parameter functions, except that the possible values are limited to the number of profiles. Both step and continuous adjustments can be used.
 
-For example, there are six Rate Profiles available, thus the parameter limits should be `min = 0` and `max = 5`.
+For example, there are six Rate Profiles available, thus the parameter limits should be `min = 0` and `max = 5`. Narrower range is also possible, if so desired.
 
 
 ## Examples
+
+TBD. 
 
 
