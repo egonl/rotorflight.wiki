@@ -2,7 +2,7 @@ A snapshot is a frozen version of the codebase. They allow beta-testers to use a
 
 Typically, snapshots should not be used any longer than a few weeks, until the next snapshot or release is out.
 
-In Github, snapshots are automatically built, and have associated binaries available for 90 days. The binaries are available in the repository _actions_ tab, under build artifacts. No formal release are made out of snapshots!
+In Github, snapshots are available in Releases, but are marked as `pre-release`.
 
 As snapshots are generated during the development cycle, there can be lots of changes in the software between any two snapshots. It is important **NOT** to mix components from different snapshots - usually they are not compatible.
 
