@@ -4,9 +4,9 @@ First you need to define servo resources and timers. Then connect the servos to 
 
 See [CLI Commands](https://github.com/rotorflight/rotorflight/wiki/CLI-Commands#servo) for further details about the commands used.
 
-- If possible, do initial setup before installing servos to the frame
+If possible, do this initial setup before installing servos to the frame. This makes measuring servo arm deflection easier.
 
-- Use `set servo_pwm_rate` to set the update frequency for all servos. Modern digital cyclic servos typically use 200-333Hz.
+- Use `set servo_pwm_rate` to set the update frequency for all servos. Modern digital servos typically use 200-333Hz.
 
 - Configure initial values for each servo type: 1520us or 760us.
 
