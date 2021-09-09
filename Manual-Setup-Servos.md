@@ -6,6 +6,8 @@ See [CLI Commands](https://github.com/rotorflight/rotorflight/wiki/CLI-Commands#
 
 - If possible, do initial setup before installing servos to the frame
 
+- Use `set servo_pwm_rate` to set the update frequency for all servos. Modern digital cyclic servos typically use 200-333Hz.
+
 - Configure initial values for each servo type: 1520us or 760us.
 
     Servo #1 is 1520us cyclis servo: `servo 1 1520 -500 500 500 0 0`
