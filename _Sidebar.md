@@ -53,4 +53,5 @@
 # Boards and Configuration Files
  - [Play F4](TODO)
  - [GHF13AIO](TODO)
+ - [Tiny Talon F7](TODO)
  - [iFlight SucceX-D Mini F7](TODO)
