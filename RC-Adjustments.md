@@ -91,8 +91,4 @@ The special functions to change configuration profiles works exactly the same as
 For example, there are six Rate Profiles available, thus the parameter limits should be `min = 0` and `max = 5`. Narrower range is also possible, if so desired.
 
 
-## Examples
-
-TBD. 
-
 
