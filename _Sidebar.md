@@ -27,6 +27,7 @@
  - [Mixer Rules for Different Swashplate Types](Mixers-for-different-swashplate-types)
  - [Mixer Calibration](Manual-Setup-Mixer-Calibration)
  - [Modes](Modes) 
+ - [Adjustments](RC-Adjustments) 
 
 # Tuning
 
