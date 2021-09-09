@@ -9,6 +9,9 @@ An adjustment _slot_ consist of an enabling condition, an adjustment function, a
 The enabling condition is an AUX channel, which must be within the configured range for the slot to be active.
 Once active, a control AUX channel will cause a parameter value adjustment, based on the selected adjustment function.
 
+Any changes are taking effect immediately, and are saved in the configuration.
+
+
 ## Adjustment Types
 
 There are two ways the how the control AUX channel is affecting the configuration parameter.
