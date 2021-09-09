@@ -1,3 +1,42 @@
+## Rotorflight snapshot 20210909 available
+
+**NOTE!** The download location has changed! This snapshot is a proper github (pre) release, available via the _Releases_ github link.
+
+**NOTE!** This snapshot has a few new features. You will need to adjust your config to match!
+
+- The firmware is available to download [here](https://github.com/rotorflight/rotorflight-firmware/releases).
+- The configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+
+Changes to the firmware:
+
+- Tail Torque Assist (TTA) implemented
+- Collective normalization implemented
+- Motor override MSP implemented
+- Blackbox header overhaul
+- DEBUG32 support for governor
+- Minor updates in governor
+- Use `gh` instead of `hub` in github workflows
+- Create github pre-release from snapshots
+- Move from BF version numbers to RF versions
+
+Changes to the Configurator:
+
+- Add motor telemetry in Motor tab
+- Add motor override in Motor tab
+- Add TTA Adjustment function
+- Change version numbering to Rotorflight
+
+Changes to the Blackbox:
+- Update Node.js to 0.54.0
+- Fix RC Adjustments to match the firmware
+- Change version numbering to Rotorflight
+- Update version button to check for Rotorflight releases
+
+***
+
 ## Rotorflight snapshot 20210822 available
 
 **NOTE!** You must be logged in to Github before you can download the snapshot build artifacts.
