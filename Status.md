@@ -12,19 +12,21 @@ The Rotorflight firmware is already functional, and is flying smoothly.
 * PID controller for helicopter use
 * Generic mixer (swash mixing, custom mixing)
 * Flexible servo configuration
-* Tail feedforward (from roll, pitch, and collective)
 * Motorized tail
 * Tail Torque Assist (TTA/TALY/etc.)
+* Tail feedforward (from roll, pitch, and collective)
 * Governor (multiple modes, lots of config options)
-* Piro compensation
+* Piro compensation (keeping fast piros flat)
+* I-term decay (prevents tipping over on-the-ground)
 * Swashring
 * Rescue mode
+* Angle mode (aka "6G" mode)
 * RPM sensor input
+* ESC telemetry (KISS/Dshot)
 * RPM filtering for helicopters
 * Dynamic filtering for helicopters
 * PID gain normalisation (same feel regardless of headspeed, configurable)
 * Many CLI improvements for helicopter setup
-* I-term decay (prevents tipping over on-the-ground)
 * Many minor improvements
 
 
