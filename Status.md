@@ -14,8 +14,11 @@ The Rotorflight firmware is already functional, and is flying smoothly.
 * Flexible servo configuration
 * Tail feedforward (from roll, pitch, and collective)
 * Motorized tail
+* Tail Torque Assist (TTA/TALY/etc.)
 * Governor (multiple modes, lots of config options)
 * Piro compensation
+* Swashring
+* Rescue mode
 * RPM sensor input
 * RPM filtering for helicopters
 * Dynamic filtering for helicopters
@@ -27,17 +30,15 @@ The Rotorflight firmware is already functional, and is flying smoothly.
 
 ## Under development
 
-* Rescue (first iteration is working!)
-* Governor/torque assisted tail (TALY)
 * Separate CW/CCW tail gains
-* Swashring
+* Gain normalization improvements
 
 
 ## For the future
 
 * FD-PID autotune
 * Governor autotune
-* Altitude & attitude hold
+* Altitude & attitude hold (w/ baro)
 * GPS hold
 * GPS return home
 * Smith predictor
@@ -60,37 +61,44 @@ Currently setup **MUST be performed via the CLI.**
 * Configuration tab (refactored)
 * Receiver tab (improvements)
 * Servos tab (rewritten)
+  * Servo status
+  * Servo override
+* Motors tab (refactored)
+  * Governor
+  * Motor telemetry
+  * Motor override
 * Profiles tab (refactored)
 * Rates tab (refactored)
 * Gyro tab (refactored)
 * Beepers tab (split from config)
-* Motors tab (refactored)
-* Governor (added to Motors tab)
 * Adjustments (refactored)
+  * stepwise & continuous adjustments
+
 
 ## Under development
 
 * Firmware online access
 * Mixer & swash config
-* Heli settings
+* More heli settings
 
 
 ## For the future
 
 * Setup WIZARD
-* New logging & sensors tab
 * Vibration analysis
+* New logging & sensors tab
 
 
 # Blackbox Explorer
 
-Rotorflight Blackbox is fully functional. There should be not major issues.
+Rotorflight Blackbox is fully functional. There should be no major issues.
 
 ## Done
 
 * Motor support (for helis)
 * Servo support (for helis)
 * Governor support
+* Adjustments events
 * Rotorflight look&feel
 * Rotorflight firmware detection
 * Minor fixes here and there
