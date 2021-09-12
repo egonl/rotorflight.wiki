@@ -31,14 +31,14 @@ In the Configurator, go to the *CLI* tab, click *Load from File* and select your
 
 Go to the *Configuration* tab. 
 * Give the heli a *Craft name*. 
-* Deselect all features except *Governor* and *RPM Filter*.
+* Enable the features *Governor* and *RPM Filter* and disable the others.
 * Set *PID loop frequency* to *4.00 kHz*. 
 * Set *Roll Degrees* to 180.
 * Set *Pitch Degrees* to 0. 
 * Set *Yaw Degrees* to 135. 
 * Set *First GYRO* to *CW 180*.
 
-Click on *Save and Reboot*. The helicopter in the *Status* should now move as expected when you move it by hand. 
+Click on *Save and Reboot*. The helicopter in the *Status* tab should now move as expected when you move it by hand. 
 
 # Calibrate the Accelerometer
 
