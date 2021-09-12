@@ -51,7 +51,7 @@
  - [Contributing](Contributing)
 
 # Boards and Configuration Files
- - [Play F4](TODO)
+ - [Play F4](Play-F4)
  - [GHF13AIO](TODO)
  - [Tiny Talon F7](TODO)
  - [iFlight SucceX-D Mini F7](TODO)
