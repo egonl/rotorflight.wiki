@@ -1,0 +1,195 @@
+The JHEMCU PlayF4 is an F4 based FC with a built in BLHeli_S 5A 4-in-1 ESC. 5A is not much, but with the right main motor (stock K110 main motors differ vastly) it will fly OK, but not with too much power. On tail I'm using an Emax 0802 19000KV motor that brings loads of tail authority.
+
+PDK wrote a great guide which details [how to build a K110 with a PlayF4](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/hf3d-setup-playf4.pdf) and configure it for Heliflight 3D. You can use that guide for building the hardware. Then you can use this guide to configure the hardware for Rotorflight. The only difference is that the guide connects servo 1 to TX1, whereas I connected servo 1 to RX1. TX1 can then be used for OpenLog or OpenLager.
+
+# Backup Your Original Settings
+
+First, make a dump of the original settings of your PlayF4. Go to the *CLI* tab, type `dump`, wait till the dump is finished and click *Save to File*. 
+
+# Flash Rotorflight Firmware
+
+Now [flash the Rotorflight firmware](Installing-Rotorflight-Firmware).
+
+Open the dump of the original settings. Mine looked something like:
+
+```
+# version
+# Betaflight / STM32F411 (S411) 4.2.0 Jun 14 2020 / 03:04:43 (8f2d21460) MSP API: 1.43
+###ERROR: dump: NO CONFIG FOUND###
+# start the command batch
+batch start
+
+board_name NOX
+manufacturer_id AIRB
+```
+
+The PlayF4 claims to be a NOX, but it's not the JHEMCU F4 Noxe. They are similar, but there are differences. So instead of using the [unified target configuration](https://github.com/betaflight/unified-targets/tree/master/configs/default/AIRB-NOX.config) for initial settings, use the dump file you just made.
+
+In the Configurator, go to the *CLI* tab, click *Load from File* and select your dump file. Click on *Execute*. Some errors will be given since Rotorflight isn't Betaflight. Ignore and type `save`.
+
+# Features, Board and Sensor Alignment
+
+Go to the *Configuration* tab. 
+* Give the heli a *Craft name*. 
+* Deselect all features except *Governor* and *RPM Filter*.
+* Set *PID loop frequency* to *4.00 kHz*. 
+* Set *Roll Degrees* to 180.
+* Set *Pitch Degrees* to 0. 
+* Set *Yaw Degrees* to 135. 
+* Set *First GYRO* to *CW 180*.
+
+Click on *Save and Reboot*. The helicopter in the *Status* should now move as expected when you move it by hand. 
+
+# Calibrate the Accelerometer
+
+The accelerometer is used for all self-leveling modes, like rescue and horizon mode. To calibrate it, go to the *System* tab and press *Calibrate Accelerometer*. The accelerometer might need re-calibration sometimes, for example after a crash.
+
+# Configure an SBUS Receiver
+
+Go to the *Receiver* tab and select *Serial RX input* as *Receiver Mode*. Select *SBUS* as *Serial Receiver Provider*. I'm using *FrSky/AETRC123* as *Channel Map*. Click *Save*. Under *Receiver Channels*, check that your channels are working as expected. See also the [Setup Receiver page](Setup-Receiver).
+
+# Configure the Motors - Part I
+
+The main motor -motor 1 in Rotorflight- is connected to M2. The tail motor -motor 2 in Rotorflight- is connected to M3. We have to assign the pins of M2 and M3 to motor 1 and 2:
+
+```
+resource MOTOR 1 A07 # M2
+resource MOTOR 2 B08 # M3
+resource MOTOR 3 NONE
+resource MOTOR 4 NONE
+```  
+
+Type `save`.
+
+# Flash Bluejay
+Now it's a good time to [flash Bluejay](Bidirectional-Dshot#1-bluejay).
+
+# Configure the Motors - Part II
+Go to the *Motors* tab. Select *DSHOT600* as the *ESC/Motor protocol* and enable *Bidirectional DShot*. Click *Save and Reboot*.
+
+In the *Motors* tab you can only specify motor poles for motor #1. Go to the *CLI* tab and type `set motor_poles = 6,12,0,0` to specify the motor poles (number of magnets glued in the bell) for both main and tail motor. Type `save`. The number of poles is used to calculate the motor RPM.
+
+Go to *System* and *Enable motor override*. Connect a lipo to the PlayF4. Go back to the *Motors* tab and enable motor #1 under *Motor Override*. Then type `10` under *Throttle*. The main motor will now spool up. The actual motor RPM will be shown under *Motor #1*. Mine will go up to 48.000 at 4.1V - without rotors. 
+
+The motor has a 8T pinion, the main gear is 64T, so 8 turns of the main motor will result in 1 turn of the rotor head. The theoretical maximum headspeed is 48.000/8 = 6.000 RPM. Since we need some room for the governor and some voltage drop, let's say the practical maximum headspeed is 4.500 RPM.
+
+Go back to the *Motors* tab, set *Governor Mode* to *MODE2*, set a maximum headspeed of 4500 and a *Main rotor gear ratio (x1000)* of 8000. Click *Save and Reboot*.
+
+Go to the *CLI* tab and configure the tail motor.
+
+```
+set tail_rotor_mode = MOTORIZED
+set tail_motor_idle = 15
+save
+```
+
+# Configure the Servos
+
+Servo 1 is connected to RX1, servo 2 to LED_STRIP and servo 3 to TX2. Paste this in the CLI:
+```
+resource SERVO 1 B07
+resource SERVO 2 A00
+resource SERVO 3 A02
+timer B07 AF2
+set servo_pwm_rate = 333
+save
+```
+
+Connect a lipo to the FC. Go to the *Servos* tab and reverse servo 3. Click *Save*.
+- Enable *Servo Override* for servo 1, 2 and 3.
+- Center (level) the servo arms by adjusting *Trim*. Start with a small value, like `50` and press *Enter*. Reverse sign if the servo moves in the wrong direction. Click *Save*.
+- Now specify an angle of `30` for servo #1 under *Servo Override* and press enter. Servo 1 should now move to 30deg. If it's less, increase the *Rate* for that servo. If it's more, decrease it. Repeat for the other two servos.
+- You can limit or extend the servo movement range by adjusting *Min* or *Max*. Do this only if there's a mechanical issue, like servo binding. Use the mixer to limit roll/pitch/collective.
+
+This was the result.
+
+![k110-servo-setup](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/servo-setup.png)
+
+This is also a good moment to set 0deg collective. Set all angles to 0deg, attach rotor blades, fold them both backwards and adjust linkages till swash is level and collective is 0deg.
+
+# Configuring the Mixer
+
+The K110 has a main and a tail motor and uses a [120deg 3-servo CP swash](Mixers-for-different-swashplate-types#120deg-3-servo-cp-swash).
+ 
+```
+# mixer input
+mixer input SR -1000 1000 1000
+mixer input SP -1000 1000 1000
+mixer input SC -1000 1000 1000
+mixer input SY -1000 1000 1000
+mixer input ST 0 1000 1000
+
+# mixer rule
+mixer rule 0 add SC S1 500 0 
+mixer rule 1 add SC S2 500 0 
+mixer rule 2 add SC S3 500 0 
+mixer rule 3 add SR S2 866 0 
+mixer rule 4 add SR S3 -866 0 
+mixer rule 5 add SP S1 -1000 0 
+mixer rule 6 add SP S2 500 0 
+mixer rule 7 add SP S3 500 0 
+mixer rule 8 set ST M1 1000 0 
+mixer rule 9 set SY M2 1000 0 
+```
+
+Go to the *CLI* tab and [calibrate the mixer](Manual-Setup-Mixer-Calibration). Since the swash plate was binding to the main shaft I reduced *Min* and *Max* SR and SP as well. I ended up with:
+
+```
+mixer input SR -900 900 730
+mixer input SP -900 900 730
+mixer input SC -1000 1000 800
+```
+
+# Add Modes
+
+Go to the *Modes* tab. Click on *Add Range* under *ARM* and configure a switch on your transmitter for arming. Click on *Save*. Note that the helicopter will *only* arm when throttle is 0%. Disconnect the USB cable and connect a lipo. Set throttle to 0% and arm the helicopter. Increase throttle. The heli should now spool up. Quickly switch it off since it isn't fully configured yet - especially when rotor blades are attached.
+
+Also add a *Rescue* mode. It will level the heli to the nearest orientation -be it normal or inverted- and will then apply collective. Click on *Add Range* and configure a switch on your transmitter for rescue. I like to use a momentary switch for rescue. Click on *Save*. You can specify the amount of collective to be used when engaging *Rescue* mode with `set rescue_collective`. I use a value of 600. 
+
+# Configure TTA
+
+[TTA](Manual-Setup-Motors#tail-torque-assist-tta) will make your tail more locked in. I used this settings:
+
+```
+set gov_tta_gain = 50
+set gov_tta_limit = 25
+```
+
+# Configure RPM filters
+
+The [RPM filter](RPM-filter) is a feature in the gyro filtering framework that uses the motor RPM information to identify and filter out vibrations that are coming from the rotating parts in a helicopter, i.e. motor, main rotor, tail rotor. Settings used:
+
+```
+set gyro_rpm_filter_bank_motor_index = 1,1,1,1,1,1,1,1,2,2,2,0,0,0,0,0
+set gyro_rpm_filter_bank_gear_ratio = 7960,8040,3975,4025,2667,2000,1600,1000,1000,500,333,0,0,0,0,0
+set gyro_rpm_filter_bank_notch_q = 200,200,200,200,200,200,200,200,200,200,200,0,0,0,0,0
+set gyro_rpm_filter_bank_min_hz = 33,33,67,67,100,133,167,267,33,67,100,0,0,0,0,0
+```
+
+# Configure I-term Rotation
+
+I-term rotation can be used as some form of pirouette compensation. You can enable like this:
+
+![k110 controller](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/pid-controller.png)
+
+# PIDs and Rates
+
+PIDs and rates are very personal. I used these PID values, which I found after tuning.
+
+![k110 PIDs](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/pids.png)
+
+I like a relatively fast yaw. You can set expo either on your transmitter or in the FC. Setting expo in the FC increases resolution around mid stick.
+
+![k110 rates](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/rates.png)
+
+# Blackbox Logging and Tuning
+
+TX1 can be connected to the RX of an OpenLog or OpenLager board for [Blackbox logging](Blackbox-Logging). 
+
+For tuning PIDs, go to the *Blackbox* tab and set *Blackbox debug mode* to *GYRO_SCALED*. Click *Save and Reboot*. 
+
+To find the PIDs for pitch and roll I first tried to [find the feed forward values](Initial-Tuning). Then I increased I and P. For the motor driven tail I had to add some extra P and D to make it snappy. However, it does oscillate a bit, if you look at the Blackbox logs. As long as the tail motor doesn't get hot I don't think it's an issue. 
+
+# The Final Diff
+
+Here's the [final diff](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/diff-cleaned-up.txt) of this exercise. It has been cleaned up a bit so it might differ from your diff.
