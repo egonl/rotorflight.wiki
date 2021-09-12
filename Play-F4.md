@@ -168,13 +168,13 @@ set gyro_rpm_filter_bank_min_hz = 33,33,67,67,100,133,167,267,33,67,100,0,0,0,0,
 
 # Configure I-term Rotation
 
-I-term rotation can be used as some form of pirouette compensation. You can enable like this:
+I-term rotation can be used as some form of pirouette compensation. You can enable it in the *Profiles* tab:
 
 ![k110 controller](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/pid-controller.png)
 
 # PIDs and Rates
 
-PIDs and rates are very personal. I used these PID values, which I found after tuning.
+PIDs and especially rates are very personal. I used these PID values, which I found after tuning.
 
 ![k110 PIDs](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/pids.png)
 
