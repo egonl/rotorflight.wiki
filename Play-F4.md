@@ -109,7 +109,7 @@ This is also a good moment to set 0deg collective. Set all angles to 0deg, attac
 
 # Configuring the Mixer
 
-The K110 has a main and a tail motor and uses a [120deg 3-servo CP swash](Mixers-for-different-swashplate-types#120deg-3-servo-cp-swash).
+The K110 has a main and a tail motor and uses a [120deg 3-servo CP swash](Mixers-for-different-swashplate-types#120deg-3-servo-cp-swash). Go to the *CLI* tab and paste this, then `save`.
  
 ```
 # mixer input
@@ -132,7 +132,7 @@ mixer rule 8 set ST M1 1000 0
 mixer rule 9 set SY M2 1000 0 
 ```
 
-Go to the *CLI* tab and [calibrate the mixer](Manual-Setup-Mixer-Calibration). Since the swash plate was binding to the main shaft I reduced *Min* and *Max* SR and SP as well. I ended up with:
+Now [calibrate the mixer](Manual-Setup-Mixer-Calibration). Since the swash plate was binding to the main shaft I reduced *Min* and *Max* SR and SP as well. I ended up with:
 
 ```
 mixer input SR -900 900 730
@@ -144,7 +144,7 @@ mixer input SC -1000 1000 800
 
 Go to the *Modes* tab. Click on *Add Range* under *ARM* and configure a switch on your transmitter for arming. Click on *Save*. Note that the helicopter will *only* arm when throttle is 0%. Disconnect the USB cable and connect a lipo. Set throttle to 0% and arm the helicopter. Increase throttle. The heli should now spool up. Quickly switch it off since it isn't fully configured yet - especially when rotor blades are attached.
 
-Also add a *Rescue* mode. It will level the heli to the nearest orientation -be it normal or inverted- and will then apply collective. Click on *Add Range* and configure a switch on your transmitter for rescue. I like to use a momentary switch for rescue. Click on *Save*. You can specify the amount of collective to be used when engaging *Rescue* mode with `set rescue_collective`. I use a value of 600. 
+Also add a *Rescue* mode. It will level the heli to the nearest orientation -be it normal or inverted- and will then apply collective. Click on *Add Range* and configure a switch on your transmitter for rescue. I like to use a momentary switch for rescue. Click on *Save*. You can specify the amount of collective to be used when engaging *Rescue* mode with `set rescue_collective`. I used a value of 600. 
 
 # Configure TTA
 
@@ -174,11 +174,11 @@ I-term rotation can be used as some form of pirouette compensation. You can enab
 
 # PIDs and Rates
 
-PIDs and especially rates are very personal. I used these PID values, which I found after tuning.
+PIDs and especially rates are very personal. PIDs can be entered in the *Profiles* tab. I used these PID values, which I found after tuning.
 
 ![k110 PIDs](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/pids.png)
 
-I like a relatively fast yaw. You can set expo either on your transmitter or in the FC. Setting expo in the FC increases resolution around mid stick.
+Rates can be specified in the *Rates* tab. I like a relatively fast yaw. You can set expo either on your transmitter or in the FC. Setting expo in the FC increases resolution around mid stick.
 
 ![k110 rates](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/rates.png)
 
