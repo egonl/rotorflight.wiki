@@ -33,19 +33,20 @@ The Rotorflight firmware is already functional, and is flying smoothly.
 ## Under development
 
 * Separate CW/CCW tail gains
-* Gain normalization improvements
+* Move (some) governor parameters from Global to Profile
 
 
 ## For the future
 
-* FD-PID autotune
+* PID autotune
 * Governor autotune
 * Altitude & attitude hold (w/ baro)
 * GPS hold
 * GPS return home
-* Smith predictor
-* EKF
+* PID w/ Smith Predictor
+* EKF / sensor fusion
 * Online vibration analysis
+* Rebase on BF4.3
 
 
 # Configurator
@@ -81,6 +82,7 @@ Currently setup **MUST be performed via the CLI.**
 
 * Firmware online access
 * Mixer & swash config
+* Governor config
 * More heli settings
 
 
@@ -103,10 +105,9 @@ Rotorflight Blackbox is fully functional. There should be no major issues.
 * Adjustments events
 * Rotorflight look&feel
 * Rotorflight firmware detection
-* Minor fixes here and there
 
 ## Under development
 
-* Replace drone attitude indicator with a heli
+* Replace drone attitude indicator with a helicopter
 * Use headspeed instead of throttle in the FFT waterfall
 
