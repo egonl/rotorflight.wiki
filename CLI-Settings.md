@@ -26,9 +26,13 @@ Number of magnetic poles in the motor. One value for each (possible) motor.
 
 LPF cutoffs for motor RPM measurement filters, one for each (possible) motor.
 
-#### `rate_normalization = ABSOLUTE|LINEAR|NATURAL`
+#### `cyclic_normalization = ABSOLUTE|LINEAR|NATURAL`
 
-Type of normalization applied to rates vs. rotor speed.
+Type of normalization applied to cyclic control vs. rotor speed.
+
+#### `collective_normalization = ABSOLUTE|LINEAR|NATURAL`
+
+Type of normalization applied to collective control vs. rotor speed.
 
 #### `iterm_decay = <value>`
 
