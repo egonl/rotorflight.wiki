@@ -166,6 +166,8 @@ set gyro_rpm_filter_bank_notch_q = 200,200,200,200,200,200,200,200,200,200,200,0
 set gyro_rpm_filter_bank_min_hz = 33,33,67,67,100,133,167,267,33,67,100,0,0,0,0,0
 ```
 
+Have a look at the *CPU Load*. Now type `save` and have another look. My *CPU Load* increased from around 7% to 9%.
+
 # Configure I-term Rotation
 
 I-term rotation can be used as some form of pirouette compensation. You can enable it in the *Profiles* tab:
