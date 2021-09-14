@@ -1,15 +1,26 @@
-The JHEMCU GHF13AIO is an F4110based FC with a built-in BLHeli_S 13A 4-in-1 ESC. It is available on [Banggood](https://banggood.app.link/GU7zY9MWvjb) and is an excellent choice for 2S on platforms such as the XK K110, OMPHobby M1 and Blade 150S.
+The JHEMCU GHF13AIO is an F411-based FC with a built-in BLHeli_S 13A 4-in-1 ESC. It is available on [Banggood](https://banggood.app.link/GU7zY9MWvjb) and is an excellent choice for 2S on platforms such as the XK K110, OMPHobby M1 and Blade 150S.
 
 As a 4-in-1 AIO, this board is most suited to helicopters with a motorized tail. Due to a limited number of available pins, it is not recommended for servo-controlled tails. A more suitable combination would be a non-AIO flight controller with an external ESC.
 
 # Hardware Setup
 
-**TODO: ADD:**
+First, create your [Servo Wiring](Servo-Wiring).
 
-* Pictures
-* Blackbox wiring
-* Uninverted FrSky
-* Wiring / top-hats
+## Wiring
+
+Wire up your flight controller according to this diagram:
+
+<img alt="GFH13AIO wiring" src="/rotorflight/rotorflight/blob/master/images/GHF13AIO-wiring.jpg" width="600" />
+
+### Wiring notes
+
+The GHF13AIO only supports inverted SBUS on RX2. [Learn more about inverted SBUS](/rotorflight/rotorflight/wiki/F4-and-Inverted-Signals). If you want to use a FrSky receiver, the signal must be inverted. This is a problem if you also want to use [Blackbox Logging](Blackbox-Logging), as only TX2 is available for logging. This will collide with your receiver on RX2 and neither will work.
+
+Luckily, most FrSky receivers can be uninverted through modification - please see our inverted SBUS guide for more information.
+
+If you do not want to use Blackbox Logging, you may simply connect your FrSky receiver to the inverted SBUS pin.
+
+Next, set up the software.
 
 # Backup Your Original Settings
 
