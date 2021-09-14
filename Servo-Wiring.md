@@ -4,7 +4,7 @@ For smaller builds you will probably choose to use a flight controller designed 
 
 The most straightforward options using on-hand materials is to create a wiring loom:
 
-<img alt="Top hat servo board" src="/rotorflight/rotorflight/blob/master/images/servo-loom.jpg" height="400" />
+<img alt="Servo wiring loom" src="/rotorflight/rotorflight/blob/master/images/servo-loom.jpg" height="400" />
 
 To create this you will need some sockets that can accept the connectors for your servos. For small helicopters these will be "PicoBlade" and for larger helicopters they will be 2.54mm pin headers, sometimes called "Futaba" or "DuPont" connectors.
 
