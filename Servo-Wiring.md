@@ -27,3 +27,5 @@ A neater way of accepting servo inputs is to use a "top hat" PCB designed for yo
 * There is also a version with 5 servos and Futaba connectors, this can be printed with: https://github.com/robhaswell/heli-servo-board-20mm/blob/master/gerber-5-servos.zip
 
 Please note that ordering these PCBs can take up to 3 weeks, so a degree of planning or patience is required!
+
+Once you have received your board, it is recommended that you wire up connectors for your servo control wires and power, so that the board can be removed from the flight controller without desoldering.
