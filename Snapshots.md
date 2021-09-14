@@ -6,7 +6,7 @@ In Github, snapshots are available in Releases, but are marked as `pre-release`.
 
 As snapshots are generated during the development cycle, there can be lots of changes in the software between any two snapshots. It is important **NOT** to mix components from different snapshots - usually they are not compatible.
 
-Please find links to the snapshots builds below:
+Please find links to the snapshot pre-releases below:
 
 - [Firmware Snapshots](https://github.com/rotorflight/rotorflight-firmware/releases)
 - [Configurator Snapshots](https://github.com/rotorflight/rotorflight-configurator/releases)
