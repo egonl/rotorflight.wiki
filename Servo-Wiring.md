@@ -1,8 +1,8 @@
-For smaller builds you will probably choose to use a flight controller designed for quadcopters. These offer a great deal of features, and due to the popularity of drone racing, they are usually lightweight and very low cost. This makes them ideal for use in helicopters, with the exception that wiring them up can be fiddly. The most difficult part is usually wiring up the servo bus, as you will want to create something that accepts your existing servo connectors, and that also must be wired to different control outputs AND power, while remaining compact.
+For smaller builds you will probably choose to use a flight controller designed for quadcopters. These offer a great deal of features, and due to the popularity of drone racing, they are usually lightweight and very low cost. This makes them ideal for use in helicopters, with the exception that wiring them up can be fiddly. The most difficult part is usually wiring up the servo bus, as you will want to create something that accepts your existing servo connectors while also being wired to different control outputs AND power.
 
 # Wiring Loom
 
-The most straightforward options using on-hand materials is to create a wiring loom:
+The most straightforward option using on-hand materials is to create a wiring loom:
 
 <img alt="Servo wiring loom" src="/rotorflight/rotorflight/blob/master/images/servo-loom.jpg" height="400" />
 
@@ -18,7 +18,6 @@ You may wish to use a cable tie to secure the loom together, alternatively you c
 
 <img alt="Top hat servo board" src="/rotorflight/rotorflight/blob/master/images/top-hat.jpg" height="400" />
 <img alt="Top hat servo board" src="/rotorflight/rotorflight/blob/master/images/top-hat-wired.jpg" height="400" />
-
 
 A neater way of accepting servo inputs is to use a "top hat" PCB designed for your application. There are a number available to be fabricated in different sizes. Please refer to the instructions in the linked repositories:
 
