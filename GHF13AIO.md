@@ -10,7 +10,7 @@ First, create your [Servo Wiring](Servo-Wiring).
 
 Wire up your flight controller according to this diagram:
 
-<img alt="GFH13AIO wiring" src="/rotorflight/rotorflight/blob/master/images/GHF13AIO-wiring.jpg" width="600" />
+<img alt="GFH13AIO wiring" src="/rotorflight/rotorflight/blob/master/images/GHF13AIO-wiring.jpg" width="800" />
 
 ### Wiring notes
 
