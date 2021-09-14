@@ -4,7 +4,7 @@ For smaller builds you will probably choose to use a flight controller designed 
 
 The most straightforward options using on-hand materials is to create a wiring loom:
 
-![Servo wiring loom](/rotorflight/rotorflight/blob/master/images/servo-loom.jpg)
+<img alt="Top hat servo board" src="/rotorflight/rotorflight/blob/master/images/servo-loom.jpg" height="400" />
 
 To create this you will need some sockets that can accept the connectors for your servos. For small helicopters these will be "PicoBlade" and for larger helicopters they will be 2.54mm pin headers, sometimes called "Futaba" or "DuPont" connectors.
 
@@ -15,3 +15,15 @@ Next, using some hookup wire, solder wires to each of the control pins, as well 
 You may wish to use a cable tie to secure the loom together, alternatively you can carefully use CA to glue the connectors together and create a block.
 
 # "Top Hat" PCB
+
+<img alt="Top hat servo board" src="/rotorflight/rotorflight/blob/master/images/top-hat.jpg" height="400" />
+<img alt="Top hat servo board" src="/rotorflight/rotorflight/blob/master/images/top-hat-wired.jpg" height="400" />
+
+
+A neater way of accepting servo inputs is to use a "top hat" PCB designed for your application. There are a number available to be fabricated in different sizes. Please refer to the instructions in the linked repositories:
+
+* 16x16mm, motorized tail: https://github.com/robhaswell/heli-servo-board-ghf13aio
+* 20x20mm, motorized tail: https://github.com/robhaswell/heli-servo-board-20mm
+* There is also a version with 5 servos and Futaba connectors, this can be printed with: https://github.com/robhaswell/heli-servo-board-20mm/blob/master/gerber-5-servos.zip
+
+Please note that ordering these PCBs can take up to 3 weeks, so a degree of planning or patience is required!
