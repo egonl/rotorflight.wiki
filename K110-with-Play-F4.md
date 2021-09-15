@@ -1,10 +1,10 @@
-The JHEMCU PlayF4 is an F4 based FC with a built in BLHeli_S 5A 4-in-1 ESC. 5A is not much, but with the right main motor (stock K110 main motors differ vastly) it will fly OK, but not with too much power. On tail I'm using an Emax 0802 19000KV motor that brings loads of tail authority.
+The [JHEMCU Play F4](Play-F4) is an F4 based FC with a built in BLHeli_S 5A 4-in-1 ESC. 5A is not much, but with the right main motor (stock K110 main motors differ vastly) it will fly OK, but not with too much power. On tail I'm using an Emax 0802 19000KV motor that brings loads of tail authority.
 
-PDK wrote a great guide which details [how to build a K110 with a PlayF4](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/hf3d-setup-playf4.pdf) and configure it for Heliflight 3D. You can use that guide for building the hardware. Then you can use this guide to configure the hardware for Rotorflight. The only difference is that the guide connects servo 1 to TX1, whereas I connected servo 1 to RX1. TX1 can then be used for OpenLog or OpenLager.
+PDK wrote a great guide which details [how to build a K110 with a Play F4](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/hf3d-setup-playf4.pdf) and configure it for Heliflight 3D. You can use that guide for building the hardware. Then you can use this guide to configure the hardware for Rotorflight. The only difference is that the guide connects servo 1 to TX1, whereas I connected servo 1 to RX1. TX1 can then be used for OpenLog or OpenLager. 
 
 # Backup Your Original Settings
 
-First, make a dump of the original settings of your PlayF4. Go to the *CLI* tab, type `dump`, wait till the dump is finished and click *Save to File*. 
+First, make a dump of the original settings of your Play F4. Go to the *CLI* tab, type `dump`, wait till the dump is finished and click *Save to File*. 
 
 # Flash Rotorflight Firmware
 
@@ -23,7 +23,7 @@ board_name NOX
 manufacturer_id AIRB
 ```
 
-The PlayF4 claims to be a NOX, but it's not the JHEMCU F4 Noxe. They are similar, but there are differences. So instead of using the [unified target configuration](https://github.com/betaflight/unified-targets/tree/master/configs/default/AIRB-NOX.config) for initial settings, use the dump file you just made.
+The Play F4 claims to be a NOX, but it's not the JHEMCU F4 Noxe. They are similar, but there are differences. So instead of using the [unified target configuration](https://github.com/betaflight/unified-targets/tree/master/configs/default/AIRB-NOX.config) for initial settings, use the dump file you just made.
 
 In the Configurator, go to the *CLI* tab, click *Load from File* and select your dump file. Click on *Execute*. Some errors will be given since Rotorflight isn't Betaflight. Ignore and type `save`.
 
@@ -69,7 +69,7 @@ Go to the *Motors* tab. Select *DSHOT600* as the *ESC/Motor protocol* and enable
 
 In the *Motors* tab you can only specify motor poles for motor #1. Go to the *CLI* tab and type `set motor_poles = 6,12,0,0` to specify the motor poles (number of magnets glued in the bell) for both main and tail motor. Type `save`. The number of poles is used to calculate the motor RPM.
 
-Go to *System* and *Enable motor override*. Connect a lipo to the PlayF4. Go back to the *Motors* tab and enable motor #1 under *Motor Override*. Then type `10` under *Throttle*. The main motor will now spool up. The actual motor RPM will be shown under *Motor #1*. Mine will go up to 48.000 at 4.1V - without rotors. 
+Go to *System* and *Enable motor override*. Connect a lipo to the Play F4. Go back to the *Motors* tab and enable motor #1 under *Motor Override*. Then type `10` under *Throttle*. The main motor will now spool up. The actual motor RPM will be shown under *Motor #1*. Mine will go up to 48.000 at 4.1V - without rotors. 
 
 The motor has a 8T pinion, the main gear is 64T, so 8 turns of the main motor will result in 1 turn of the rotor head. The theoretical maximum headspeed is 48.000/8 = 6.000 RPM. Since we need some room for the governor and some voltage drop, let's say the practical maximum headspeed is 4.500 RPM.
 
