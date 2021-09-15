@@ -72,7 +72,7 @@ To update the repository database:
 $ git fetch --all
 ```
 
-The update your _devel_ branch to the latest from Github.
+Then update your _devel_ branch to the latest from Github.
 
 ```
 $ git checkout devel
