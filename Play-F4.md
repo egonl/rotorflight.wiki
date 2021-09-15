@@ -1,0 +1,1 @@
+![PlayF4 wiring](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/playf4-wiring.png)
