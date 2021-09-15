@@ -1,30 +1,65 @@
 # Initial setup 
-Run these commands inside Linux to clone the Rotorflight repository and install the toolchain.
+
+Run these commands in Linux to clone the Rotorflight repository and install the required tools.
+
+These command apply to Debian based Linux systems, like Ubuntu, Linux Mint, etc.
+
 ```
-$ sudo apt update
-$ sudo apt upgrade
 $ sudo apt install build-essential
 $ git clone https://github.com/rotorflight/rotorflight-firmware.git
 $ cd rotorflight-firmware
 $ make arm_sdk_install
 ```
-# Updating and Rebuilding the Firmware
-Navigate to your local Rotorflight repository and use the following steps to pull the latest changes and rebuild your version of Rotorflight. Processor targets are STM32F405, STM32F411, STM32F745 and STMF7X2. This example uses the STM32F411 target.
 
-```
-$ git pull
-$ make clean TARGET=STM32F411
-$ make STM32F411
-```
+# Branches and Snapshots
 
-You can now find the firmware HEX files in the obj directory, e.g. obj/rotorflight_4.2.9_STM32F411.hex.
+The default branch is *master*. However, development is done in the *devel* branch, while most beta-testing happens with tagged versions called *snapshots*.
+To switch to the *devel* branch, navigate to your local Rotorflight directory and type:
 
-# Switch to a Different Branch
-De default branch is *master*. However, most development is done in the *devel* branch. To switch to the *devel* branch, navigate to your local Rotorflight directory and type:
 ```
 $ git checkout devel
 ```
-Switching back to the *master* branch is just as easy:
+
+Switching to a snapshot is as easy:
+
 ```
-$ git checkout master
+$ git checkout snapshot/20210913
 ```
+
+
+# Rebuilding a Snapshot or Branch
+
+Navigate to your local Rotorflight repository and use the following steps to change to a different branch or snapshot.
+Then rebuild Rotorflight for the appropriate MCU type, e.g. STM32F405, STM32F411, STM32F745 or STMF7X2. 
+
+This example uses the development branch and the STM32F411 target.
+
+```
+$ cd rotorflight-firmware
+$ git checkout devel
+$ make clean TARGET=STM32F411
+$ make TARGET=STM32F411
+```
+
+You can now find the firmware HEX files in the obj/ directory, e.g. obj/rotorflight_4.2.9_STM32F411.hex.
+
+
+# Flashing the firmware
+
+You can use the Configurator to flash the firmware hex file, as done normally.
+
+Alternatively, you can flash the freshly built firmware directly from Linux, with the command:
+
+```
+$ make TARGET=STM32F411 dfu_flash
+```
+
+If you want full chip erase, you can type
+
+```
+$ make TARGET=STM32F411 dfu_erase_and_flash
+```
+
+*Note!* Configurator can't be connected to the FC while doing this!
+
+
