@@ -35,7 +35,6 @@ Then rebuild Rotorflight for the appropriate MCU type, e.g. STM32F405, STM32F411
 This example uses the development branch and the STM32F411 target.
 
 ```
-$ cd rotorflight-firmware
 $ git checkout devel
 $ make clean TARGET=STM32F411
 $ make TARGET=STM32F411
