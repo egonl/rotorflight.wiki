@@ -27,11 +27,7 @@ A warning message will be displayed letting you know that nothing is configured 
 
 ![Step 5](https://github.com/rotorflight/rotorflight/blob/master/wiki/Firmware%20flashing%20and%20configuring/pic5.png)
 
-Click on **Enable Expert Mode** to expand the list of Tabs available. Click on the **CLI** tab.
-
-![Step 6](https://github.com/rotorflight/rotorflight/blob/master/wiki/Firmware%20flashing%20and%20configuring/pic6.png)
-
-Select **Load from file** and select your dump file. This can also be done by copy and paste of the text into the CLI. 
+Click on the **CLI** tab. Select **Load from file** and select your dump file. This can also be done by copy and paste of the text into the CLI. 
 
 ![Step 7](https://github.com/rotorflight/rotorflight/blob/master/wiki/Firmware%20flashing%20and%20configuring/pic7.png)
 
