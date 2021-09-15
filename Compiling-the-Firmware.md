@@ -46,7 +46,7 @@ You can now find the firmware HEX files in the obj/ directory, e.g. obj/rotorfli
 
 # Flashing the firmware
 
-You can use the Configurator to flash the firmware hex file, as done normally.
+You can use the Configurator to flash the firmware hex file, as usual.
 
 Alternatively, you can flash the freshly built firmware directly from Linux, with the command:
 
@@ -60,6 +60,25 @@ If you want full chip erase, you can type
 $ make TARGET=STM32F411 dfu_erase_and_flash
 ```
 
-*Note!* Configurator can't be connected to the FC while doing this!
+**Note!** The Configurator can't be connected to the FC while doing this!
 
+
+# Fetching the latest changes from github
+
+If you want to update your local rotorflight-firmware repo with the latest changes from Github, use the commands below.
+
+To update the repository database:
+
+```
+$ git fetch --all
+```
+
+The update your _devel_ branch to the latest from Github.
+
+```
+$ git checkout devel
+$ git reset --hard origin/devel
+```
+
+**Note!** This works even if the usual `git pull` would fail.
 
