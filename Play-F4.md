@@ -78,7 +78,6 @@ map AETRC123
 serial 0 128 115200 57600 0 2000000
 serial 1 64 115200 57600 0 115200
 
-
 # master
 set serialrx_provider = SBUS
 set dshot_bidir = ON
