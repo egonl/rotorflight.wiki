@@ -5,8 +5,6 @@ Play F4 configuration
 board_name NOX
 manufacturer_id AIRB
 
-# name: K110
-
 # resources
 resource BEEPER 1 C13
 resource MOTOR 1 A07         # Main motor on M2
