@@ -37,7 +37,7 @@
  - [Working with Blackbox Explorer](TODO)
 
 # Walk-throughs
- - [K110 with PlayF4](K110-with-Play-F4)
+ - [K110 with Play F4](K110-with-Play-F4)
 
 # CLI reference
  - [Commands](CLI-Commands)
