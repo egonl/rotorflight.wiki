@@ -12,7 +12,7 @@ resource MOTOR 2 B08         # Tail motor on M3
 resource SERVO 1 B07         # Pitch/elevator servo on RX1
 resource SERVO 2 A00         # Left roll/aileron servo on LED_STRIP
 resource SERVO 3 A02         # Right roll/aireron servo on TX2
-resource SERIAL_TX 1 B06     # To OpenLager RX
+resource SERIAL_TX 1 B06     # OpenLager on TX1
 resource SERIAL_RX 2 A03     # SBUS
 resource LED 1 A04
 resource SPI_SCK 2 B13
