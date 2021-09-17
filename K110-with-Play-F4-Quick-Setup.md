@@ -13,7 +13,7 @@ Follow these steps to configure your K110 with a brushless tail and a Play F4 FC
 - You can limit or extend the servo movement range by adjusting *Min* or *Max*. Do this only if there's a mechanical issue, like servo binding. Use the mixer to limit roll/pitch/collective.
 - Set 0deg collective. Set all angles to 0deg, attach rotor blades, fold them both backwards and adjust linkages till swash is level and collective is 0deg.
 - [Calibrate the mixer](Manual-Setup-Mixer-Calibration). 
-- Go to the *Modes* tab and add Arm and Rescue mode. Type `set rescue_collective = 500` in the CLI. 
+- Go to the *Modes* tab and add *Arm* and *Rescue* mode. Type `set rescue_collective = 500` in the CLI. 
 - Configure TTA with `set gov_tta_gain = 50` and `set gov_tta_limit = 25`.
 - Configure RPM filters
 ```
