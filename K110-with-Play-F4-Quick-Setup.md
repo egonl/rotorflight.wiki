@@ -25,7 +25,7 @@ set gyro_rpm_filter_bank_notch_q = 200,200,200,200,200,200,200,200,200,200,200,0
 set gyro_rpm_filter_bank_min_hz = 33,33,67,67,100,133,167,267,33,67,100,0,0,0,0,0
 save
 ```
+- Configure rates in the *Rates* tab. 
 - Connect TX1 to the RX of an OpenLager board for [Blackbox logging](Blackbox-Logging). 
 - Configure PIDs in the *Profiles* tab. For [tuning PIDs](Initial-Tuning), go to the *Blackbox* tab and set *Blackbox debug mode* to *GYRO_SCALED*. 
-- Configure rates in the *Rates* tab. 
 - Make a test hop, tune, tweak, repeat.
