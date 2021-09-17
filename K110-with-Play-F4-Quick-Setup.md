@@ -13,14 +13,17 @@ Follow these steps to configure your K110 with a brushless tail and a Play F4 FC
 - You can limit or extend the servo movement range by adjusting *Min* or *Max*. Do this only if there's a mechanical issue, like servo binding. Use the mixer to limit roll/pitch/collective.
 - Set 0deg collective. Set all angles to 0deg, attach rotor blades, fold them both backwards and adjust linkages till swash is level and collective is 0deg.
 - [Calibrate the mixer](Manual-Setup-Mixer-Calibration). 
-- Go to the *Modes* tab and add *Arm* and *Rescue* mode. Type `set rescue_collective = 500` in the CLI. 
-- Configure TTA with `set gov_tta_gain = 50` and `set gov_tta_limit = 25`.
-- Configure RPM filters
+- Go to the *Modes* tab and add *Arm* and *Rescue* mode. 
+- Go to the *CLI* tab and paste this: 
 ```
+set gov_tta_gain = 50
+set gov_tta_limit = 25
+set rescue_collective = 500
 set gyro_rpm_filter_bank_motor_index = 1,1,1,1,1,1,1,1,2,2,2,0,0,0,0,0
 set gyro_rpm_filter_bank_gear_ratio = 7960,8040,3975,4025,2667,2000,1600,1000,1000,500,333,0,0,0,0,0
 set gyro_rpm_filter_bank_notch_q = 200,200,200,200,200,200,200,200,200,200,200,0,0,0,0,0
 set gyro_rpm_filter_bank_min_hz = 33,33,67,67,100,133,167,267,33,67,100,0,0,0,0,0
+save
 ```
 - Connect TX1 to the RX of an OpenLager board for [Blackbox logging](Blackbox-Logging). 
 - Configure PIDs in the *Profiles* tab. For tuning PIDs, go to the *Blackbox* tab and set *Blackbox debug mode* to *GYRO_SCALED*. 
