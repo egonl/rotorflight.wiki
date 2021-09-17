@@ -42,7 +42,7 @@ Click on *Save and Reboot*. The helicopter in the *Status* tab should now move a
 
 # Calibrate the Accelerometer
 
-The accelerometer is used for all self-leveling modes, like rescue and horizon mode. To calibrate it, go to the *System* tab and press *Calibrate Accelerometer*. The accelerometer might need re-calibration sometimes, for example after a crash.
+The accelerometer is used for all self-leveling modes, like rescue, angle and horizon mode. To calibrate it, go to the *System* tab and press *Calibrate Accelerometer*. The accelerometer might need re-calibration sometimes, for example after a crash.
 
 # Configure an SBUS Receiver
 
