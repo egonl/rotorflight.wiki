@@ -4,7 +4,7 @@ The Play F4 is an F4 based FC with a built in BLHeli_S 5A 4-in-1 ESC that runs o
 
 This [walk-through](k110-with-play-f4) describes how to configure the Play F4 on a K110 with a brushless tail. 
 
-Play F4 hardware configuration settings
+# Play F4 hardware configuration settings
 
 ```
 # Rotorflight / STM32F411 (S411) 4.2.9 Sep 13 2021 / 11:47:08 (5f3bbd6) MSP API: 1.43
