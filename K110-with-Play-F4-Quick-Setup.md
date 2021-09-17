@@ -1,6 +1,4 @@
-This quick guide shows you how you can configure your K110 with a brushless tail and a Play F4 FC. The [Play F4](Play-F4) page shows the exact wiring. 
-
-# Steps
+Follow these steps to configure your K110 with a brushless tail and a Play F4 FC. The [Play F4](Play-F4) page shows the exact wiring.
 
 - [Flash the Rotorflight firmware](Installing-Rotorflight-Firmware).
 - Copy the [hardware configuration settings](Play-F4#play-f4-hardware-configuration-settings) and paste them in the CLI. Type `save`.
