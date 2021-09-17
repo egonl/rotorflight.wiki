@@ -6,8 +6,8 @@ Follow these steps to configure your K110 with a brushless tail and a Play F4 FC
 - [Configure your receiver](Setup-Receiver) in the *Receiver* tab.  
 - [Flash Bluejay](Bidirectional-Dshot#1-bluejay).
 - Go to the *Motors* tab, set *Governor Mode* to *MODE2*, set a maximum headspeed of 4500 and a *Main rotor gear ratio (x1000)* of 8000. Click *Save and Reboot*.
-- Connect a lipo to the FC. Go to the *Servos* tab and reverse servo 3. Click *Save*.
-- Enable *Servo Override* for servo 1, 2 and 3.
+- Go to the *Servos* tab and reverse servo 3. Click *Save*.
+- Connect a lipo to the FC. Enable *Servo Override* for servo 1, 2 and 3.
 - Center (level) the servo arms by adjusting *Trim*. Start with a small value, like `50` and press *Enter*. Reverse sign if the servo moves in the wrong direction. Click *Save*.
 - Now specify an angle of `30` for servo #1 under *Servo Override* and press enter. Servo 1 should now move to 30deg. If it's less, increase the *Rate* for that servo. If it's more, decrease it. Repeat for the other two servos.
 - You can limit or extend the servo movement range by adjusting *Min* or *Max*. Do this only if there's a mechanical issue, like servo binding. Use the mixer to limit roll/pitch/collective.
