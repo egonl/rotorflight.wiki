@@ -1,4 +1,7 @@
-Play F4 configuration
+The Play F4 is an F4 based FC with a built in BLHeli_S 5A 4-in-1 ESC that runs on 1S or 2S.
+
+Play F4 hardware configuration settings
+
 ```
 # Rotorflight / STM32F411 (S411) 4.2.9 Sep 13 2021 / 11:47:08 (5f3bbd6) MSP API: 1.43
 
