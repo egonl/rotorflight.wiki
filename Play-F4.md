@@ -95,7 +95,7 @@ set system_hse_mhz = 8
 set flash_spi_bus = 1
 set gyro_1_bustype = SPI
 set gyro_1_spibus = 2
-set pid_process_denom = 4
+set pid_process_denom = 2
 set gyro_1_sensor_align = CW180
 set gyro_1_align_yaw = 1800
 ```
