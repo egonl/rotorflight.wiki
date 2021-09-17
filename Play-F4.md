@@ -105,4 +105,5 @@ set gyro_1_spibus = 2
 set pid_process_denom = 2
 set gyro_1_sensor_align = CW180
 set gyro_1_align_yaw = 1800
+set servo_pwm_rate = 333
 ```
