@@ -38,7 +38,6 @@
 
 # Walk-throughs
  - [K110 with Play F4](K110-with-Play-F4)
- - [K110 with Play F4 Quick Setup](K110-with-Play-F4-Quick-Setup)
 
 # CLI reference
  - [Commands](CLI-Commands)
