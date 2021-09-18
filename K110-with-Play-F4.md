@@ -148,6 +148,8 @@ Go to the *Modes* tab. Click on *Add Range* under *ARM* and configure a switch o
 
 Also add a *Rescue* mode. It will level the heli to the nearest orientation -be it normal or inverted- and will then apply collective. Click on *Add Range* and configure a switch on your transmitter for rescue. I like to use a momentary switch for rescue. Click on *Save*. You can specify the amount of collective to be used when engaging *Rescue* mode with `set rescue_collective`. I used a value of 600. 
 
+![Modes](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/modes.png)
+
 # Configure TTA
 
 [TTA](Manual-Setup-Motors#tail-torque-assist-tta) will make your tail more locked in. I used this settings:
