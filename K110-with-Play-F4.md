@@ -206,6 +206,8 @@ Now you can make your first test hops and flights.
 - Test rescue.
 - If the heli seems to fly OK, have a look at some Blackbox logs. Are there any vibrations or oscillations you didn't notice while flying?
 
+Here's a [video of my K110 running Rotorflight](https://youtu.be/W_5-7WbfMDM).
+
 # The Final Diff
 
 Here's the [final diff](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/diff-cleaned-up.txt) of this exercise. It has been cleaned up a bit so it might differ from your diff.
