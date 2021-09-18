@@ -194,9 +194,9 @@ For tuning PIDs, go to the *Blackbox* tab and set *Blackbox debug mode* to *GYRO
 
 To find the PIDs for pitch and roll I first tried to [find the feed forward values](Initial-Tuning). Then I increased I and P. For the motor driven tail I had to add some extra P and D to make it snappy. However, it does oscillate a bit, if you look at the Blackbox logs. As long as the tail motor doesn't get hot I don't think it's an issue. 
 
-# Try it out
+# Try It Out
 
-Now you can make your first test hops. 
+Now you can make your first test hops and flights. 
 - Look for oscillations. If you have slow oscillations (< 1 Hz), decrease I. If they are fast, decrease P. 
 - Do not use D with servos, since they are too slow to react to that. 
 - Look if the heli holds attitude in wind and in collective moves. If it doesn't, increase I.
