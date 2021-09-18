@@ -201,7 +201,7 @@ To find the PIDs for pitch and roll I first tried to [find the feed forward valu
 Now you can make your first test hops and flights. 
 - Look for oscillations. If you have slow oscillations (< 1 Hz), decrease I. If they are fast, decrease P. 
 - Do not use D with servos, since they are too slow to react to that. 
-- Look if the heli holds attitude in wind and in collective moves. If it doesn't, increase I.
+- Look if the heli holds attitude in wind, collective moves, and big lateral moves. If it doesn't, increase I.
 - Tweak rates if necessary.
 - Test rescue.
 - If the heli seems to fly OK, have a look at some Blackbox logs. Are there any vibrations or oscillations you didn't notice while flying?
@@ -212,7 +212,7 @@ Here's the [final diff](https://github.com/rotorflight/rotorflight/blob/master/w
 
 # Quick Setup
 
-If you're in a hurry, follow these steps to quickly configure your K110 with a brushless tail and a Play F4 FC. The [Play F4](Play-F4) page shows the exact wiring.
+If you're in a hurry, follow these steps to quickly configure your K110. The [Play F4](Play-F4) page shows the exact wiring.
 
 - [Flash the Rotorflight firmware](Installing-Rotorflight-Firmware).
 - Copy the [hardware configuration settings](Play-F4#play-f4-hardware-configuration-settings) and paste them in the CLI. Type `save`.
