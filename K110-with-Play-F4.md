@@ -238,7 +238,8 @@ set rescue_collective = 500
 set gyro_rpm_filter_bank_motor_index = 1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   2,   2,  2,  0,0,0
 set gyro_rpm_filter_bank_gear_ratio =  7960,8000,8040,3975,4000,4025,2667,2000,1600,1000,1000,500,333,0,0,0
 set gyro_rpm_filter_bank_notch_q =     200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200,200,0,0,0
-set gyro_rpm_filter_bank_min_hz =      33,  33,  33,  67,  67,  67,  100, 133, 167, 267, 33,  67, 100,0,0,0save
+set gyro_rpm_filter_bank_min_hz =      33,  33,  33,  67,  67,  67,  100, 133, 167, 267, 33,  67, 100,0,0,0
+save
 ```
 - Configure rates in the *Rates* tab. 
 - Connect TX1 to the RX of an OpenLager board for [Blackbox logging](Blackbox-Logging). 
