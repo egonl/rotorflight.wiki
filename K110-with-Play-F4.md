@@ -164,10 +164,10 @@ set gov_tta_limit = 25
 The [RPM filter](RPM-filter) is a feature in the gyro filtering framework that uses the motor RPM information to identify and filter out vibrations that are coming from the rotating parts in a helicopter, i.e. motor, main rotor, tail rotor. Settings used:
 
 ```
-set gyro_rpm_filter_bank_motor_index = 1,1,1,1,1,1,1,1,2,2,2,0,0,0,0,0
-set gyro_rpm_filter_bank_gear_ratio = 7960,8040,3975,4025,2667,2000,1600,1000,1000,500,333,0,0,0,0,0
-set gyro_rpm_filter_bank_notch_q = 200,200,200,200,200,200,200,200,200,200,200,0,0,0,0,0
-set gyro_rpm_filter_bank_min_hz = 33,33,67,67,100,133,167,267,33,67,100,0,0,0,0,0
+set gyro_rpm_filter_bank_motor_index = 1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   2,   2,  2,  0,0,0
+set gyro_rpm_filter_bank_gear_ratio =  7960,8000,8040,3975,4000,4025,2667,2000,1600,1000,1000,500,333,0,0,0
+set gyro_rpm_filter_bank_notch_q =     200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200,200,0,0,0
+set gyro_rpm_filter_bank_min_hz =      33,  33,  33,  67,  67,  67,  100, 133, 167, 267, 33,  67, 100,0,0,0
 ```
 
 Have a look at the *CPU Load*. Now type `save` and have another look. My *CPU Load* increased from around 7% to 9%.
@@ -235,11 +235,10 @@ If you're in a hurry, follow these steps to quickly configure your K110. The [Pl
 set gov_tta_gain = 50
 set gov_tta_limit = 25
 set rescue_collective = 500
-set gyro_rpm_filter_bank_motor_index = 1,1,1,1,1,1,1,1,2,2,2,0,0,0,0,0
-set gyro_rpm_filter_bank_gear_ratio = 7960,8040,3975,4025,2667,2000,1600,1000,1000,500,333,0,0,0,0,0
-set gyro_rpm_filter_bank_notch_q = 200,200,200,200,200,200,200,200,200,200,200,0,0,0,0,0
-set gyro_rpm_filter_bank_min_hz = 33,33,67,67,100,133,167,267,33,67,100,0,0,0,0,0
-save
+set gyro_rpm_filter_bank_motor_index = 1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   2,   2,  2,  0,0,0
+set gyro_rpm_filter_bank_gear_ratio =  7960,8000,8040,3975,4000,4025,2667,2000,1600,1000,1000,500,333,0,0,0
+set gyro_rpm_filter_bank_notch_q =     200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200,200,0,0,0
+set gyro_rpm_filter_bank_min_hz =      33,  33,  33,  67,  67,  67,  100, 133, 167, 267, 33,  67, 100,0,0,0save
 ```
 - Configure rates in the *Rates* tab. 
 - Connect TX1 to the RX of an OpenLager board for [Blackbox logging](Blackbox-Logging). 
