@@ -1,16 +1,23 @@
 > ## With RC Adjustments it's possible to assign RC channels to configuration parameters
 
-The RC Adjustments feature can be configured with the Configurator GUI in the _Adjustments_ tab, or with the [CLI command](https://github.com/rotorflight/rotorflight/wiki/CLI-Commands#adjfunc) `adjfunc`.
+The RC Adjustments feature can be configured with the Configurator GUI in the _Adjustments_ tab, or with the [CLI command](https://github.com/rotorflight/rotorflight/wiki/CLI-Commands#adjfunc) `adjfunc`. Enable *Expert Mode* to see the *Adjustments* tab.
 
-There are total 32 adjustment slots, each assigning an AUX channel to _a configuration parameter_ or _a special function_.
+![expert-mode](https://github.com/rotorflight/rotorflight/blob/master/screenshots/expert-mode.png)
 
-An adjustment _slot_ consist of an enabling condition, an adjustment function, and parameter limits.
+There are total 32 adjustment slots, each assigning an AUX channel to _a configuration parameter_ or _a special function_. An adjustment _slot_ consist of an enabling condition, an adjustment function, and parameter limits.
 
 The enabling condition is an AUX channel, which must be within the configured range for the slot to be active.
 Once active, a control AUX channel will cause a parameter value adjustment, based on the selected adjustment function.
 
 Any changes are taking effect immediately, and are saved in the configuration.
 
+## Example - Select a PID Profile In-Flight
+
+Being able to switch between PID profiles in-flight can help with PID tuning. In this example AUX2 activates the *PID Profile Selection* function when it's between 1000us and 1100us. If the function is active, AUX3 defines which PID profile should be selected: 0, 1 or 2 (1/2/3 in the Configurator).
+ 
+![adjust-pid-profile](https://github.com/rotorflight/rotorflight/blob/master/screenshots/adjust-pid-profile.png)
+
+In OpenTX, a *Special Function* can be assigned to a switch to output 1050us on AUX2 when flying. AUX3 is controlled by a 3 position switch and outputs 1000/1500/2000us for selecting PID profile 1/2/3.
 
 ## Adjustment Types
 
@@ -89,6 +96,3 @@ Each parameter has a min and max limit that the user can set to safeguard agains
 The special functions to change configuration profiles works exactly the same as the parameter functions, except that the possible values are limited to the number of profiles. Both step and continuous adjustments can be used.
 
 For example, there are six Rate Profiles available, thus the parameter limits should be `min = 0` and `max = 5`. Narrower range is also possible, if so desired.
-
-
-
