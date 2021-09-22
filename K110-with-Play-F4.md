@@ -172,11 +172,11 @@ The [RPM filter](RPM-filter) is a feature in the gyro filtering framework that u
 That resulted in these settings:
 
 ```
-set gyro_rpm_filter_bank_motor_index = 1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   2,   2,   2,   0											
-set gyro_rpm_filter_bank_gear_ratio =  8040,8000,7960,4020,4000,3980,2667,2000,1600,1333,1143,1000,1000,500, 333, 0											
-set gyro_rpm_filter_bank_notch_q =     200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 0											
-set gyro_rpm_filter_bank_min_hz =      50,  50,  50,  100, 100, 100, 150, 200, 250, 300, 350, 400, 20,  20,  20,  0											
-set gyro_rpm_filter_bank_max_hz =      75,  75,  75,  150, 150, 150, 225, 300, 375, 450, 525, 600, 500, 1000,1500,0
+set gyro_rpm_filter_bank_motor_index = 1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   2,   2,   2,   0,0,0
+set gyro_rpm_filter_bank_gear_ratio =  8040,7960,4020,3980,2667,2000,1600,1333,1000,500, 1000,500, 333, 0,0,0
+set gyro_rpm_filter_bank_notch_q =     200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 0,0,0
+set gyro_rpm_filter_bank_min_hz =      50,  50,  100, 100, 150, 200, 250, 300, 400, 800, 20,  20,  20,  0,0,0
+set gyro_rpm_filter_bank_max_hz =      75,  75,  150, 150, 225, 300, 375, 450, 600, 1200,500, 1000,1500,0,0,0
 ```
 
 Have a look at the *CPU Load*. Now type `save` and have another look. My *CPU Load* increased from around 7% to 10%.
@@ -244,11 +244,11 @@ If you're in a hurry, follow these steps to quickly configure your K110. The [Pl
 set gov_tta_gain = 50
 set gov_tta_limit = 25
 set rescue_collective = 500
-set gyro_rpm_filter_bank_motor_index = 1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   2,   2,   2,   0											
-set gyro_rpm_filter_bank_gear_ratio =  8040,8000,7960,4020,4000,3980,2667,2000,1600,1333,1143,1000,1000,500, 333, 0											
-set gyro_rpm_filter_bank_notch_q =     200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 0											
-set gyro_rpm_filter_bank_min_hz =      50,  50,  50,  100, 100, 100, 150, 200, 250, 300, 350, 400, 20,  20,  20,  0											
-set gyro_rpm_filter_bank_max_hz =      75,  75,  75,  150, 150, 150, 225, 300, 375, 450, 525, 600, 500, 1000,1500,0
+set gyro_rpm_filter_bank_motor_index = 1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   2,   2,   2,   0,0,0
+set gyro_rpm_filter_bank_gear_ratio =  8040,7960,4020,3980,2667,2000,1600,1333,1000,500, 1000,500, 333, 0,0,0
+set gyro_rpm_filter_bank_notch_q =     200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 0,0,0
+set gyro_rpm_filter_bank_min_hz =      50,  50,  100, 100, 150, 200, 250, 300, 400, 800, 20,  20,  20,  0,0,0
+set gyro_rpm_filter_bank_max_hz =      75,  75,  150, 150, 225, 300, 375, 450, 600, 1200,500, 1000,1500,0,0,0
 save
 ```
 - Configure rates in the *Rates* tab. 
