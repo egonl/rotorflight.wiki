@@ -236,10 +236,11 @@ If you're in a hurry, follow these steps to quickly configure your K110. The [Pl
 set gov_tta_gain = 50
 set gov_tta_limit = 25
 set rescue_collective = 500
-set gyro_rpm_filter_bank_motor_index = 1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   2,   2,  2,  0,0,0
-set gyro_rpm_filter_bank_gear_ratio =  7960,8000,8040,3975,4000,4025,2667,2000,1600,1000,1000,500,333,0,0,0
-set gyro_rpm_filter_bank_notch_q =     200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200,200,0,0,0
-set gyro_rpm_filter_bank_min_hz =      33,  33,  33,  67,  67,  67,  100, 133, 167, 267, 33,  67, 100,0,0,0
+set gyro_rpm_filter_bank_motor_index = 1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   2,   2,   2,   0											
+set gyro_rpm_filter_bank_gear_ratio =  8040,8000,7960,4020,4000,3980,2667,2000,1600,1333,1143,1000,1000,500, 333, 0											
+set gyro_rpm_filter_bank_notch_q =     200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 0											
+set gyro_rpm_filter_bank_min_hz =      50,  50,  50,  100, 100, 100, 150, 200, 250, 300, 350, 400, 20,  40,  60,  0											
+set gyro_rpm_filter_bank_max_hz =      75,  75,  75,  150, 150, 150, 225, 300, 375, 450, 525, 600, 1000,1000,1000,0
 save
 ```
 - Configure rates in the *Rates* tab. 
