@@ -6,7 +6,7 @@ PDK wrote a great guide which details [how to build a K110 with a Play F4](https
 
 # Backup Your Original Settings
 
-First, make a dump of the original settings of your Play F4. Go to the *CLI* tab, type `dump`, wait till the dump is finished and click *Save to File*. 
+First, make a dump of the original settings of your Play F4. Go to the *CLI* tab, type `dump all`, wait till the dump is finished and click *Save to File*. 
 
 # Flash Rotorflight Firmware
 
@@ -161,16 +161,17 @@ set gov_tta_limit = 25
 
 # Configure RPM filters
 
-The [RPM filter](RPM-filter) is a feature in the gyro filtering framework that uses the motor RPM information to identify and filter out vibrations that are coming from the rotating parts in a helicopter, i.e. motor, main rotor, tail rotor. Settings used:
+The [RPM filter](RPM-filter) is a feature in the gyro filtering framework that uses the motor RPM information to identify and filter out vibrations that are coming from the rotating parts in a helicopter, i.e. motor, main rotor, tail rotor. In the [Rotorflight RPM Calculator](https://docs.google.com/spreadsheets/d/1nUFxGSgTblNafTECh5KYxpQvJMWZ4Nu-AmBK6aDAcXw) I specified a headspeed between 3000 and 4500 RPM, resulting in these settings:
 
 ```
-set gyro_rpm_filter_bank_motor_index = 1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   2,   2,  2,  0,0,0
-set gyro_rpm_filter_bank_gear_ratio =  7960,8000,8040,3975,4000,4025,2667,2000,1600,1000,1000,500,333,0,0,0
-set gyro_rpm_filter_bank_notch_q =     200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200,200,0,0,0
-set gyro_rpm_filter_bank_min_hz =      33,  33,  33,  67,  67,  67,  100, 133, 167, 267, 33,  67, 100,0,0,0
+set gyro_rpm_filter_bank_motor_index = 1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   2,   2,   2,   0											
+set gyro_rpm_filter_bank_gear_ratio =  8040,8000,7960,4020,4000,3980,2667,2000,1600,1333,1143,1000,1000,500, 333, 0											
+set gyro_rpm_filter_bank_notch_q =     200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 0											
+set gyro_rpm_filter_bank_min_hz =      50,  50,  50,  100, 100, 100, 150, 200, 250, 300, 350, 400, 20,  40,  60,  0											
+set gyro_rpm_filter_bank_max_hz =      75,  75,  75,  150, 150, 150, 225, 300, 375, 450, 525, 600, 1000,1000,1000,0
 ```
 
-Have a look at the *CPU Load*. Now type `save` and have another look. My *CPU Load* increased from around 7% to 9%.
+Have a look at the *CPU Load*. Now type `save` and have another look. My *CPU Load* increased from around 7% to 10%.
 
 # Configure I-term Rotation
 
