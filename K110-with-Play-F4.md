@@ -166,6 +166,7 @@ The [RPM filter](RPM-filter) is a feature in the gyro filtering framework that u
 - *Pinion*: 8
 - *Max headspeed*: 4500
 - *Min headspeed*: 3000
+
 That resulted in these settings:
 
 ```
