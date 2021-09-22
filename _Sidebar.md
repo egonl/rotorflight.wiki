@@ -57,5 +57,4 @@
  - [Play F4](Play-F4)
  - [GHF13AIO](GHF13AIO)
  - [Tiny Talon F7](TODO)
- - [iFlight SucceX-D Mini F7](TODO)
  - [Servo Wiring](Servo-Wiring)
