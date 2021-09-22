@@ -161,7 +161,12 @@ set gov_tta_limit = 25
 
 # Configure RPM filters
 
-The [RPM filter](RPM-filter) is a feature in the gyro filtering framework that uses the motor RPM information to identify and filter out vibrations that are coming from the rotating parts in a helicopter, i.e. motor, main rotor, tail rotor. In the [Rotorflight RPM Filter Calculator](https://docs.google.com/spreadsheets/d/1nUFxGSgTblNafTECh5KYxpQvJMWZ4Nu-AmBK6aDAcXw) I specified a headspeed between 3000 and 4500 RPM, resulting in these settings:
+The [RPM filter](RPM-filter) is a feature in the gyro filtering framework that uses the motor RPM information to identify and filter out vibrations that are coming from the rotating parts in a helicopter, i.e. motor, main rotor, tail rotor. The following values were entered in the [Rotorflight RPM Filter Calculator](https://docs.google.com/spreadsheets/d/1nUFxGSgTblNafTECh5KYxpQvJMWZ4Nu-AmBK6aDAcXw):
+- *Main gear*: 64
+- *Pinion*: 8
+- *Max headspeed*: 4500
+- *Min headspeed*: 3000
+That resulted in these settings:
 
 ```
 set gyro_rpm_filter_bank_motor_index = 1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   2,   2,   2,   0											
