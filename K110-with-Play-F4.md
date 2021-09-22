@@ -161,11 +161,13 @@ set gov_tta_limit = 25
 
 # Configure RPM filters
 
-The [RPM filter](RPM-filter) is a feature in the gyro filtering framework that uses the motor RPM information to identify and filter out vibrations that are coming from the rotating parts in a helicopter, i.e. motor, main rotor, tail rotor. The following values were entered in the [Rotorflight RPM Filter Calculator](https://docs.google.com/spreadsheets/d/1nUFxGSgTblNafTECh5KYxpQvJMWZ4Nu-AmBK6aDAcXw):
+The [RPM filter](RPM-filter) is a feature in the gyro filtering framework that uses the motor RPM information to identify and filter out vibrations that are coming from the rotating parts in a helicopter, i.e. motor, main rotor, tail rotor. The following values were entered in the tab *Motorized tail* in the [Rotorflight RPM Filter Calculator](https://docs.google.com/spreadsheets/d/1nUFxGSgTblNafTECh5KYxpQvJMWZ4Nu-AmBK6aDAcXw):
 - *Main gear*: 64
 - *Pinion*: 8
 - *Max headspeed*: 4500
 - *Min headspeed*: 3000
+- *Max tail speed*: 30000
+- *Min tail speed*: 600
 
 That resulted in these settings:
 
@@ -173,8 +175,8 @@ That resulted in these settings:
 set gyro_rpm_filter_bank_motor_index = 1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   2,   2,   2,   0											
 set gyro_rpm_filter_bank_gear_ratio =  8040,8000,7960,4020,4000,3980,2667,2000,1600,1333,1143,1000,1000,500, 333, 0											
 set gyro_rpm_filter_bank_notch_q =     200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 0											
-set gyro_rpm_filter_bank_min_hz =      50,  50,  50,  100, 100, 100, 150, 200, 250, 300, 350, 400, 20,  40,  60,  0											
-set gyro_rpm_filter_bank_max_hz =      75,  75,  75,  150, 150, 150, 225, 300, 375, 450, 525, 600, 1000,1000,1000,0
+set gyro_rpm_filter_bank_min_hz =      50,  50,  50,  100, 100, 100, 150, 200, 250, 300, 350, 400, 20,  20,  20,  0											
+set gyro_rpm_filter_bank_max_hz =      75,  75,  75,  150, 150, 150, 225, 300, 375, 450, 525, 600, 500, 1000,1500,0
 ```
 
 Have a look at the *CPU Load*. Now type `save` and have another look. My *CPU Load* increased from around 7% to 10%.
@@ -245,8 +247,8 @@ set rescue_collective = 500
 set gyro_rpm_filter_bank_motor_index = 1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   2,   2,   2,   0											
 set gyro_rpm_filter_bank_gear_ratio =  8040,8000,7960,4020,4000,3980,2667,2000,1600,1333,1143,1000,1000,500, 333, 0											
 set gyro_rpm_filter_bank_notch_q =     200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 0											
-set gyro_rpm_filter_bank_min_hz =      50,  50,  50,  100, 100, 100, 150, 200, 250, 300, 350, 400, 20,  40,  60,  0											
-set gyro_rpm_filter_bank_max_hz =      75,  75,  75,  150, 150, 150, 225, 300, 375, 450, 525, 600, 1000,1000,1000,0
+set gyro_rpm_filter_bank_min_hz =      50,  50,  50,  100, 100, 100, 150, 200, 250, 300, 350, 400, 20,  20,  20,  0											
+set gyro_rpm_filter_bank_max_hz =      75,  75,  75,  150, 150, 150, 225, 300, 375, 450, 525, 600, 500, 1000,1500,0
 save
 ```
 - Configure rates in the *Rates* tab. 
