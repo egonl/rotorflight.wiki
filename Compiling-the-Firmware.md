@@ -81,3 +81,19 @@ $ git reset --hard origin/devel
 
 **Note!** This works even if the usual `git pull` would fail.
 
+# Building with Docker
+
+If you have Docker available on your system, you can avoid conflicts in the build toolchain by using the Docker container:
+
+```
+$ sudo apt install build-essential
+$ git clone https://github.com/rotorflight/rotorflight-firmware.git
+$ cd rotorflight-firmware
+$ docker-compose run rotorflight make arm_sdk_install
+```
+
+You can then build the firmware, which will be written to `obj/`:
+
+```
+$ docker-compose run rotorflight make STM32F411
+```
