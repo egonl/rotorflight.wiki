@@ -49,6 +49,7 @@
 
  - [Bidirectional DSHOT](Bidirectional-Dshot)
  - [F4 and Inverted Signals](F4-and-Inverted-Signals)
+ - [Wireless USB Dongle](Wireless-USB-Dongle)
 
 # Development
  - [Compiling the Firmware](Compiling-the-Firmware)
