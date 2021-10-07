@@ -56,5 +56,7 @@
 # Boards and Configuration Files
  - [Play F4](Play-F4)
  - [GHF13AIO](GHF13AIO)
- - [Tiny Talon F7](TODO)
+ - [Tiny Talon F7](Tiny-Talon)
+ - [TeenyF4 Pro](Teeny-F4)
+ - [Matek f722 wpx](TODO)
  - [Servo Wiring](Servo-Wiring)
