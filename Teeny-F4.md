@@ -12,7 +12,7 @@ The Teeny F4 Pro uses the OMNIBUSF4SD custom defaults. These are located in the 
 # Teeny-F4-Pro Configuration Examples
 The teeny F4 Pro has been used on a K110 helicopter using a HAKRC 10Ax4 ESC. [Bidirectional DSHOT](Bidirectional-Dshot) is configured with Bluejay ESC firmware. The configuration Diff file for this helicopter is located in the [[Examples repository| https://github.com/rotorflight/rotorflight/tree/master/examples/contrib]]
    
-![TeenyF4 K110 Pic1](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/TeenyF4/Teeny-F4-Pro-1.png)
+![TeenyF4 K110 Pic1](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/TeenyF4/Teeny-F4-Pro-1.jpg)
 ![TeenyF4 K110 Pic1](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/TeenyF4/Teeny-F4-Pro-2.png)
 ![TeenyF4 K110 Pic1](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/TeenyF4/Teeny-F4-Pro-3.png)
 
