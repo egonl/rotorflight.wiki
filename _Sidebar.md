@@ -12,6 +12,7 @@
 
 # Configuration
  - [Overview](Manual-Setup)
+ - [Custom Defaults](TODO)
  - [Receiver Setup](Setup-Receiver)
  - [Gyro & Board Orientation](System-Configuration)
  - [Voltage & Current Sensors](Voltage-&-Current-Sensors)
