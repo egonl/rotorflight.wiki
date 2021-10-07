@@ -1,0 +1,12 @@
+The Teeny F4 Pro is an F405 based FC that runs on 1S or 2S.
+
+
+![TeenyF4 wiring](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards\TeenyF4/Teeny-F4-Pro.png)
+
+![TeenyF4 Specifications](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards\TeenyF4/Teeny-F4-Pro-Specs.png)
+
+
+# Teeny-F4-Pro hardware configuration settings
+The Teeny F4 Pro uses the OMNIBUSF4SD custom defaults. These are located in the [[custom defaults | https://github.com/rotorflight/rotorflight-targets/tree/master/configs]] repository 
+
+
