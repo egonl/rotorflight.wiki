@@ -2,12 +2,12 @@
 The DarwinFPV 15A is an F411 based AIO (all in one) FC that runs on 1S to 3S. It is a 25.5mm (whoop size) mounting pattern.
 
 
-<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/DarwinFPV-15A/DarwinFPV-15A-Wiring.png" width=450>
-<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/DarwinFPV-15A/DarwinFPV-15A-Wiring2.png" width=450>
+<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/DarwinFPV-15A/DarwinFPV-15A-Wiring.png" width=400>
+<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/DarwinFPV-15A/DarwinFPV-15A-Wiring2.png" width=400>
 
 
-<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/DarwinFPV-15A/DarwinFPV-15A-Specs.png" width=450>
-<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/DarwinFPV-15A/DarwinFPV-15A-ESC.png" width=450 align=top>
+<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/DarwinFPV-15A/DarwinFPV-15A-Specs.png" width=400>
+<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/DarwinFPV-15A/DarwinFPV-15A-ESC.png" width=400 align=top>
 
 
 
