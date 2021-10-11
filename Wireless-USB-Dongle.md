@@ -3,7 +3,7 @@ You can transform your helicopter into a wireless USB dongle which will function
 set usb_hid_cdc = on
 save
 ```
-Now your craft will *also* function as a game controller. If you're running Windows, it will install a driver for your new hardware. After it's finished, run *joy.cpl* or type *Set up USB game controllers*. You'll see something like this:
+Now your craft will *also* function as a game controller - as long as it isn't armed. If you're running Windows, it will install a driver for your new hardware. After it's finished, run *joy.cpl* or type *Set up USB game controllers*. You'll see something like this:
 
 ![Game controller](https://github.com/rotorflight/rotorflight/blob/master/screenshots/game-controller.png)
 
