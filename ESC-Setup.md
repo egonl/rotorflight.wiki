@@ -1,5 +1,6 @@
-[RPM Filtering](RPM-Filter) is recommended when using Rotorflight: it uses motor RPM information to identify and filter out vibrations that are coming from the main and tail rotors. There are three ways for obtaining it:
+Knowing the current RPM of the main motor is needed for [governing](Governor) it and for [RPM filtering](RPM-Filter). RPM filtering is strongly recommended when using Rotorflight: it uses the RPM information to identify and filter out vibrations that are coming from the main and tail rotors. 
 
+There are three ways for obtaining the motor RPM:
 * Bidirectional DSHOT RPM telemetry
 * KISS ESC telemetry
 * Frequency sensor
