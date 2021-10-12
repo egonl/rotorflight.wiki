@@ -51,7 +51,7 @@ Enable [[ESC_sensor|https://github.com/betaflight/betaflight/wiki/ESC-Telemetry]
 
 #### `FREQ_SENSOR`
 
-Enable frequency sensor (RPM input)
+Enable [frequency sensor](https://github.com/rotorflight/rotorflight/wiki/Frequency-Sensor) (RPM input)
 
 #### `RPM_FILTER`
 
