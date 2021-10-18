@@ -1,3 +1,36 @@
+## Rotorflight snapshot 20211018 available
+
+**NOTE!** The download location has changed! This snapshot is a proper github (pre) release, available via the _Releases_ github link.
+
+**NOTE!** This snapshot has a few new features. You will need to adjust your config to match!
+
+- The firmware is available to download [here](https://github.com/rotorflight/rotorflight-firmware/releases).
+- The configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+
+Changes to the firmware:
+
+- Two stage rescue
+- Docker build support
+- Governor/PID update for no-RPM case
+- USB CDC HID joystick fix
+- New Rotorflight blackbox drive logo
+- Minor PID restructuring for fixing BB PID values
+- throttle_limit (defunc) parameter removed
+
+Changes to the Configurator:
+- Dark Mode colours fixed
+- Minor visual fixes
+- Remove CI firmware builds (Jenkins)
+- Replace Mac OS icons with Rotorflight graphics
+
+Changes to the Blackbox:
+- NONE
+
+***
+
 ## Rotorflight snapshot 20210913 available
 
 **NOTE!** The download location has changed! This snapshot is a proper github (pre) release, available via the _Releases_ github link.
