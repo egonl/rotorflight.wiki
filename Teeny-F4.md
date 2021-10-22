@@ -19,7 +19,7 @@ Servo Tail option
 [<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/TeenyF4pro/TEENYF4PRO(ST).png" width=390>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/TeenyF4pro/TEENYF4PRO(ST).png)
 
 # Teeny-F4-Pro hardware configuration settings
-The AIRB-TEENYF4PRO(MT) and AIRB-TEENYF4PRO(ST) custom defaults are located in the [[custom defaults repository | https://github.com/rotorflight/rotorflight-targets/tree/master/configs]]. Select the desired custom default for your board before flashing rotorflight. After loading "load custom defaults" to configure your hardware (e.g. Servo pins, motor pins, timers, DMA etc).    
+The AIRB-TEENYF4PRO(MT) and AIRB-TEENYF4PRO(ST) custom defaults are located in the [[custom defaults repository | https://github.com/rotorflight/rotorflight-targets/tree/master/configs]]. Select the AIRB-TEENYF4PRO(MT) or AIRB-TEENYF4PRO(ST) board from the dropdown before flashing rotorflight. After loading "load custom defaults" to configure your hardware (e.g. Servo pins, motor pins, timers, DMA etc).    
 
 # Teeny-F4-Pro Configuration Examples
 ## K110 
