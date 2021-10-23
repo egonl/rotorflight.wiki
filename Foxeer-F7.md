@@ -1,0 +1,29 @@
+The Foxeer F722 V2 is an F722 based FC that runs on 2S to 6S. It is a 20x20mm mounting pattern.
+
+![Foxeer F722 V2 Specifications](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/FoxeerF722V2/FOXEERF722V2_specs.png)
+
+[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/FoxeerF722V2/Foxeer722_wiring.jpg" width=390 align=right>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/FoxeerF722V2/Foxeer722_wiring.jpg)
+
+# Assignment Options
+There are two assignment options for the Foxeer F722 V2. Motorized Tail (MT) and Servo Tail (ST). 
+
+## FOXE-FOXEERF722V2(MT)
+
+Motorized Tail option
+ 
+[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/FoxeerF722V2/FOXEERF722V2(MT).png" width=390>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/FoxeerF722V2/FOXEERF722V2(MT).png)
+
+## FOXE-FOXEERF722V2(ST)
+
+Servo Tail option
+ 
+[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/FoxeerF722V2/FOXEERF722V2(ST).png" width=390>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/FoxeerF722V2/FOXEERF722V2(ST).png)
+
+# Foxeer F722 V2 hardware configuration settings
+The FOXE-FOXEERF722V2(MT) and FOXE-FOXEERF722V2(ST) custom defaults are located in the [[custom defaults repository | https://github.com/rotorflight/rotorflight-targets/tree/master/configs]]. Select the FOXE-FOXEERF722V2(MT) or FOXE-FOXEERF722V2(ST) board from the dropdown before flashing rotorflight. After loading "load custom defaults" to configure your hardware (e.g. Servo pins, motor pins, timers, DMA etc).    
+
+# Foxeer F722 V2 Configuration Examples
+## E180 (work in progress)
+   
+
+
