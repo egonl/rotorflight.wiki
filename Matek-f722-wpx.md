@@ -1,0 +1,29 @@
+The Maytek F722 WPX is an F722 based FC that runs on 2S to 6S. It is a wing type FC usually used for fixed wing aircraft. It has 2 motor outputs designed for individual external ESC's.
+
+[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/F722-WPX_layout.jpg" width=300 align=right>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/F722-WPX_layout.jpg)
+
+[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX-Specs.png" width=300 align=left>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX-Specs.png)
+
+[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/F722-WPX_Wiring.jpg" width=300 align=center>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/F722-WPX_Wiring.jpg)
+
+
+
+# Maytek F722 WPX hardware configuration settings
+The Tiny Talon F7 uses the MTKS-MATEKF722WPX custom defaults. These are located in the [[custom defaults repository | https://github.com/rotorflight/rotorflight-targets/tree/master/configs]]. Select MTKS-MATEKF722WPX from the dropdown before flashing rotorflight. After loading "load custom defaults" to configure your hardware (e.g. Servo pins, motor pins, timers, DMA etc). 
+
+# Assignment Options
+There is only one layout required for this board as the tail motor and tail servo are assigned to different pins.
+
+## Maytek F722 WPX
+
+#### Motorized Tail
+<kbd>[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX(MT).png" width=390>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX(MT).png)</kbd>
+
+#### Servo Tail
+<kbd>[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX(ST).png" width=390>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX(ST).png)</kbd>
+
+Maytek F722 WPX Examples
+## 450 and larger 
+. The configuration Diff file for this helicopter is located in the [[Examples repository| https://github.com/rotorflight/rotorflight/tree/master/examples/contrib]].
+   
+
