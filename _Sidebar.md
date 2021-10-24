@@ -61,7 +61,7 @@
  - [GHF13AIO](GHF13AIO)
  - [Matek f722 wpx](TODO)
  - [Tiny Talon F7](Tiny-Talon)
- - [Fullspeed TeenyF4](Teeny-F4)
+ - [Fullspeed TeenyF4](Fullspeed-Teeny-F4)
  - [TeenyF4 Pro](Teeny-F4-Pro)
  - [Foxeer F7 mini](Foxeer-F7)
  - [Servo Wiring](Servo-Wiring)
