@@ -1,10 +1,10 @@
 The Maytek F722 WPX is an F722 based FC that runs on 2S to 6S. It is a wing type FC usually used for fixed wing aircraft. It has 2 motor outputs designed for individual external ESC's.
 
-[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/F722-WPX_layout.jpg" width=300 align=right>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/F722-WPX_layout.jpg)
+[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/F722-WPX_layout.jpg" width=280 align=right>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/F722-WPX_layout.jpg)
 
-[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX-Specs.png" width=300 align=left>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX-Specs.png)
+[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX-Specs.png" width=280 align=left>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX-Specs.png)
 
-[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/F722-WPX_Wiring.jpg" width=300 align=center>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/F722-WPX_Wiring.jpg)
+[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/F722-WPX_Wiring.jpg" width=280 align=center>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/F722-WPX_Wiring.jpg)
 
 
 
