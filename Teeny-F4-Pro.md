@@ -9,14 +9,14 @@ There are two assignment options for the TeenyF4Pro. Motorized Tail (MT) and Ser
 
 Motorized Tail option
  
-[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/TeenyF4pro/TEENYF4PRO(MT).png" width=390>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/TeenyF4pro/TEENYF4PRO(MT).png)
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/TeenyF4pro/TEENYF4PRO(MT).png" width=390></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/TeenyF4pro/TEENYF4PRO(MT).png)
 
 
 ## AIRB-TEENYF4PRO(ST)
 
 Servo Tail option
  
-[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/TeenyF4pro/TEENYF4PRO(ST).png" width=390>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/TeenyF4pro/TEENYF4PRO(ST).png)
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/TeenyF4pro/TEENYF4PRO(ST).png" width=390></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/TeenyF4pro/TEENYF4PRO(ST).png)
 
 # Teeny-F4-Pro hardware configuration settings
 The AIRB-TEENYF4PRO(MT) and AIRB-TEENYF4PRO(ST) custom defaults are located in the [[custom defaults repository | https://github.com/rotorflight/rotorflight-targets/tree/master/configs]]. Select the AIRB-TEENYF4PRO(MT) or AIRB-TEENYF4PRO(ST) board from the dropdown before flashing rotorflight. After loading "load custom defaults" to configure your hardware (e.g. Servo pins, motor pins, timers, DMA etc).    
