@@ -1,7 +1,7 @@
 The Tiny Talon F7 is an F722 based FC that runs on 2S to 4S. It is a 16x16mm mounting pattern FC and 15A ESC stack.
 
-![Tiny-Talon wiring](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/Tiny-Talon/TinyTalonSpec.png)
-![Tiny-Talon wiring](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/Tiny-Talon/TinyTalonRX.png)
+![Tiny-Talon Specs](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/Tiny-Talon/TinyTalonSpec.png)
+![Tiny-Talon Rx Wiring](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/Tiny-Talon/TinyTalonRX.png)
 
 # Tiny Talon F7 hardware configuration settings
 The Tiny Talon F7 uses the HENA-TINYTALON custom defaults. These are located in the [[custom defaults repository | https://github.com/rotorflight/rotorflight-targets/tree/master/configs]]. Select the desired Assignment version of HENA-TINYTALON from the dropdown before flashing rotorflight. After loading "load custom defaults" to configure your hardware (e.g. Servo pins, motor pins, timers, DMA etc). 
