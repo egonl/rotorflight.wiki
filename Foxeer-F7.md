@@ -11,13 +11,13 @@ There are two assignment options for the Foxeer F722 V2. Motorized Tail (MT) and
 
 Motorized Tail option
  
-[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/FoxeerF722V2/FOXEERF722V2(MT).png" width=390>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/FoxeerF722V2/FOXEERF722V2(MT).png)
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/FoxeerF722V2/FOXEERF722V2(MT).png" width=390></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/FoxeerF722V2/FOXEERF722V2(MT).png)
 
 ## FOXE-FOXEERF722V2(ST)
 
 Servo Tail option
  
-[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/FoxeerF722V2/FOXEERF722V2(ST).png" width=390>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/FoxeerF722V2/FOXEERF722V2(ST).png)
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/FoxeerF722V2/FOXEERF722V2(ST).png" width=390></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/FoxeerF722V2/FOXEERF722V2(ST).png)
 
 # Foxeer F722 V2 hardware configuration settings
 The FOXE-FOXEERF722V2(MT) and FOXE-FOXEERF722V2(ST) custom defaults are located in the [[custom defaults repository | https://github.com/rotorflight/rotorflight-targets/tree/master/configs]]. Select the FOXE-FOXEERF722V2(MT) or FOXE-FOXEERF722V2(ST) board from the dropdown before flashing rotorflight. After loading "load custom defaults" to configure your hardware (e.g. Servo pins, motor pins, timers, DMA etc).    
