@@ -9,7 +9,7 @@ The Maytek F722 WPX is an F722 based FC that runs on 2S to 6S. It is a wing type
 
 
 # Maytek F722 WPX hardware configuration settings
-The Tiny Talon F7 uses the MTKS-MATEKF722WPX custom defaults. These are located in the [[custom defaults repository | https://github.com/rotorflight/rotorflight-targets/tree/master/configs]]. Select MTKS-MATEKF722WPX from the dropdown before flashing rotorflight. After loading "load custom defaults" to configure your hardware (e.g. Servo pins, motor pins, timers, DMA etc). 
+The F722-WPX uses the MTKS-MATEKF722WPX custom defaults. These are located in the [[custom defaults repository | https://github.com/rotorflight/rotorflight-targets/tree/master/configs]]. Select MTKS-MATEKF722WPX from the dropdown before flashing rotorflight. After loading "load custom defaults" to configure your hardware (e.g. Servo pins, motor pins, timers, DMA etc). 
 
 # Assignment Options
 There is only one layout required for this board as the tail motor and tail servo are assigned to different pins.
