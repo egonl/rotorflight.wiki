@@ -37,20 +37,6 @@ Rotorflight is an open source software (GPLv3) project, meaning
 There is no Rotorflight specific hardware available - RF is compatible with most Flight Controllers
 designed for Betaflight/INAV.
 
-
-## RESOURCES
-
-Rotorflight is available in github, https://github.com/rotorflight
-
-The Rotorflight Wiki is the main source of up-to-date information, 
-https://github.com/rotorflight/rotorflight/wiki
-
-There is a Discord chat room for Rotorflight related discussions and help,
-https://discord.gg/FyfMF4RwSA
-
-Finally, this thread will hopefully be a good start for discussions and help.
-
-
 ## CURRENT STATUS
 
 The RF firmware is fully functional, and is flying beautifully once tuned correctly.
@@ -64,6 +50,20 @@ There are future plans for many advanced features, but only after the whole
 software suite is fully functional and available to a wider audience.
 
 Detailed status can be found in the Wiki, https://github.com/rotorflight/rotorflight/wiki/Status
+
+
+## RESOURCES
+
+Rotorflight is available in github, https://github.com/rotorflight
+
+The Rotorflight Wiki is the main source of up-to-date information, 
+https://github.com/rotorflight/rotorflight/wiki
+
+There is a Discord chat room for Rotorflight related discussions and help,
+https://discord.gg/FyfMF4RwSA
+
+Finally, this thread will hopefully be a good start for discussions and help.
+
 
 ## GETTING STARTED
 
