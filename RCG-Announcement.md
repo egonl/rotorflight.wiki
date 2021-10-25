@@ -18,21 +18,21 @@ It is forked from Betaflight 4.2, but borrows ideas and code also from Helifligh
 
 As such, it inherits all the great features Betaflight is known for, including
 
-    - Support for plethora of FC boards
-    - Many RX protocols: PPM, Spektrum, FrSky, CSRF, XBus, etc.
-    - Many telemetry protocols: FrSky, HoTT, S.Port, MSP, etc.
-    - Many ESC protocols: PWM, Oneshot, Multishot, DShot, etc.
-    - Blackbox logging
-    - In-flight tuning
-    - Video OSD for FPV
-    - LED strip support
-    - And MUCH MORE
+  - Support for plethora of FC boards
+  - Many RX protocols: PPM, Spektrum, FrSky, CSRF, XBus, etc.
+  - Many telemetry protocols: FrSky, HoTT, S.Port, MSP, etc.
+  - Many ESC protocols: PWM, Oneshot, Multishot, DShot, etc.
+  - Blackbox logging
+  - In-flight tuning
+  - Video OSD for FPV
+  - LED strip support
+  - And MUCH MORE
 
 Rotorflight is an open source software (GPLv3) project, meaning 
-    - it does not cost anything
-    - the source code is available
-    - anybody can contribute to the project
-    - it is supported by the community, rather than a company
+  - it does not cost anything
+  - the source code is available
+  - anybody can contribute to the project
+  - it is supported by the community, rather than a company
 
 There is no Rotorflight specific hardware available - RF is compatible with most Flight Controllers
 designed for Betaflight/INAV.
