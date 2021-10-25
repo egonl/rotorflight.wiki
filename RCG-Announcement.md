@@ -28,6 +28,20 @@ As such, it inherits all the great features Betaflight is known for, including
   - LED strip support
   - And MUCH MORE
 
+Rotorflight then adds RC helicopter specific features in the mix:
+
+  - PID control loop designed for helis
+  - Main rotor speed governor
+  - Motorized tail support
+  - Two stage rescue
+  - Tail torque assistance (TTA/TALLY)
+  - Flexible motor/servo mixer and configuration
+  - Advanced gyro filtering / RPM filtering
+  - Control normalisation
+  - Piro compensation
+  - Swash ring
+  - And MUCH MORE
+
 Rotorflight is an open source software (GPLv3) project, meaning 
   - it does not cost anything
   - the source code is available
@@ -36,6 +50,20 @@ Rotorflight is an open source software (GPLv3) project, meaning
 
 There is no Rotorflight specific hardware available - RF is compatible with most Flight Controllers
 designed for Betaflight/INAV.
+
+
+## RESOURCES
+
+Rotorflight is available in github, https://github.com/rotorflight
+
+The Rotorflight Wiki is the main source of up-to-date information, 
+https://github.com/rotorflight/rotorflight/wiki
+
+There is a Discord chat room for Rotorflight related discussions and help,
+https://discord.gg/FyfMF4RwSA
+
+Finally, this thread will hopefully offer lots of useful information as well.
+
 
 ## CURRENT STATUS
 
@@ -52,18 +80,6 @@ software suite is fully functional and available to a wider audience.
 Detailed status can be found in the Wiki, https://github.com/rotorflight/rotorflight/wiki/Status
 
 
-## RESOURCES
-
-Rotorflight is available in github, https://github.com/rotorflight
-
-The Rotorflight Wiki is the main source of up-to-date information, 
-https://github.com/rotorflight/rotorflight/wiki
-
-There is a Discord chat room for Rotorflight related discussions and help,
-https://discord.gg/FyfMF4RwSA
-
-Finally, this thread will hopefully offer lots of useful information as well.
-
 ## GETTING STARTED
 
 The best place to start is to head over to the Wiki, and get familiar with the details,
@@ -72,6 +88,8 @@ won't hurt.
 
 It's also a good idea to join the Discord chat room. There are lots of people who can help
 with the hairy details. Also, sharing your experience about using Rotorflight is most welcome!
+
+There are also a few step-by-step writeups in the Wiki for building a mini helicopter with RF.
 
 
 ## CHALLENGES
