@@ -73,7 +73,7 @@ some of the features already found in the firmware.
 Testing and documentation improvements are also being worked on by a group of contributors.
 
 There are future plans for many advanced features, but only after the whole
-software suite is fully functional and available to a wider audience.
+software suite is fully functional, thoroughly tested, and available to a wider audience.
 
 Detailed status can be found in the Wiki, https://github.com/rotorflight/rotorflight/wiki/Status
 
