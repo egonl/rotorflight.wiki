@@ -62,8 +62,7 @@ https://github.com/rotorflight/rotorflight/wiki
 There is a Discord chat room for Rotorflight related discussions and help,
 https://discord.gg/FyfMF4RwSA
 
-Finally, this thread will hopefully be a good start for discussions and help.
-
+Finally, this thread will hopefully offer lots of useful information as well.
 
 ## GETTING STARTED
 
