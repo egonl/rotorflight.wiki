@@ -68,7 +68,7 @@ Detailed status can be found in the Wiki, https://github.com/rotorflight/rotorfl
 ## GETTING STARTED
 
 The best place to start is to head over to the Wiki, and get familiar with the details,
-even before ordering any hardware. There are lots of things to consider, so little patience
+even before ordering any hardware. There are lots of things to consider, so a little patience
 won't hurt.
 
 It's also a good idea to join the Discord chat room. There are lots of people who can help
