@@ -65,8 +65,17 @@ software suite is fully functional and available to a wider audience.
 
 Detailed status can be found in the Wiki, https://github.com/rotorflight/rotorflight/wiki/Status
 
-
 ## GETTING STARTED
+
+The best place to start is to head over to the Wiki, and get familiar with the details,
+even before ordering any hardware. There are lots of things to consider, so little patience
+won't hurt.
+
+It's also a good idea to join the Discord chat room. There are lots of people who can help
+with the hairy details. Also, sharing your experience using Rotorflight is most welcome!
+
+
+## CHALLENGES
 
 Installing and using Rotorflight is more involved than most commercial FBL gyros. While
 this is nothing new to the drone pilots, it is certainly more complex than a typical RC
@@ -81,7 +90,7 @@ helicopter build.
   - Until the Configurator is fully matured, some configurations must be done via the command line interface (CLI).
 
 In return, you will get the latest tech for your helicopter, and will learn lots of new things about 
-flight controllers and helicopter tuning! The community is also very open to new suggestions,
+flight controllers and helicopter tuning! The community is also very open to suggestions,
 so if something is missing, there is a high chance it can be added rather quickly!
 
 
