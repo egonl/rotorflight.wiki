@@ -68,4 +68,23 @@ Detailed status can be found in the Wiki, https://github.com/rotorflight/rotorfl
 
 ## GETTING STARTED
 
+Installing and using Rotorflight is more involved than most commercial FBL gyros. While
+this is nothing new to the drone pilots, it is certainly more complex than a typical RC
+helicopter build.
+
+  - Selecting the right FC board - the market is saturated with FC boards at the moment!
+  - Installing the FC board requires custom wiring and soldering
+  - The FC board is a bare PCB. Sometimes an enclosure is needed.
+  - The Rotorflight firmware needs to be flashed into the FC.
+  - The firmware must be configured for the board in question.
+  - Rotorflight gives the pilot full control of the tuning parameters. There are _MANY_ parameters.
+  - Until the Configurator is fully matured, some configurations must be done via the command line interface (CLI).
+
+In return, you will get the latest tech for your helicopter, and will learn lots of new things about 
+flight controllers and helicopter tuning! The community is also very open to new suggestions,
+so if something is missing, there is a high chance it can be added rather quickly!
+
+
+
+
 
