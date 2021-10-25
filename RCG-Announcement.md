@@ -118,9 +118,9 @@ Big thanks to all those who have contributed to Rotorflight, and of course to Be
 Origins:
 
   - Dr.Rudder (main author & developer)
-  - Rob Haswell [mopatop] (testing & Wiki)
-  - pkaig (testing & Wiki)
-  - egon (testing & Wiki)
+  - Rob Haswell [mopatop] (testing, Wiki)
+  - pkaig (testing, configs, Wiki)
+  - egon (testing, Wiki)
   - James-T1 (Heliflight3D fork)
   - Westie (Heliflight3D Configurator)
 
