@@ -64,4 +64,5 @@
  - [Fullspeed TeenyF4](Fullspeed-TeenyF4)
  - [TeenyF4 Pro](Teeny-F4-Pro)
  - [Foxeer F7 mini](Foxeer-F7)
+ - [JHEMCU F7-XSD](JHEMCU-F7-XSD)
  - [Servo Wiring](Servo-Wiring)
