@@ -67,6 +67,9 @@ Finally, this thread will hopefully offer lots of useful information as well.
 
 The RF firmware is fully functional, and is flying beautifully once tuned correctly.
 
+Currently the beta-testers are flying RF in various heli models, including OMP M2,
+OMP M1, Trex 450, Trex 500, K110, K120, and more.
+
 Development effort is going into the Configurator software, which is still missing 
 some of the features already found in the firmware.
 
