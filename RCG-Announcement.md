@@ -72,7 +72,7 @@ even before ordering any hardware. There are lots of things to consider, so a li
 won't hurt.
 
 It's also a good idea to join the Discord chat room. There are lots of people who can help
-with the hairy details. Also, sharing your experience with Rotorflight is most welcome!
+with the hairy details. Also, sharing your experience about using Rotorflight is most welcome!
 
 
 ## CHALLENGES
