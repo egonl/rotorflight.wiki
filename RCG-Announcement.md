@@ -9,7 +9,7 @@ dozens of brave people already using it - and getting rather excited about it!
 
 So, now is a perfect time to share the love with a wider audience!
 
-== FEATURES ==
+## FEATURES
 
 Rotorflight is more than just a FBL gyro. It's a Flight Control Software Suite, consisting of the 
 firmware (to go into the FC board), the Configurator software, and the Data Log Analyzer (blackbox) software. 
@@ -38,7 +38,7 @@ There is no Rotorflight specific hardware available - RF is compatible with most
 designed for Betaflight/INAV.
 
 
-== RESOURCES ==
+## RESOURCES
 
 Rotorflight is available in github, https://github.com/rotorflight
 
@@ -51,7 +51,7 @@ https://discord.gg/FyfMF4RwSA
 Finally, this thread will hopefully be a good start for discussions and help.
 
 
-== CURRENT STATUS ==
+## CURRENT STATUS
 
 Detailed status can be found in the Wiki, https://github.com/rotorflight/rotorflight/wiki/Status
 
@@ -66,5 +66,5 @@ There are future plans for many advanced features, but only after the whole
 software suite is fully functional and available to a wider audience.
 
 
-== GETTING STARTED ==
+## GETTING STARTED
 
