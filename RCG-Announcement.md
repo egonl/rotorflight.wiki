@@ -82,8 +82,8 @@ Detailed status can be found in the Wiki, https://github.com/rotorflight/rotorfl
 
 ## GETTING STARTED
 
-The best place to start is to head over to the Wiki, and get familiar with the details,
-even before ordering any hardware. There are lots of things to consider, so a little patience
+The best way to start is to head over to the Wiki, and get familiar with the details,
+even before buying any hardware. There are lots of things to consider, so a little patience
 won't hurt.
 
 It's also a good idea to join the Discord chat room. There are lots of people who can help
@@ -111,6 +111,17 @@ flight controllers and helicopter tuning! The community is also very open to sug
 so if something is missing, there is a high chance it can be added rather quickly!
 
 
+## CONTRIBUTORS
 
+Big thanks to all those who have contributed to Rotorflight, and of course to Betaflight.
+
+Origins:
+
+  - Dr.Rudder (main author & developer)
+  - Rob Haswell [mopatop] (testing & Wiki)
+  - pkaig (testing & Wiki)
+  - egon (testing & Wiki)
+  - James-T1 (Heliflight3D fork)
+  - Westie (Heliflight3D Configurator)
 
 
