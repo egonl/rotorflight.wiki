@@ -1,0 +1,70 @@
+
+It's time to make it official... 
+
+Rotorflight is a Flight Control software suite for RC helicopters.
+It is based on Betaflight, the famous flight controller for multirotors.
+
+Rotorflight has been in the make for some time now. It is now in a beta-testing phase, and there are 
+dozens of brave people already using it - and getting rather excited about it!
+
+So, now is a perfect time to share the love with a wider audience!
+
+== FEATURES ==
+
+Rotorflight is more than just a FBL gyro. It's a Flight Control Software Suite, consisting of the 
+firmware (to go into the FC board), the Configurator software, and the Data Log Analyzer (blackbox) software. 
+
+It is forked from Betaflight 4.2, but borrows ideas and code also from Heliflight3D.
+
+As such, it inherits all the great features Betaflight is known for, including
+
+    - Support for plethora of FC boards
+    - Many RX protocols: PPM, Spektrum, FrSky, CSRF, XBus, etc.
+    - Many telemetry protocols: FrSky, HoTT, S.Port, MSP, etc.
+    - Many ESC protocols: PWM, Oneshot, Multishot, DShot, etc.
+    - Blackbox logging
+    - In-flight tuning
+    - Video OSD for FPV
+    - LED strip support
+    - And MUCH MORE
+
+Rotorflight is an open source software (GPLv3) project, meaning 
+    - it does not cost anything
+    - the source code is available
+    - anybody can contribute to the project
+    - it is supported by the community, rather than a company
+
+There is no Rotorflight specific hardware available - RF is compatible with most Flight Controllers
+designed for Betaflight/INAV.
+
+
+== RESOURCES ==
+
+Rotorflight is available in github, https://github.com/rotorflight
+
+The Rotorflight Wiki is the main source of up-to-date information, 
+https://github.com/rotorflight/rotorflight/wiki
+
+There is a Discord chat room for Rotorflight related discussions and help,
+https://discord.gg/FyfMF4RwSA
+
+Finally, this thread will hopefully be a good start for discussions and help.
+
+
+== CURRENT STATUS ==
+
+Detailed status can be found in the Wiki, https://github.com/rotorflight/rotorflight/wiki/Status
+
+The RF firmware is fully functional, and is flying great once tuned correctly.
+
+Development effort is going into the Configurator software, which is still missing 
+some of the features already found in the firmware.
+
+Testing and documentation improvements are also being worked on by a group of contributors.
+
+There are future plans for many advanced features, but only after the whole
+software suite is fully functional and available to a wider audience.
+
+
+== GETTING STARTED ==
+
