@@ -42,6 +42,14 @@ I-term decay rate when not fully spooled up. Prevents tipping over on the ground
 
 Collective value for rescue function.
 
+#### `rescue_boost = <value>`
+
+Added value for Collective during the rescue delay period.
+
+#### `rescue_delay = <value>`
+
+Delay time period in seconds/10 so 15 = 1.5s. During this period the heli will level and rapidly gain altitude.
+
 #### `swash_ring = <value>`
 
 Circular limiter for pitch&roll. Value 0 indicates no limit. Value 100 is full circle.
@@ -59,7 +67,7 @@ The gearing ratio between the main rotor and the motor, x1000.
 
 For example, a TREX-450 with 150:14 gears would have a value 10714.
 
-#### `gov_max_headspeed = <value>`
+#### `gov_headspeed = <value>`
 
 The maximum reasonable headspeed for this helicopter, matching 100% throttle input.
 
