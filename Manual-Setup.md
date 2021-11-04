@@ -15,10 +15,11 @@
 3. Flash the firmware
     * See [Firmware Flashing](https://github.com/rotorflight/rotorflight/wiki/Installing-Rotorflight-Firmware)
 
-4. Create a hardware config file
-    * Download the closest match from [Betaflight Unified Targets Repo](https://github.com/betaflight/unified-targets/tree/master/configs/default)
-    * Modify the file to match your hardware, possibly remap some resources
-    * Load the config with the CLI / Load From File
+4. Chose a Rotorflight-target configuration file (custom default) 
+    * Check out the [Rotorflight Custom Defaults](https://github.com/rotorflight/rotorflight/wiki/Custom-Defaults). If a custom default exists for your board then you are in luck. Download the file with the pin configuration that best suits your requirement.
+    * Load the config with the CLI / Load From File   
+
+#### Note #### If a config file does not exist for your board you will have to build one yourself (from a betaflight Unified-Target) or ask for assistance on the [Discord discussion](https://discord.gg/kSfAWyMz). 
 
 5. Smoke test your setup
     * FC LED is blinking
