@@ -7,5 +7,8 @@ For Rotorflight these pin assignments generally have to change. We allocate Serv
 #### Custom Defaults versions
 Not every Rotorflight Custom default will be suitable for your application. Motorised tails and Variable (Servo) tail helicopters require different mapping. Files in the Custom defaults repo will contain both (MT) - Motorised tail and (ST) servo tail versions for each flight controller (AIO boards are motorised tail). 
 
-### Repository
+### Custom Defaults Repository 
+Temporary [[custom defaults repository | https://github.com/pkaig/rotorflight-targets/tree/master/configs]]. Use these until the official repo is ready. 
+
+This will be the official repo when ready 
 [[custom defaults repository | https://github.com/rotorflight/rotorflight-targets/tree/master/configs]]   
