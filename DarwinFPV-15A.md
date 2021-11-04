@@ -14,7 +14,7 @@ There are three options for the Darwin 15A.
  
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/DarwinFPV-15A/DARWIN15A(b).png" width=390></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/DarwinFPV-15A/DARWIN15A(b).png)
 
-## MTKS-DARWIN15A(a)
+## MTKS-DARWIN15A(c)
  
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/DarwinFPV-15A/DARWIN15A(c).png" width=390></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/DarwinFPV-15A/DARWIN15A(c).png)
 
