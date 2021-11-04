@@ -65,4 +65,5 @@
  - [TeenyF4 Pro](Teeny-F4-Pro)
  - [Foxeer F7 mini](Foxeer-F7)
  - [JHEMCU F7-XSD](JHEMCU-F7-XSD)
+ - [MATEK F722MINI](MATEKF722MINI)
  - [Servo Wiring](Servo-Wiring)
