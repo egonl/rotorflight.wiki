@@ -1,3 +1,45 @@
+## Rotorflight snapshot 20211115 available
+
+**NOTE!** This snapshot has new features. You will need to adjust your config to match!
+
+**NOTE!** There are fundamental changes in Adjustments. Please check your Adjustments in the Configurator!
+
+- The firmware is available to download [here](https://github.com/rotorflight/rotorflight-firmware/releases).
+- The configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+
+Changes to the firmware:
+- Rebased on Betaflight 4.2.11
+- Initial support for STM32H7
+- New debug mode YAW_PRECOMP
+- New setting pid_debug_axis
+- Governor tuning parameters moved to Profile
+- Separate stop gains for CW/CCW yaw
+- iterm_limit and iterm_relax_cutoff split into R/P/Y
+- MSP messaging refactored (API changed to 11.1.0)
+- Blackbox headers refactored
+- RX bug fixed when no protocol selected
+- Total CPU load calculation added
+
+Changes to the Configurator:
+- Real CPU Load on the bottom statusbar
+- Help links updated (RCG thread!)
+- Servo Override toggle in System tab added
+- 'PID Profile' renamed to 'Profile'
+- Pole count for all motors in Motors tab
+- Governor tuning moved to Profiles
+- Yaw settings added to Profiles
+- Rescue settings added to Profiles
+- Configuration state badge added to Status tab
+- MSP refactored to match the firmware
+
+Changes to the Blackbox:
+- NONE
+
+***
+
 ## Rotorflight snapshot 20211018 available
 
 **NOTE!** The download location has changed! This snapshot is a proper github (pre) release, available via the _Releases_ github link.
