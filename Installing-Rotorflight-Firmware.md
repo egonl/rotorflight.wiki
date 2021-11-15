@@ -29,11 +29,16 @@ Now you are ready to install the Rotorflight firmware.
 
 ![Step 2](https://github.com/rotorflight/rotorflight/blob/master/wiki/Firmware%20flashing%20and%20configuring/pic2.png)
 
-4. Click on **Flash Firmware** to load firmware to the flight controller. Once complete it should show **Programming Successful**
+4. Click on **Flash Firmware** to load firmware to the flight controller. Once complete it should show **Programming Successful**. 
 
 ![Step 3](https://github.com/rotorflight/rotorflight/blob/master/wiki/Firmware%20flashing%20and%20configuring/pic3.png)
 
 **Note**: If you receive the error **Rebooting device to bootloader: FAILED** then you will need to manually place the FC into bootloader mode. Do this by holding down the **BOOT** button while connecting it to your computer.
+
+**Note**: If you're on Windows and it hangs while displaying **Initiating reboot to bootloader**, you'll need to install the proper driver for the *STM32 BOOTLOADER* device.
+- Make sure the device *STM32 BOOTLOADER* is installed and showing up in the *Device Manager* under *Universal Serial Bus devices*. Select *View > Show Hidden Devices* in order to see all installed devices. Note: you might need to de-install all *STM Device in DFU Mode* devices under *Universal Serial Bus Controllers* before Windows will install the *STM32 BOOTLOADER* device.
+- In the Configurator, go to the *CLI* and type `dfu`. 
+- Start Zadig (see download link on the Welcome page in the Configurator), select *Options > List all Devices*, select *STM32 BOOTLOADER* and change the driver to WinUSB.
 
 ### Configure using dump file 
 The flight controller now has the Rotorflight Firmware. However, in this state there are no pins configured. The FC does not know how to talk to the ESC's, servos, receiver etc. We need to load a configuration dump file to assign these inputs and outputs.  
