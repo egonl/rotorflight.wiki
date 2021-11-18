@@ -7,7 +7,7 @@
 - The firmware is available to download [here](https://github.com/rotorflight/rotorflight-firmware/releases).
 - The configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
 - The blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
-- The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-opentx-lua/releases).
+- The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
 
 Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
 
