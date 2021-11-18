@@ -11,6 +11,7 @@ Please find links to the snapshot pre-releases below:
 - [Firmware Snapshots](https://github.com/rotorflight/rotorflight-firmware/releases)
 - [Configurator Snapshots](https://github.com/rotorflight/rotorflight-configurator/releases)
 - [Blackbox Snapshots](https://github.com/rotorflight/rotorflight-blackbox/releases)
+- [LUA Scripts Snapshots](https://github.com/rotorflight/rotorflight-lua-scripts/releases)
 
 Announcements about new snapshots can be found in the [News](News).
 
