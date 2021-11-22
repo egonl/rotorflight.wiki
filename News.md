@@ -27,8 +27,8 @@ Changes to the Blackbox:
 Changes to the LUA Scripts:
 
 - Rename repo to rotorflight-lua-scripts
-
 - Fix a bug in scripts.lua generator
+
 
 ***
 
