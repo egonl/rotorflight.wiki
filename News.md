@@ -1,3 +1,37 @@
+## Rotorflight snapshot 20211122 available
+
+**NOTE!** This snapshot is fixing the bugs found in 20211115.
+
+**NOTE!** There are fundamental changes in Adjustments. Please check your Adjustments in the Configurator!
+
+- The firmware is available to download [here](https://github.com/rotorflight/rotorflight-firmware/releases).
+- The configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
+
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+
+Changes to the firmware:
+
+- Defunc parameter "rate_6pos_switch" removed
+
+Changes to the Configurator:
+
+- Fixed a terrible bug in FILTER MSP that broke the Gyro tab
+
+Changes to the Blackbox:
+
+- RC Adjustment events fixed
+- Rotorflight icons for MacOS added
+
+Changes to the LUA Scripts:
+
+- Rename repo to rotorflight-lua-scripts
+
+- Fix a bug in scripts.lua generator
+
+***
+
 ## Rotorflight snapshot 20211115 available
 
 **NOTE!** This snapshot has new features. You will need to adjust your config to match!
