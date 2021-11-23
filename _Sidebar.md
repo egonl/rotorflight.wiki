@@ -13,6 +13,7 @@
 # Configuration
  - [Overview](Manual-Setup)
  - [Custom Defaults](Custom-Defaults)
+ - [Custom defaults remapping spreadsheet](Custom-defaults-remapping-spreadsheet)
  - [Receiver Setup](Setup-Receiver)
  - [Gyro & Board Orientation](System-Configuration)
  - [Voltage & Current Sensors](Voltage-&-Current-Sensors)
