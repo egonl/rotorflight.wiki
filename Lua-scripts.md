@@ -42,4 +42,4 @@ There's quite a lot of settings you can adjust on the field. Here's an overview 
 
 ![pages](https://github.com/rotorflight/rotorflight/blob/master/wiki/lua-scripts/pages.png)
 
- 
+Feel free to have a look at any page. As long as you don't select *Save page*, nothing will be changed.
