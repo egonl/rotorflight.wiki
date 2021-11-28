@@ -1,0 +1,45 @@
+# Introduction
+You can adjust a variety of settings using only your transmitter with the [Rotorflight Lua scripts](https://github.com/rotorflight/rotorflight-lua-scripts). They allow you to change things like PIDs, rates, filters, failsafe and governed headspeed on the field. Prerequisites:
+- OpenTX 2.3.14 or EdgeTX 2.5.0 or newer on the transmitter.
+- Support for a FrSky Smartport/F.Port receiver,
+- or with support for a Crossfire v2.11 or newer receiver.
+
+Examples:
+- TX16S with a FrSky X4R using the [FrSkyX2](https://github.com/pascallanger/DIY-Multiprotocol-TX-Module/blob/master/Protocols_Details.md#frskyx2---64) protocol.
+- Taranis X9D with a TBS Crossfire TX/RX module.
+- Taranis QX7 and a FrSky R-XSR, using the FrSky D16 protocol (as long as you don't use the ACCST D16 2.1.1 LBT firmware on the R-XSR, because this firmware has telemetry bugs).
+
+If you're not using F.Port, start up the *Rotorflight Configurator*, go to the *Configuration* tab and enable the *TELEMETRY* feature. F.Port telemetry does work without enabling this feature.
+
+If telemetry is working properly on your system, the Lua scripts should work as well. 
+
+# Installation
+Download the [latest release](https://github.com/rotorflight/rotorflight-lua-scripts/releases) and copy the contents of the SCRIPTS folder to your transmitter. See also the [readme](https://github.com/rotorflight/rotorflight-lua-scripts#installing).
+
+# Usage
+On your transmitter, go to the *Tools* menu of your transmitter and select *Rotorflight conf*.
+
+![Tools](https://github.com/rotorflight/rotorflight/blob/master/wiki/lua-scripts/tools.png)
+
+The first time you do this all scripts will be compiled and the *Tools* menu will be displayed again. 
+Select *Rotorflight conf* again. Now the script will wait for a connection with the receiver.
+
+![connection](https://github.com/rotorflight/rotorflight/blob/master/wiki/lua-scripts/connection.png)
+ 
+Power up the receiver. The script will retrieve the API version used by Rotorflight, the device ID of the flight controller and some board info. The board info will only be downloaded once and is stored on the transmitter. After this you will see the main menu.
+
+![main menu](https://github.com/rotorflight/rotorflight/blob/master/wiki/lua-scripts/main_menu.png)
+
+Here you can select what you want to change. Select *PIDs*.
+
+![pids](https://github.com/rotorflight/rotorflight/blob/master/wiki/lua-scripts/pids.png)
+
+Now you can change the values of your PIDs. If you want to save your changes, long press Enter. The *Page* menu should now pop up. Select *Save page* to send your changes to the flight controller. Or press Exit to exit the *Page* menu.
+
+![page menu](https://github.com/rotorflight/rotorflight/blob/master/wiki/lua-scripts/page_menu.png)
+
+There's quite a lot of settings you can adjust on the field. Here's an overview of all the pages:
+
+![pages](https://github.com/rotorflight/rotorflight/blob/master/wiki/lua-scripts/pages.png)
+
+ 
