@@ -30,7 +30,7 @@ Power up the receiver. The script will retrieve the API version used by Rotorfli
 
 ![main menu](https://github.com/rotorflight/rotorflight/blob/master/wiki/lua-scripts/main_menu.png)
 
-Here you can select what you want to change. Select *PIDs*.
+Here you can select what you want to change. For example, select *PIDs*.
 
 ![pids](https://github.com/rotorflight/rotorflight/blob/master/wiki/lua-scripts/pids.png)
 
