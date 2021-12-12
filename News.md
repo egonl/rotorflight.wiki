@@ -1,3 +1,48 @@
+## Rotorflight snapshot 20211212 is available
+
+**NOTE!** This snapshot can be flashed from the Configurator - no need to download the firmware separately!
+
+- The configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
+
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+
+Changes to the firmware:
+
+- Accept Betaflight custom defaults flashed by the Configurator
+- RX MSP messages refactored
+- Add total CPU load calculation
+- Fix mixer input initial values
+- Fix no serial_rx_provider bug
+- Fix TTA scaling w/ passthrough vs. governor
+- Fix profile change during flight
+- Use semver.org versioning
+
+Changes to the Configurator:
+
+- Can flash Rotorflight firmware drectly - no need for manual firmware download (!!)
+- Use Betaflight Custom defaults (!!)
+- Cleanup and adjust BF custom defaults to work with RF
+- Add Mixer tab with swashplate selection (!!)
+- Add Half Duplex and Inverted options to Serial tab
+- Use semver.org versioning
+
+Changes to the Blackbox:
+
+- Rebased on latest Betaflight
+- Use semver.org versioning
+- RF code reviewed
+
+Changes to the LUA Scripts:
+
+- Add Copy Profiles function
+- Refactor RX MSP messages
+- Use semver.org versioning
+
+
+***
+
 ## Rotorflight snapshot 20211122 available
 
 **NOTE!** This snapshot is fixing the bugs found in 20211115.
