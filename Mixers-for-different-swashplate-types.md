@@ -1,6 +1,10 @@
 **Note:** If your swashplate responds backwards to pitch commands you must reverse the sign of the WEIGHT parameter for rules with an SRC of `SP`.
 
+
+
 ### 120deg 3-servo CP swash
+
+![120deg_swash_plate_3_servo_config.png](https://github.com/rotorflight/rotorflight/blob/bac6da7244f72284dcdcdf5a99d0fbb8b6ffe470/images/120deg_swash_plate_3_servo_config.png)
 
     # rules    i  OP SRC DST WEIGHT OFFSET MODES
     #--------------------------------------------
@@ -47,6 +51,8 @@
 
 ### 90deg 3-servo CP swash
 
+![90deg_swash_plate_3_servo_config.png](https://github.com/rotorflight/rotorflight/blob/bac6da7244f72284dcdcdf5a99d0fbb8b6ffe470/images/90deg_swash_plate_3_servo_%20config.png)
+
     # rules    i  OP SRC DST WEIGHT OFFSET MODES
     #--------------------------------------------
     mixer rule 0 add  SC  S1   500    0
@@ -62,6 +68,8 @@
 
 ### 90deg 4-servo CP swash
 
+![90deg_swash_plate_4_servo_config.png](https://github.com/rotorflight/rotorflight/blob/bac6da7244f72284dcdcdf5a99d0fbb8b6ffe470/images/90deg_swash_plate_4_servo_%20config.png)
+
     # rules    i  OP SRC DST WEIGHT OFFSET MODES
     #--------------------------------------------
     mixer rule 0 add  SC  S1   500    0
@@ -76,6 +84,8 @@
 
 
 ### 90deg 2-servo FP swash
+
+![90deg_swash_plate_2_servo_config.png](https://github.com/rotorflight/rotorflight/blob/bac6da7244f72284dcdcdf5a99d0fbb8b6ffe470/images/90deg_swash_plate_2_servo_%20config.png)
 
     # rules    i  OP SRC DST WEIGHT OFFSET MODES
     #--------------------------------------------
