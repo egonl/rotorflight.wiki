@@ -40,13 +40,9 @@ This is usually **the best choice**.
 
 ## Governor Basic Settings
 
-#### `gov_max_headspeed`
+#### `gov_headspeed`
 
-The governor target headspeed is calculated by multiplying the `gov_max_headspeed` setting with the throttle input signal. Thus, this is the highest headspeed that the governor would ever try to maintain, when the throttle input is at 100%.
-
-This setting is _also_ used in the PID loop, as a reference for gain normalization.
-
-It is preferable to set this to a known maximum value for the type of the helicopter, and try not to change it afterwards, as it will affect the PID loop gains and normalization.
+The governor target headspeed is calculated by multiplying the `gov_headspeed` setting with the throttle input signal. Thus, this is the highest headspeed that the governor would ever try to maintain, when the throttle input is at 100%.
 
 
 #### `gov_gear_ratio`
