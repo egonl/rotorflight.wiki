@@ -65,10 +65,13 @@ The supported functions are listed below. The last four are special functions fo
 > `YAW_D_GAIN`  
 > `YAW_F_GAIN`  
 > `YAW_CENTER`  
+> `YAW_CW_GAIN`   
+> `YAW_CCW_GAIN`  
 > `YAW_CYCLIC_FF`  
 > `YAW_COLLECTIVE_FF`  
 > `YAW_IMPULSE_FF`  
 > `RESCUE_COLLECTIVE`  
+> `RESCUE_COLLECTIVE_BOOST`  
 > `ANGLE_LEVEL_GAIN`  
 > `HORIZON_LEVEL_GAIN`  
 > `ACRO_TRAINER_GAIN`  
