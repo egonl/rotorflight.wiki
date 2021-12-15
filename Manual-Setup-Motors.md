@@ -29,6 +29,6 @@ Rotorflight offers a feature called Tail Torque Assist to make the tail more eff
 
 To activate TTA set `gov_tta_gain` to non zero. TTA works only with the governor enabled, i.e. when `gov_mode` is *not* `NONE` and `feature GOVERNOR` is enabled. There are two settings that affect TTA:
 - `gov_tta_gain`: defines the gain used, 1 - 200, typical value 10..50. A value of 0 disables TTA.
-- `gov_tta_limit`: the upper bound for the RPM/throttle increase in %. The resulting headspeed might be more than `gov_max_headspeed`.
+- `gov_tta_limit`: the upper bound for the RPM/throttle increase in %. The resulting headspeed might be more than `gov_headspeed`.
 
 The concept of TTA was [introduced in Heliflight 3D](https://www.rcgroups.com/forums/showthread.php?3535457-Introducing-the-Heliflight-3D-%28HF3D%29-open-source-Helicopter-flight-controller-%28FBL%29/page18#post44808415), and is also used in the OMP M1 and M2 V2. Jonas Wackershauser calls it TALY, or *Torque Assisted Left Yaw*, and he has a great [video describing the benefits of it](https://youtu.be/f5IlMeguhLw). 
