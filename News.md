@@ -1,3 +1,36 @@
+## Rotorflight snapshot 202112124 is ready
+
+**NOTE!** This snapshot is a bugfix addition to 20211212
+**NOTE!** This snapshot can be flashed from the Configurator - no need to download the firmware separately!
+
+- The configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
+
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+
+Changes to the firmware:
+
+- Disable Rescue upright roll if delay > 25.0s
+- Use ACTUAL Rates as default
+- Use better Gyro filter defaults
+
+Changes to the Configurator:
+
+- Fix Servo tab Save function
+- Fix Profiles tab Save function
+
+Changes to the Blackbox:
+
+- Fix Setpoint calculation on older RF firmware
+
+Changes to the LUA Scripts:
+
+- None
+
+
+***
+
 ## Rotorflight snapshot 20211212 is available
 
 **NOTE!** This snapshot can be flashed from the Configurator - no need to download the firmware separately!
