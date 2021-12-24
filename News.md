@@ -1,6 +1,7 @@
 ## Rotorflight snapshot 202112124 is ready
 
 **NOTE!** This snapshot is a bugfix addition to 20211212
+
 **NOTE!** This snapshot can be flashed from the Configurator - no need to download the firmware separately!
 
 - The configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
