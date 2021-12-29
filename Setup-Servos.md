@@ -38,7 +38,7 @@ In the lower part is now a servo override section visible.
 
 3. Bring the servos back in the center position and connect the servo arms. Set the arms as close as possible to the 90deg position on the servo.
 
-4. If you have adjustable linkages now would be a good time to level your swash plate. If your links are not adjustable use the servo trim field to level the swash plate. https://www.youtube.com/watch?v=fGcu8SjIab4
+4. If you have adjustable lower linkages now would be a good time to level your swash plate. If your links are not adjustable use the servo trim field to level the swash plate. https://www.youtube.com/watch?v=fGcu8SjIab4
 
 5. In the next step we want to find the individual mechanical limits of the servos. Move each servo in small steps until the minimum and maximum mechanical travel is reached what the servo/swash plate allows. Do one servo at a time and center the other servos while you are doing this. Don´t worry in this step about to much blade angle. We will limit the movement in the mixer settings.
 
