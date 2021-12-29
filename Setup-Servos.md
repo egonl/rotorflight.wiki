@@ -51,7 +51,7 @@ In the lower part is now a servo override section visible.
 
 9. Save all settings and continue with the next step.
 
-###Additional information:
+### Additional information:
 
 As more accurate you do the mechanical set up as easier will the tuning and mixer set up be.
 
