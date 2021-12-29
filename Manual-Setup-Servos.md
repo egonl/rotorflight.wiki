@@ -1,56 +1,58 @@
 > The purpose of the servo configuration is to convert the _commanded servo angle_ into _servo PWM signal_.
 
-First you need to define servo resources and timers. Then connect the servos to the correct pads in the FC. Small servos can usually be powered by the FC, but for larger servos you might need a BEC. 
+In this section you want to adjust the mechanical properties of the servos and the swash plate.
 
-See [CLI Commands](https://github.com/rotorflight/rotorflight/wiki/CLI-Commands#servo) for further details about the commands used.
+### **NOTE!** Servo limits are for avoiding mechanical issues! **DO NOT** use servo limits for adjusting maximum roll/pitch/collective. Use mixer min/max for this.
 
-If possible, do this initial setup before installing servos to the frame. This makes measuring servo arm deflection easier.
+First you need to identify what type of servos you have. Typically helicopter collective servos are 1520µs and tail servos 760µs. Servos 1-3 are usually collective servos followed by servo 4 with the tail servo.
 
-- Use `set servo_pwm_rate` to set the update frequency for all servos. Modern digital servos typically use 200-333Hz.
+If possible, do this initial setup before installing servos to the frame. This prevents defects due to wrong settings. If the servos are already installed detach the servo arms.
 
-- Configure initial values for each servo type: 1520us or 760us.
+    To be added: Explanation of servo_pwm_rate.
 
-    Servo #1 is 1520us cyclis servo: `servo 1 1520 -500 500 500 0 0`
+Connect the Servos to the correct pads in the flight controller. Small servos can usually be powered by the FC onboard BEC, but for larger servos you might need a separate BEC. Setup the servo mixer as required for your particular helicopter. See [this page](https://github.com/rotorflight/rotorflight/wiki/Mixers-for-different-swashplate-types) for servo configurations for different type of swashplates.
 
-    Servo #4 is 760us tail servo: `servo 4 760 -250 250 250 0 0`
+You should start the initial set up with standard settings and adjust those values later. Use the save bottom often to not lose any adjustments you made.
 
-- Attach servo arms
+1. Go to the Servo Tab in the Rotorflight configurator.  
 
-- Check that servos are connected correctly (movement & correct ports)
+ [![RFC-0.2.0_Servo_Tab](https://github.com/rotorflight/rotorflight/blob/967376db4d127d9263f2a84a94f09195b94cde98/images/RFC-0.2.0_Servo_Tab.png "RFC-0.2.0_Servo_Tab")](https://github.com/rotorflight/rotorflight/blob/967376db4d127d9263f2a84a94f09195b94cde98/images/RFC-0.2.0_Servo_Tab.png "RFC-0.2.0_Servo_Tab")
 
-    Set servo #1 position to +50%: `servo override 1 500`
+  Fill in Servo Center the corresponding us for each servo. In this case Servo 1-3 1520µs and Servo 4 760µs .
 
-    Set servo #1 position to -50%: `servo override 1 -500`
+  Fill in the minimal and maximal servo way. For 1520µs Servos in both fields 500µs and for 760µs servos enter in both fields 250µs.
 
-- Adjust trim to center the arms
+  Fill in the rate for each servo. For 1520µs Servos in both fields 500µs for 760µs in both fields 250µs.
 
-    Force all servos to center: `servo override 0`
+  Leave trim, speed fields at 0 and don´t reverse servos at this point.
 
-    Adjust servo #1 trim to -10: `servo trim 1 -10 `
+2. In the next step we will center the Servos. Testing the servos will (almost always) require the flight controller connected to a battery as they will not work if the FC is just powered by the USB. Connect a battery to a smoke stopper and power up the FC. Be careful as servos could move unexpected.  Once the Battery is connected go to the system tab and enable servo Override.
 
-- OPTIONAL: Check correct scale, 100% should give 60deg deflection, or 50% should give 30deg.
+ [![Servo_System_Override_0.1.0.png](https://github.com/rotorflight/rotorflight/blob/50c9d07fe7329cc986a83bae71213982060eff1e/images/Servo_System_Override_0.1.0.png "Servo_System_Override_0.1.0.png")](https://github.com/rotorflight/rotorflight/blob/50c9d07fe7329cc986a83bae71213982060eff1e/images/Servo_System_Override_0.1.0.png "Servo_System_Override_0.1.0.png")
 
-    Set servo #1 to 100%: `servo override 1 1000`
+ Go back to the Servos tab.
+In the lower part is now a servo override section visible.
 
-    Measure deflection - adjust multiplier if needed:
+ [![RFC-0.2.0_Servo_Tab_Override_Enabled](https://github.com/rotorflight/rotorflight/blob/5448d6555959fbf6cfec8593d609374e42b5d7d6/images/RFC-0.2.0_Servo_Tab_Override_Enabled.png "RFC-0.2.0_Servo_Tab_Override_Enabled")](https://github.com/rotorflight/rotorflight/blob/5448d6555959fbf6cfec8593d609374e42b5d7d6/images/RFC-0.2.0_Servo_Tab_Override_Enabled.png "RFC-0.2.0_Servo_Tab_Override_Enabled")
+ Make sure all Angle fields are at 0 and click on enable Servo 1-4. The servos will now move to the center position. If necessary reverse the servos. All collective servos should work in the same direction. Move the slider left and right and check if the servos are working as expected. If not check if you have the right speed,…
 
-    Set scale to 490: `servo 1 1520 -500 500 490 -10 0`
+3. Bring the servos back in the center position and connect the servo arms. Set the arms as close as possible to the 90deg position on the servo.
 
-- Install servos to the frame
+4. If you have adjustable linkages now would be a good time to level your swash plate. If your links are not adjustable use the servo trim field to level the swash plate. https://www.youtube.com/watch?v=fGcu8SjIab4
 
-- Check correct direction - reverse if needed
+5. In the next step we want to find the individual mechanical limits of the servos. Move each servo in small steps until the minimum and maximum mechanical travel is reached what the servo/swash plate allows. Do one servo at a time and center the other servos while you are doing this. Don´t worry in this step about to much blade angle. We will limit the movement in the mixer settings.
 
-    Set servo position to +50%: `servo override 1 500`
+6. Check that the combined movement of the servos doesn´t create mechanical problems. Try all min max combinations of the servos you have. E.g. 1 max, 2 min, 3 min + 1 min, 2 max, 3 min+,…
+ If you encounter a mechanical problem reduce the servo travel.
 
-    Reverse servo #1: `servo reverse 1`
+7. Check that all servos are moving equally. This step is usually not necessary with high quality servos. Add 10deg angle of each servo and check if the swash plate in the new position is leveled. If not adjust the servo rate until you have an equal swash plate movement.
 
-- Check free movement range - adjust limits
+8. Do the above steps in the same way for your tail servo. In case your tail servo center position is off center you will have smaller and larger ways for one or the other side.
 
-    Set limits to +/-400: `servo 1 1520 -400 400 -490 -10 0`
+9. Save all settings and continue with the next step.
 
-- Save new settings
+###Additional information:
 
-**NOTE!** Servo limits are for avoiding mechanical issues!
+As more accurate you do the mechanical set up as easier will the tuning and mixer set up be.
 
-**DO NOT** use servo limits for adjusting maximum roll/pitch/collective. Use mixer min/max for this.
-
+Additionally you can use CLI commands to set up your servos. See [CLI Examples](https://github.com/rotorflight/rotorflight/wiki/CLI-Examples).
