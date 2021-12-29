@@ -1,4 +1,4 @@
-Servo set up with CLI. 
+### Servo set up with CLI. 
 
 If possible, do this initial setup before installing servos to the frame. This makes measuring servo arm deflection easier.
 
@@ -49,3 +49,6 @@ If possible, do this initial setup before installing servos to the frame. This m
 **NOTE!** Servo limits are for avoiding mechanical issues!
 
 **DO NOT** use servo limits for adjusting maximum roll/pitch/collective. Use mixer min/max for this.
+
+
+***
