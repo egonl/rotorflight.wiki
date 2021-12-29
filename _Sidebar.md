@@ -46,6 +46,7 @@
  - [Commands](CLI-Commands)
  - [Settings](CLI-Settings)
  - [Features](Features)
+ - [Examples](CLI-Examples)
 
 # Various
 
