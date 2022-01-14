@@ -1,13 +1,15 @@
 # Introduction
 You can adjust a variety of settings using only your transmitter with the [Rotorflight Lua scripts](https://github.com/rotorflight/rotorflight-lua-scripts). They allow you to change things like PIDs, rates, filters, failsafe and governed headspeed on the field. Prerequisites:
-- OpenTX 2.3.14 or EdgeTX 2.5.0 or newer on the transmitter.
-- Support for a FrSky Smartport/F.Port receiver,
-- or with support for a Crossfire v2.11 or newer receiver.
+- OpenTX 2.3.12 or EdgeTX 2.5.0 or newer on the transmitter and
+- a FrSky Smartport or F.Port receiver
+- or a Crossfire v2.11 or newer receiver
+- or an ELRS 2.0.1 or newer receiver. 
 
 Examples:
 - TX16S with a FrSky X4R using the [FrSkyX2](https://github.com/pascallanger/DIY-Multiprotocol-TX-Module/blob/master/Protocols_Details.md#frskyx2---64) protocol.
 - Taranis X9D with a TBS Crossfire TX/RX module.
 - Taranis QX7 and a FrSky R-XSR, using the FrSky D16 protocol (as long as you don't use the ACCST D16 2.1.1 LBT firmware on the R-XSR, because this firmware has telemetry bugs).
+- TX16S with an ELRS 2.0.1 module and receiver.
 
 If you're not using F.Port, start up the *Rotorflight Configurator*, go to the *Configuration* tab and enable the *TELEMETRY* feature. F.Port telemetry does work without enabling this feature.
 
