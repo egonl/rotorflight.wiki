@@ -28,7 +28,7 @@ Select *Rotorflight conf* again. Now the script will wait for a connection with 
 
 ![connection](https://github.com/rotorflight/rotorflight/blob/master/wiki/lua-scripts/connection.png)
  
-Power up the receiver. The script will retrieve the API version used by Rotorflight, the device ID of the flight controller and some board info. The board info will only be downloaded once and is stored on the transmitter. After this you will see the main menu.
+Power up the receiver. The script will retrieve the API version used by Rotorflight and the device ID of the flight controller. <!-- and some board info. The board info will only be downloaded once and is stored on the transmitter.--> After this you will see the main menu.
 
 ![main menu](https://github.com/rotorflight/rotorflight/blob/master/wiki/lua-scripts/main_menu.png)
 
