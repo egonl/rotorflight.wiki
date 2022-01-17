@@ -1,3 +1,54 @@
+## Rotorflight snapshot 20220117 is ready
+
+**NOTE!** This snapshot can be flashed from the Configurator - no need to download the firmware separately!
+
+**NOTE!** Please uninstall any previous versions of Rotorflight Configurator or Blackbox before installing this version!
+
+- The configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
+
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+
+Changes to the firmware:
+
+- Gear ratio moved from Governor to Motor config
+- Governor headspeed ratio fixed in PASSTHROUGH mode
+- Default Rx channel order fixed
+- Digital idle offset parameter removed
+- Initial support for bi-directional tail motor
+- USB product name with F7 shows 'Rotorflight'
+- A few MSP messages adjusted
+
+Changes to the Configurator:
+
+- MAJOR refactoring in MSP & Save functions
+- Warning dialog about Unsaved Changes added
+- Save functionality rewritten in all tabs
+- Lots of dead code removed
+- Backup/Restore buttons removed in the System tab
+- MSP Changes to match the Firmware
+- Gear ratio moved from Governor to Motor config
+- Show degrees in Mixer tab
+- Front/Rear elevator servo mixup fixed in the Mixer
+- AppId clash with Betaflight fixed
+- Use decimal format for (1/10s) time variables
+- Initial bidirectional tail support added
+- Tabs reordered again
+
+Changes to the Blackbox:
+
+- AppId clash with Betaflight fixed
+- Zoom is stepped in a logarithmic scale
+
+Changes to the LUA Scripts:
+
+- ELRS fixes
+- Gear Ratio removed
+- Latest Betaflight changes merged
+
+***
+
 ## Rotorflight snapshot 202112124 is ready
 
 **NOTE!** This snapshot is a bugfix addition to 20211212
