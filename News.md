@@ -2,10 +2,13 @@
 
 **NOTE!** This snapshot can be flashed from the Configurator - no need to download the firmware separately!
 
-**NOTE!** Please uninstall any previous versions of Rotorflight Configurator or Blackbox before installing this version!
+**NOTE!** This snapshot updates the Windows Installer AppId(s). There was a bug which caused the installation of 
+a new Betaflight Configurator to uninstall the Rotorflight Configurator, and vice versa. 
 
-- The configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
-- The blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+**Please uninstall any previous versions of Rotorflight Configurator or Blackbox before installing this version!**
+
+- The Configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
 
 Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
