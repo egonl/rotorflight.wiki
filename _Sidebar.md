@@ -50,9 +50,10 @@
 
 # Various
 
- - [Bidirectional DSHOT](Bidirectional-Dshot)
  - [F4 and Inverted Signals](F4-and-Inverted-Signals)
  - [Wireless USB Dongle](Wireless-USB-Dongle)
+ - [Bidirectional DSHOT](Bidirectional-Dshot)
+ - [Blheli_S to Bluejay](Blheli_S-to-Bluejay)
 
 # Development
  - [Compiling the Firmware](Compiling-the-Firmware)
