@@ -12,7 +12,7 @@ BLHeli_32 and some BLHeli_S alternatives -like Bluejay- support [bidirectional D
 
 However, enable damping on the ESC for the tail motor if you have one. It will improve tail performance.
 
-BLHeli_S doesn't support bidirectional DSHOT, but there's one [very specific version of Bluejay](Bidirectional-Dshot#1-bluejay) that supports both bidirectional DSHOT *and* non damped mode.
+For BLHeli_S ESC you will need to update the firmware to Bluejay in order to use bidirectional DSHOT. Step by step details can be found [Blheli_S to Bluejay](Blheli_S-to-Bluejay).
 
 # 2. KISS ESC Telemetry
 KISS ESCs, like the [KISS 24A](https://www.rcgroups.com/forums/showthread.php?2555162-KISS-ESC-24A-Race-Edition-Flyduino-32bit-ESC) and most BLHeli_32 ESCs support KISS telemetry over a seperate wire from the ESCs to the FC. The [protocol](https://www.rcgroups.com/forums/showatt.php?attachmentid=8524039&d=1450424877) has frames of 80 bytes and communicates with the FC at 115200 baud, enabling a maximum rate of 1KHz. That's enough for governing and RPM filtering. Here's more info on [how to set this up](https://oscarliang.com/esc-telemetry-betaflight/).
