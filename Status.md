@@ -9,6 +9,7 @@ The Rotorflight firmware is already functional, and is flying smoothly.
 
 ## Already working
 
+* Separate CW/CCW tail gains
 * PID controller for helicopter use
 * Generic mixer (swash mixing, custom mixing)
 * Flexible servo configuration
@@ -32,7 +33,6 @@ The Rotorflight firmware is already functional, and is flying smoothly.
 
 ## Under development
 
-* Separate CW/CCW tail gains
 * Move (some) governor parameters from Global to Profile
 
 
@@ -51,10 +51,10 @@ The Rotorflight firmware is already functional, and is flying smoothly.
 
 # Configurator
 
-The Rotorflight Configurator is now working, but many helicopter features are **ONLY** available in CLI mode.
+The Rotorflight Configurator is now working. 
 The GUI is functional, and everything you see is supposed to be working.
 
-Currently setup **MUST be performed via the CLI.**
+Currently the majority of the setup can be performed with the Configurator with the only exception being the RPM filter. 
 
 ## Done
 
@@ -76,13 +76,13 @@ Currently setup **MUST be performed via the CLI.**
 * Beepers tab (split from config)
 * Adjustments (refactored)
   * stepwise & continuous adjustments
-
-
-## Under development
-
 * Firmware online access
 * Mixer & swash config
 * Governor config
+
+## Under development
+
+* RPM filtering
 * More heli settings
 
 
