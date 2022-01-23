@@ -1,3 +1,6 @@
+# Advanced
+Compiling firmware is not required for the average user. The following information is only required for those who wish to modify and compile their own version. All other uses it is recommended that the online firmware (via the firmware flasher) or a snapshot be used. 
+
 # Initial setup 
 
 Run these commands in Linux to clone the Rotorflight repository and install the required tools.
