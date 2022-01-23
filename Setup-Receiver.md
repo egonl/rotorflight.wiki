@@ -4,6 +4,8 @@ One of the first things you should do is connect a receiver to the FC.
 * SBUS + SmartPort need to be connected to an RX + TX. Both signals are inverted.
 * FPort can be connected to just a TX. It's also an inverted signal.
 
+Please see the documentation for your FC for more details on how to connect your reciever. 
+
 Connect the FC to your computer and go to the *Receiver* tab in Rotorflight Configurator and configure your receiver. This is essentially the same procedure as in Betaflight. 
 
 Now check *Channel Map* and make sure the *Receiver Channels* respond as expected. Revert channels on your transmitter if a channel responds the wrong way around. Also make sure not to use any trim on your transmitter. 
