@@ -12,7 +12,7 @@
 
 # Configuration
  - [Overview](Manual-Setup)
- - [Taking Backing ups](Backing-up)
+ - [Back-up and restore](Back-up-and-restore)
  - [Custom Defaults](Custom-Defaults)
  - [Custom defaults remapping spreadsheet](Custom-defaults-remapping-spreadsheet)
  - [Receiver Setup](Setup-Receiver)
