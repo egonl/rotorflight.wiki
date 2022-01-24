@@ -22,10 +22,13 @@ Rescue delay configuration is through:
 Generally the aim is to set the `rescue_collective` to very slowly gain altitude. Add a value to 'rescue_boost' so the heli rapidly gains some altitude altitude (especially if inverted) for the delay period specified. This means that after a rescue the helicopter is still quite close and visible and there is plenty of time to regain composure before regaining control.    
 
 ### 6G flight modes
-There are 2 types of self leveling stabilisation modes available in Rototflight. 6G modes (unlike the normal Acro) will auto level when the transmitter sticks are released.  
+There are 3 types of self leveling stabilisation modes available in Rototflight. 6G modes (unlike the normal Acro) will auto level when the transmitter sticks are released.  
  
 #### Horizon
 Horizon mode provides attitude stabilisation which will level the helicopter when the transmitter sticks are let go. Constant stick input is required to keep the helicopter moving.  
 
 #### Angle
 Angle mode provides similar functionality to Horizon mode with the addition of limiting the helicopter attitude to the angle specified by `angle_level_limit`.  
+
+#### Acro trainer
+Acro trainer mode does not provide self leveling of the helicopter. It does however limit the angle the helicopter can reach. This is specified `Acro_Trainer_level_limit`.  
