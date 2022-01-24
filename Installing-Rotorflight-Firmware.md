@@ -5,11 +5,10 @@ Start by downloading and installing the latest Rotorflight Configurator [snapsho
 On Windows, install the STM USB Drivers from the links on the Rotorflight Configurator page.
 
 ### Back up Betaflight Config
-Rotorflight is based on Betaflight, and uses the Betaflight configuration as its base. You should make a copy of the configuration that the FC shipped with. Backup the Betaflight configuration as shown in [Back-up and restore](Back-up-and-restore).
+Rotorflight is based on Betaflight, and uses the Betaflight configuration as its base. You should make a copy of the configuration that the flight controller (FC) shipped with. Backup the Betaflight configuration as shown in [Back-up and restore](Back-up-and-restore).
 
 ### Flash Firmware to FC
-
-Now you are ready to install the Rotorflight firmware to your Flight controller.
+Now you are ready to install the Rotorflight firmware to your Flight controller. There are five different versions of the firmware, each version targeting a specific microprocessor: F405, F411, F7X2, F745, and H743. Your FC must use one of those processors. Besides firmware, each FC has it's own configuration. The configuration specifies the FC board, e.g. what pads are used for what.
 
 ### Step 1.
 Determine the **Custom Defaults** file for the **Unified Target** to use. There are two options for this.
