@@ -41,16 +41,18 @@ Determine the **Custom Defaults** file for the **Unified Target** to use. There 
 * When the programming is successful click on **_[Connect]_**.   
 * Click **_[Apply Custom Defaults]_** from the popup. The FC will now reboot.
 
+# Troubleshooting
 
-**Note**: If you receive the error *Rebooting device to bootloader: FAILED* then you will need to manually place the FC into bootloader mode. Do this by holding down the *BOOT* button while connecting it to your computer.
-
-**Note**: If you're on Windows and it hangs while displaying *Initiating reboot to bootloader*, you'll need to install the proper driver for the *STM32 BOOTLOADER* device.
+### 'Initiating reboot to bootloader' hangs
+If you're on Windows and it hangs while displaying *Initiating reboot to bootloader*, you'll need to install the proper driver for the *STM32 BOOTLOADER* device.
 - Make sure the device *STM32 BOOTLOADER* is installed and showing up in the *Device Manager*, either under *Other Devices* or under *Universal Serial Bus devices*. Select *View > Show Hidden Devices* in order to see all installed devices. You might need to de-install all *STM Device in DFU Mode* devices under *Universal Serial Bus Controllers* before Windows will install the *STM32 BOOTLOADER* device.
 - In the Configurator, go to the *CLI* and type `dfu`. 
 - Start Zadig (see download link on the *Welcome* tab in the Configurator), select *Options > List all Devices*, select *STM32 BOOTLOADER* and change the driver to WinUSB. *Flash firmware* should now work.
 
 ![Zadig](https://github.com/rotorflight/rotorflight/blob/master/wiki/Firmware%20flashing%20and%20configuring/zadig.png)
 
+### Error 'Rebooting device to bootloader: FAILED'
+If you receive the error *Rebooting device to bootloader: FAILED* then you will need to manually place the FC into bootloader mode. Do this by holding down the *BOOT* button while connecting it to your computer.
 
 ### Help... that didn't work. Its bricked!
 Ok, so after rebooting you are no longer able to connect to the FC via USB. This can happen if your configuration file is not correct (USB becomes unalocated) or if you have loaded the incorrect firmware for the processor type. Don't worry: the bootloader can't be bricked, it's in ROM. You can always reload the firmware via the DFU (device firmware update) mode. Most flight controllers have a 'boot' button or pins which are used to enter DFU mode. Generally you can just enter DFU mode by pushing the button or bridging the boot pins as you plug the USB in (while the Rotorflight Configurator is open).
