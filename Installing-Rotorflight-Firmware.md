@@ -11,13 +11,11 @@ Rotorflight is based on Betaflight, and uses the Betaflight configuration as its
 Now you are ready to install the Rotorflight firmware to your Flight controller. There are five different versions of the firmware, each version targeting a specific microprocessor: F405, F411, F7X2, F745, and H743. Your FC must use one of those processors. Besides firmware, each FC has it's own configuration. The configuration specifies the FC board, e.g. what pads are used for what.
 
 ### Step 1.
-Determine the **Custom Defaults** file for the **Unified Target** to use. There are two options for this.
- 
-* Use the Rotorflight Target. If you have one of the boards listed in the **Boards and Configuration Files** section of the wiki (e.g. Matek F722 wpx) you can use a pre-configured custom defaults file. These files have already had pins remapped for servos and motors. Choose a pin configuration (e.g. (a), (b) etc) that suits your helicopter best and either the Motorised Tail (MT) or Servo Tail (ST) as required. See the [Custom Defaults](Custom-Defaults) page for more info. If this is your first Rotorflight controller or have no experience remapping pins then we recommend this method. If you have a different board and wish to use this method please ask on the [Discord discussion](https://discord.gg/kSfAWyMz) and we can build one.         
-
-* Use the Betaflight target. This is more difficult. This option will load the pin assignment as it is configured for Betaflight. You will have to manually re-map your pins to add your servos and motors or by using the [Custom defaults remapping spreadsheet](Custom-defaults-remapping-spreadsheet). If you choose to use this option the target for your board can be found in the dump file specified by `board_name`saved in your Back-up file or on the manufacturers website.
+* Identify the Betaflight target. This can be found in the dump file specified by `board_name` saved in your Back-up file or on the manufacturers website.
 
 ![Step 1](https://github.com/rotorflight/rotorflight/blob/master/wiki/Firmware%20flashing%20and%20configuring/Flashing.png)  
+
+
 
 ### Step 2.
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Firmware%20flashing%20and%20configuring/Flashing1.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Firmware%20flashing%20and%20configuring/Flashing1.png)
@@ -39,6 +37,13 @@ Determine the **Custom Defaults** file for the **Unified Target** to use. There 
 
 * When the programming is successful click on **_[Connect]_**.   
 * Click **_[Apply Custom Defaults]_** from the popup. The FC will now reboot.
+
+### Step 5.
+* Configure the pin remapping. There are two options for this: 
+
+1. If you have one of the boards listed in the **Boards and Configuration Files** section of the wiki (e.g. Matek F722 wpx) you can use a pre-configured custom defaults config file. These files have already had pins remapped for servos and motors. Choose a pin configuration (e.g. (a), (b) etc) that suits your helicopter best and either the Motorised Tail (MT) or Servo Tail (ST) as required. These files can be downloaded from the Rotorflight-targets repo. See the [Custom Defaults](Custom-Defaults) page for more info. If this is your first Rotorflight controller or have no experience remapping pins then we recommend this method. If you have a different board and wish to use this method please ask on the [Discord discussion](https://discord.gg/kSfAWyMz) and we can build one.
+
+2. The second option is to manually re-map your pins to add your servos and motors, or by using the [Custom defaults remapping spreadsheet](Custom-defaults-remapping-spreadsheet). 
 
 # Troubleshooting
 
