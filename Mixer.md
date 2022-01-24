@@ -1,7 +1,7 @@
 Work in progress
 # Configure the Mixer
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/tree/master/wiki/Setup/System_override.png" width=390></kbd>](https://github.com/rotorflight/rotorflight/tree/master/wiki/Setup/Mixer.png)
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Mixer.png" width=500></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Mixer.png)
 
 **`Main Rotor Direction`**
 
@@ -22,9 +22,11 @@ Work in progress
 
 
 ## Mixer Override
-[<kbd><img src="https://github.com/rotorflight/rotorflight/tree/master/wiki/Setup/System_override.png" width=390></kbd>](https://github.com/rotorflight/rotorflight/tree/master/wiki/Setup/System_override.png)
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/System_override.png" width=500></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/System_override.png)
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/tree/master/wiki/Setup/System_override.png" width=390></kbd>](https://github.com/rotorflight/rotorflight/tree/master/wiki/Setup/Mixer_override.png)
+* From the System tab select Mixer Override
+
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Mixer_override.png" width=500></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Mixer_override.png)
 
 
 ## Mixer calibration
