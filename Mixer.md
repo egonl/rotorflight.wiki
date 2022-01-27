@@ -11,7 +11,7 @@ Assign as per the swashplate type for your helicopter.
 
 ![Mixer Options](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Mixer_options.png) 
 
-`Angle:` This is the angle between the elevator and each of the aileron servos. The options currently in the configurator are 120&deg, 135&deg and 140&deg. This is dependant on the helicopters design.
+`Angle:` This is the angle between the elevator and each of the aileron servos. The options currently in the configurator are 120<sup>o</sup> , 135<sup>o</sup> and 140<sup>o</sup>. This is dependent on the helicopters design.
 
 `Elevator:` Some helicopters the elevator servo (inline with tail and nose) is at the front of the heli, while others are at the rear. Choose the one applicable to your helicopter. 
 
