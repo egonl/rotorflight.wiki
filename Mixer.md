@@ -1,16 +1,20 @@
 Work in progress
 # Configure the Mixer
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Mixer.png" width=500></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Mixer.png)
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Mixer.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Mixer.png)
 
 **`Main Rotor Direction`**
 Looking from the top of the helicopter this is the rotor direction. The majority of helicopters this will be set to **Clockwise**.
 
 **`Swashplate type`**
-Swashplate type is the swashplate geometry. Several options are available 
+Assign as per the swashplate type for your helicopter. ![Mixer Options](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Mixer_options.png) 
 
-![Mixer Options](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Mixer_options.png)
+`Angle:` This is the angle between the elevator and each of the aileron servos. The options currently in the configurator are 120&deg, 135&deg and 140&deg. This is dependant on the helicopters design.
 
+`Elevator:` Some helicopters the elevator servo (inline with tail and nose) is at the front of the heli, while others are at the rear. Choose the one applicable to your helicopter. 
+
+`Custom mixing:` This option can only be configured through the CLI. 
+Swashplate type is the swashplate geometry. Several options are available and there is more details of this at [Mixer Rules for Different Swashplate Types](Mixers-for-different-swashplate-types)
 
 **`Swashring`**
 
@@ -19,22 +23,27 @@ Swashplate type is the swashplate geometry. Several options are available
 * **Variable** - This is a variable pitch tail controlled by a servo (Servo 4)  
 * **Bi-directional** - Motorised tail operating in bi-directional mode. This is still under development
 
-**`Swashplate type`**
-
 **`Motor idle throttle`**
+This is the minimum signal sent to the tail motor. This should be set just high enough that the tail motor does not stop even when commanded at minimum
 
 **`Mixer Input`**
+The _mixer input_ min/max are for setting the range for the flight controls, i.e. maximum allowed roll/pitch/yaw/collective. 
 
+**NOTE!** THIS IS THE RIGHT PLACE to limit your controls!
+
+The _mixer input_ rate is for setting the scaling factors to match the mechanical head setup. As every rotor head is different, different scaling values are needed for each setup. For example, when the flight controller requests 10deg collective, the scaling must be adjusted so that the blade angle actually is 10deg. See [Mixer Calibration](https://github.com/rotorflight/rotorflight/wiki/Mixer/_edit#mixer-calibration) or via CLI [manual Mixer Calibration](Manual-Setup-Mixer-Calibration).
 
 ## Mixer Override
-For helicopter setup a mixer override function is provided. This enables the swashplate and servos to be configured to the correct servo range. 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/System_override.png" width=500></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/System_override.png)
+For helicopter setup a mixer override function is provided. This enables the swashplate and servos to be configured to the correct servo range. This is required for testing and mixer calibration.
+
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/System_override.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/System_override.png)
 
 * From the **System** tab select Mixer Override.
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Mixer_override.png" width=500></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Mixer_override.png)
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Mixer_override.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Mixer_override.png)
 
 * On the **Mixer** tab there is now an additional mixer override section
+* Close the channel to override by the `Enable` switch then move the slider to the desired position. 
 
 ## Mixer calibration
 
