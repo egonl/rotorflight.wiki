@@ -1,4 +1,4 @@
-Work in progress
+(PDK) Work in progress. Updating to match new Configurator page
 # Configure the Mixer
 
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Mixer.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Mixer.png)
@@ -7,7 +7,9 @@ Work in progress
 Looking from the top of the helicopter this is the rotor direction. The majority of helicopters this will be set to **Clockwise**.
 
 **`Swashplate type`**
-Assign as per the swashplate type for your helicopter. ![Mixer Options](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Mixer_options.png) 
+Assign as per the swashplate type for your helicopter. 
+
+![Mixer Options](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Mixer_options.png) 
 
 `Angle:` This is the angle between the elevator and each of the aileron servos. The options currently in the configurator are 120&deg, 135&deg and 140&deg. This is dependant on the helicopters design.
 
