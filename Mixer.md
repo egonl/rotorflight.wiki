@@ -31,9 +31,15 @@ This is the minimum signal sent to the tail motor. This should be set just high 
 **`Mixer Input`**
 The _mixer input_ min/max are for setting the range for the flight controls, i.e. maximum allowed roll/pitch/yaw/collective. 
 
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Mixer_inputs.png" width=500></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Mixer_inputs.png)
+
 **NOTE!** THIS IS THE RIGHT PLACE to limit your controls!
 
 The _mixer input_ rate is for setting the scaling factors to match the mechanical head setup. As every rotor head is different, different scaling values are needed for each setup. For example, when the flight controller requests 10deg collective, the scaling must be adjusted so that the blade angle actually is 10deg. See [Mixer Calibration](https://github.com/rotorflight/rotorflight/wiki/Mixer/_edit#mixer-calibration) or via CLI [manual Mixer Calibration](Manual-Setup-Mixer-Calibration).
+
+* ***Minimum*** - Set the minimum angle you wish the blade to reach when commanded. 
+* ***Maximum*** - Set the maximum angle you wish the blade to reach when commanded.
+* ***Scaling*** - Increase or decrease the scaling value until the helicopter blades match the commanded angle (i.e. at minimum setting of -12 the helicopter blades are physically at -12 degrees pitch).      
 
 ## Mixer Override
 For helicopter setup a mixer override function is provided. This enables the swashplate and servos to be configured to the correct servo range. This is required for testing and mixer calibration.
