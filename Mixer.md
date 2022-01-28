@@ -57,7 +57,6 @@ For helicopter setup a mixer override function is provided. This enables the swa
 
 For calibrating the mixer scaling, please follow the steps below.
 
-***(still working on this bit)***
 1.  Complete servo set up before doing the mixer set up.  
 
 2.  Turn on mixer input override as shown above. This will force all inputs to a constant value.
