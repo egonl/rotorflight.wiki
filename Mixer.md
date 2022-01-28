@@ -58,31 +58,23 @@ For helicopter setup a mixer override function is provided. This enables the swa
 For calibrating the mixer scaling, please follow the steps below.
 
 ***(still working on this bit)***
+1.  Complete servo set up before doing the mixer set up.  
 
-1.  Turn on mixer input override as shown above. This will force all inputs to a constant value.
+2.  Turn on mixer input override as shown above. This will force all inputs to a constant value.
 
-2.  Set override on the axis to be calibrated (e.g. pitch in the following example). Move the slider to the 
+3.  Set override on the axis to be calibrated (e.g. collective in the following example). Move the slider to the maximum configured angle.   
 
-3.  Measure the pitch blade angle.
+4.  Measure the pitch blade angle.
 
-4.  Adjust the scaling rate until blade angle is 8deg
-    
-    For example - change pitch scaling to 800:
-
-    `mixer rate SP 800`
-
-5.  Repeat for all stabilized control axis
+5.  Adjust the scaling rate until blade angle is the same angle as commanded in step 3.
+   
+6.  Repeat for all stabilized control axis
     * ROLL (SR)
     * PITCH (SP)
-    * YAW (SY)
     * COLLECTIVE (SC)
-
-6. Turn off mixer override
-
-    `mixer override off`
+    * YAW (SY)
 
 7. Save / store new settings
 
-**NOTE!** Yaw axis is rather difficult to measure, so a best guess is usually enough. It's
-not necessary to get it spot on, unlike the other axis.
+**NOTE!** For a motorised tail the Yaw axis is not valid and does not need to be configured. For a variable pitch tail the Yaw axis is rather difficult to measure, so a best guess is usually enough and it's not necessary to get it spot on, unlike the other axis.
 
