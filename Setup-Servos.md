@@ -55,4 +55,4 @@ In the lower part is now a servo override section visible.
 
 As more accurate you do the mechanical set up as easier will the tuning and mixer set up be.
 
-Additionally you can use CLI commands to set up your servos. See [CLI Examples](https://github.com/rotorflight/rotorflight/wiki/CLI-Examples).
+Additionally you can use CLI commands to set up your servos. See [CLI Servo Examples](CLI-Servo-Setup)).
