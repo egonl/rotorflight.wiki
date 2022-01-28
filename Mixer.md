@@ -62,9 +62,9 @@ For calibrating the mixer scaling, please follow the steps below.
 
 2.  Turn on mixer input override as shown above. This will force all inputs to a constant value.
 
-3.  Set override on the axis to be calibrated (e.g. collective in the following example). Move the slider to the maximum configured angle.   
+3.  Set override on the axis to be calibrated (e.g. collective in the following example). Move the slider to the maximum angle configured in the mixer input.
 
-4.  Measure the pitch blade angle.
+4.  Measure the blade collective angle.
 
 5.  Adjust the scaling rate until blade angle is the same angle as commanded in step 3.
    
