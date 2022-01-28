@@ -48,7 +48,8 @@
  - [Commands](CLI-Commands)
  - [Settings](CLI-Settings)
  - [Features](Features)
- - [Examples](CLI-Examples)
+ - [CLI Servo Setup](CLI-Servo-Setup)
+ - [CLI Mixer Setup](CLI-Mixer-Setup)
 
 # Various
 
