@@ -36,7 +36,7 @@ Here you can select what you want to change. For example, select *PIDs*.
 
 ![pids](https://github.com/rotorflight/rotorflight/blob/master/wiki/lua-scripts/pids.png)
 
-Now you can change the values of your PIDs. If you want to save your changes, long press Enter. The *Page* menu should now pop up. Select *Save page* to send your changes to the flight controller. Or press Exit to exit the *Page* menu.
+Now you can change the values of your PIDs. If you want to save your changes, long press the wheel/roller. The *Page* menu should now pop up. Select *Save page* to send your changes to the flight controller. Or press Exit to exit the *Page* menu.
 
 ![page menu](https://github.com/rotorflight/rotorflight/blob/master/wiki/lua-scripts/page_menu.png)
 
