@@ -26,10 +26,6 @@
  - [RPM Filters](RPM-Filter)
  - [Servos](Setup-Servos)
  - [Mixer](Mixer)
- - [Mixer Inputs](Manual-Setup-Mixer-Inputs)
- - [Mixer Rules](Manual-Setup-Mixer-Rules)
- - [Mixer Rules for Different Swashplate Types](Mixers-for-different-swashplate-types)
- - [Mixer Calibration](Manual-Setup-Mixer-Calibration)
  - [Modes](Modes) 
  - [Adjustments](RC-Adjustments) 
 
