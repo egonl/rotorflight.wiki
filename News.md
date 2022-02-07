@@ -1,3 +1,52 @@
+## Rotorflight snapshot 20220207 is ready
+
+**NOTE!** This snapshot can be flashed from the Configurator - no need to download the firmware separately!
+
+**NOTE!** For the first time, the Configurator now has all Rotorflight features available in the GUI!
+
+- The Configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
+
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+
+Changes to the firmware:
+
+- Extended PID gain limits from 200 to 250
+- CMS displayport now shows 'ROTORFLIGHT'
+- Improved RPM Notch Filtering, for assisting Configurator
+- Throttle signal available in STABILIZED_THROTTLE when GOV is OFF
+- H743 removed from the release files - it is broken
+- SPI RX support included in all Unified targets
+- All legacy F4 and F3 targets can be build - but not supported
+- Legacy target added for FuriousFPV F35 Lightning
+- Legacy target added for Matek H743
+- Github testing workflow fixed
+
+Changes to the Configurator:
+
+- RPM Notch filtering added to Gyro tab!
+- Further improvements on Mixer configuration
+- Mixers for fixed pitch helis added
+- Improvements to Override functionality
+- Active tab logic refactored
+- Expert mode disabled (hidden)
+- Helicopter 3D model has tail rotor on the correct side
+- PID gain limits adjusted to match the firmware
+- Arming enabled in SITL mode
+- A few more warning dialogs added
+
+Changes to the Blackbox:
+
+- RPM_FILTER debug mode fixed
+- Missing debug mode field names fixed
+
+Changes to the LUA Scripts:
+
+- NONE
+
+***
+
 ## Rotorflight snapshot 20220117 is ready
 
 **NOTE!** This snapshot can be flashed from the Configurator - no need to download the firmware separately!
