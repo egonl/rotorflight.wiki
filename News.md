@@ -1,6 +1,6 @@
 ## Rotorflight snapshot 20220207 is ready
 
-**NOTE!** This snapshot can be flashed from the Configurator - no need to download the firmware separately!
+**NOTE!** The Configurator can download the firmware automatically - no need to download it separately!
 
 **NOTE!** For the first time, the Configurator now has all Rotorflight features available in the GUI!
 
