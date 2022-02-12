@@ -64,7 +64,7 @@ resource MOTOR 4 NONE
 Type `save`.
 
 # Flash Bluejay
-Now it's a good time to [flash Bluejay](Bidirectional-Dshot#1-bluejay).
+Now it's a good time to [flash Bluejay](Blheli_S-to-Bluejay).
 
 # Configure the Motors - Part II
 Go to the *Motors* tab. Select *DSHOT600* as the *ESC/Motor protocol* and enable *Bidirectional DShot*. Click *Save and Reboot*.
