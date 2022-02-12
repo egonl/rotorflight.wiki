@@ -75,10 +75,15 @@ Tail motor settings
 ![k110-bluejay-tail](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/bluejay-tail.png)
 
 # Configure the Motors - Part II
-Go to the *Motors* tab. Select *DSHOT300* as the *ESC/Motor protocol* and enable *Bidirectional DShot*. Click *Save and Reboot*.
+Go to the *Motors* tab. Select *DSHOT300* as the *ESC/Motor protocol* and enable *Bidirectional DShot*. 
 
-In the *Motors* tab you can only specify motor poles for motor #1. Go to the *CLI* tab and type `set motor_poles = 6,12,0,0` to specify the motor poles (number of magnets glued in the bell) for both main and tail motor. Type `save`. The number of poles is used to calculate the motor RPM.
+The *Main Rotor Gear Ratio* can be calculated by dividing the motor pinion tooth count with the main motor gear tooth count and is needed for calculating the RPM of the main rotor. The stock K110 has an 8T motor pinion and a 64T main gear, so specify 8 / 64. Since the tail rotor is directly driven by the tail motor, specify 1 / 1 for the *Tail Rotor Gear Ratio*.
 
+To calculate the main rotor RPM, the FC also has to know how many poles (magnets) each motor has. This is always an even number. The K110 main motor has 6 magnets, and the Emax tail motor 12.
+
+![k110-motor-setup](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/motor-settings.png)
+
+<!-- TODO: revise -->
 Go to *System* and *Enable motor override*. Connect a lipo to the Play F4. Go back to the *Motors* tab and enable motor #1 under *Motor Override*. Then type `10` under *Throttle*. The main motor will now spool up. The actual motor RPM will be shown under *Motor #1*. Mine will go up to 48.000 at 4.1V - without rotors. 
 
 The motor has a 8T pinion, the main gear is 64T, so 8 turns of the main motor will result in 1 turn of the rotor head. The theoretical maximum headspeed is 48.000/8 = 6.000 RPM. Since we need some room for the governor and some voltage drop, let's say the practical maximum headspeed is 4.500 RPM.
