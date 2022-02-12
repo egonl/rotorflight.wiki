@@ -129,7 +129,7 @@ Also add a *Rescue* mode. It will level the heli to the nearest orientation -be 
 
 # Configure RPM filters
 
-Rotorflight can filter out vibrations coming from the main and tail rotor. For this to work, the FC needs to know how fast the motor is running and how many motor turns result in a rotor turn. Bidirectional DSHOT does provide motor RPM, but other techniques are also possible. See the [RPM filter](RPM-filter) page for more information.
+Rotorflight can filter out vibrations coming from the main and tail rotor. For this to work, the FC needs to know how fast the motor is running and how many motor turns result in a rotor turn. [Bidirectional DSHOT](Bidirectional-Dshot) does provide motor RPM, but other techniques are also possible. See the [RPM filter](RPM-filter) page for more information.
 
 ![Gyro RPM Notch Filters](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/rpm-notch-filters.png)
 
