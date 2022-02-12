@@ -85,12 +85,6 @@ To calculate the *motor RPM*, the FC has to know how many poles (magnets) each m
 
 Set *Governor Mode* to *MODE2* and click *Save and Reboot*.
 
-# Determine the maximum headspeed
-
-Each profile can have its own *Full headspeed*, i.e. the headspeed at 100% throttle. The *Full headspeed* should always be under the maximum headspeed. To determine the maximum headspeed, go to the *System* tab and *Enable motor override*. Connect a lipo to the Play F4. Go back to the *Motors* tab and enable motor #1 under *Motor Override*. Then type `15` under *Throttle*. The main motor will now spool up. The actual motor RPM will be shown under *Motor #1*. Mine will go up to 48000 at 4.1V - without rotors. 
-
-The motor has an 8T pinion, the main gear is 64T, so 8 turns of the main motor will result in 1 turn of the rotor head. The theoretical maximum headspeed is 48000/8 = 6000 RPM. Since we need some room for the governor and some voltage drop, let's say the practical maximum headspeed is 4500 RPM. 
-
 # Configure the Servos
 
 Servo 1 is connected to RX1, servo 2 to LED_STRIP and servo 3 to TX2. Paste this in the CLI:
@@ -115,7 +109,7 @@ This was the result.
 
 This is also a good moment to set 0deg collective. Set all angles to 0deg, attach rotor blades, fold them both backwards and adjust linkages till swash is level and collective is 0deg.
 
-# Configuring the Mixer
+# Configure the Mixer
 
 The K110 has a main and a tail motor and uses a [120deg 3-servo CP swash](https://github.com/rotorflight/rotorflight/wiki/CLI-Mixer-Setup#120deg-3-servo-cp-swash). Go to the *Mixer* tab and configure the rotors like this:
 
@@ -129,13 +123,13 @@ Now [calibrate the mixer](https://github.com/rotorflight/rotorflight/wiki/Mixer#
 
 Go to the *Modes* tab. Click on *Add Range* under *ARM* and configure a switch on your transmitter for arming. Click on *Save*. Note that the helicopter will *only* arm when throttle is 0%. Disconnect the USB cable and connect a lipo. Set throttle to 0% and arm the helicopter. Increase throttle. The heli should now spool up. Quickly switch it off since it isn't fully configured yet - especially when rotor blades are attached.
 
-Also add a *Rescue* mode. It will level the heli to the nearest orientation -be it normal or inverted- and will then apply collective. Click on *Add Range* and configure a switch on your transmitter for rescue. I like to use a momentary switch for rescue. Click on *Save*. You can specify the amount of collective to be used when engaging *Rescue* mode with `set rescue_collective`. I used a value of 600. 
+Also add a *Rescue* mode. It will level the heli to the nearest orientation -be it normal or inverted- and will then apply collective. Click on *Add Range* and configure a switch on your transmitter for rescue. I like to use a momentary switch for rescue. Click on *Save*. You can specify the amount of collective to be used when engaging *Rescue* mode in the *Profile* tab. 
 
 ![Modes](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/modes.png)
 
 # Configure RPM filters
 
-The [RPM filter](RPM-filter) is a feature in the gyro filtering framework that uses the motor RPM information to identify and filter out vibrations that are coming from the rotating parts in a helicopter, i.e. motor, main rotor, tail rotor. 
+Rotorflight can filter out vibrations coming from the main and tail rotor. For this to work, the FC needs to know how fast the motor is running and how many motor turns result in a rotor turn. Bidirectional DSHOT does provide motor RPM, but other techniques are also possible. See the [RPM filter](RPM-filter) page for more information.
 
 ![Gyro RPM Notch Filters](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/rpm-notch-filters.png)
 
@@ -185,7 +179,20 @@ I-term rotation can be used as some form of pirouette compensation. It works qui
 
 Rescue will turn your heli upright if inverted, level it and apply positive collective. The *Initial Climb Collective Boost* will be added to *Rescue Climb Collective* for the duration of *Initial Climb Duration*.
 
-![k110 controller](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/rescue-settings.png)
+![rescue settings](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/rescue-settings.png)
+
+### Governor settings
+
+The governor settings are pretty much the default settings, except for *Full headspeed*.
+
+![governor settings](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/governor-settings.png)
+
+#### Determine the maximum headspeed
+
+Each profile can have its own *Full headspeed*, i.e. the headspeed at 100% throttle. The *Full headspeed* should always be under the maximum headspeed. To determine the maximum headspeed, go to the *System* tab and *Enable motor override*. Connect a lipo to the Play F4. Go back to the *Motors* tab and enable motor #1 under *Motor Override*. Then type `15` under *Throttle*. The main motor will now spool up. The actual motor RPM will be shown under *Motor #1*. Mine will go up to 48000 at 4.1V - without rotors. 
+
+The motor has an 8T pinion, the main gear is 64T, so 8 turns of the main motor will result in 1 turn of the rotor head. The theoretical maximum headspeed is 48000/8 = 6000 RPM. Since we need some room for the governor and some voltage drop, let's say the practical maximum headspeed is 4500 RPM. 
+
 
 # Rates
 
