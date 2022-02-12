@@ -64,10 +64,18 @@ resource MOTOR 4 NONE
 Type `save`.
 
 # Flash Bluejay
-Now it's a good time to [flash Bluejay](Blheli_S-to-Bluejay).
+Now it's a good time to [flash Bluejay](Blheli_S-to-Bluejay). 
+
+Main motor settings
+
+![k110-bluejay-main](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/bluejay-main.png)
+
+Tail motor settings
+
+![k110-bluejay-tail](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/bluejay-tail.png)
 
 # Configure the Motors - Part II
-Go to the *Motors* tab. Select *DSHOT600* as the *ESC/Motor protocol* and enable *Bidirectional DShot*. Click *Save and Reboot*.
+Go to the *Motors* tab. Select *DSHOT300* as the *ESC/Motor protocol* and enable *Bidirectional DShot*. Click *Save and Reboot*.
 
 In the *Motors* tab you can only specify motor poles for motor #1. Go to the *CLI* tab and type `set motor_poles = 6,12,0,0` to specify the motor poles (number of magnets glued in the bell) for both main and tail motor. Type `save`. The number of poles is used to calculate the motor RPM.
 
