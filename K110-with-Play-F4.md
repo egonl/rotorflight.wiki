@@ -133,15 +133,6 @@ Also add a *Rescue* mode. It will level the heli to the nearest orientation -be 
 
 ![Modes](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/modes.png)
 
-# Configure TTA
-
-[TTA](Manual-Setup-Motors#tail-torque-assist-tta) will make your tail more locked in. I used this settings:
-
-```
-set gov_tta_gain = 50
-set gov_tta_limit = 25
-```
-
 # Configure RPM filters
 
 The [RPM filter](RPM-filter) is a feature in the gyro filtering framework that uses the motor RPM information to identify and filter out vibrations that are coming from the rotating parts in a helicopter, i.e. motor, main rotor, tail rotor. The following values were entered in the tab *Motorized tail* in the [Rotorflight RPM Filter Calculator](https://docs.google.com/spreadsheets/d/1nUFxGSgTblNafTECh5KYxpQvJMWZ4Nu-AmBK6aDAcXw):
@@ -164,19 +155,37 @@ set gyro_rpm_filter_bank_max_hz =      75,  75,  150, 150, 225, 300, 375, 450, 6
 
 Have a look at the *CPU Load*. Now type `save` and have another look. My *CPU Load* increased from around 7% to 10%.
 
-# Configure I-term Rotation
 
-I-term rotation can be used as some form of pirouette compensation. You can enable it in the *Profiles* tab:
+# Profiles
 
-![k110 controller](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/pid-controller.png)
+PIDs, yaw and rescue settings, headspeed and governor settings can be entered in the *Profiles* tab. You can have up to 6 profiles.
 
-# PIDs and Rates
-
-PIDs and especially rates are very personal. PIDs can be entered in the *Profiles* tab. I used these PID values, which I found after tuning.
+### PIDs
+I used these PID values, which I found after tuning.
 
 ![k110 PIDs](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/pids.png)
 
-Rates can be specified in the *Rates* tab. I like a relatively fast yaw. You can set expo either on your transmitter or in the FC. Setting expo in the FC increases resolution around mid stick.
+### I-term Rotation
+
+I-term rotation can be used as some form of pirouette compensation. It works quite good.
+
+![k110 controller](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/pid-controller.png)
+
+### Yaw settings
+
+[TTA](https://github.com/rotorflight/rotorflight/wiki/Manual-Setup-Motors#tail-torque-assist-tta) will make your tail more locked in by using main motor torque to assist the motor driven tail.
+
+![k110 controller](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/yaw-settings.png)
+
+### Rescue
+
+Rescue will turn your heli upright if inverted, level it and apply positive collective. The *Initial Climb Collective Boost* will be added to *Rescue Climb Collective* for the duration of *Initial Climb Duration*.
+
+![k110 controller](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/rescue-settings.png)
+
+# Rates
+
+Rates are very personal and can be specified in the *Rates* tab. I like a relatively fast yaw. You can set expo either on your transmitter or in the FC. Setting expo in the FC increases resolution around mid stick.
 
 ![k110 rates](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/rates.png)
 
