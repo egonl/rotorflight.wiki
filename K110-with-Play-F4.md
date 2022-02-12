@@ -135,7 +135,11 @@ Also add a *Rescue* mode. It will level the heli to the nearest orientation -be 
 
 # Configure RPM filters
 
-The [RPM filter](RPM-filter) is a feature in the gyro filtering framework that uses the motor RPM information to identify and filter out vibrations that are coming from the rotating parts in a helicopter, i.e. motor, main rotor, tail rotor. The following values were entered in the tab *Motorized tail* in the [Rotorflight RPM Filter Calculator](https://docs.google.com/spreadsheets/d/1nUFxGSgTblNafTECh5KYxpQvJMWZ4Nu-AmBK6aDAcXw):
+The [RPM filter](RPM-filter) is a feature in the gyro filtering framework that uses the motor RPM information to identify and filter out vibrations that are coming from the rotating parts in a helicopter, i.e. motor, main rotor, tail rotor. 
+
+![Gyro RPM Notch Filters](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/rpm-notch-filters.png)
+
+<!--The following values were entered in the tab *Motorized tail* in the [Rotorflight RPM Filter Calculator](https://docs.google.com/spreadsheets/d/1nUFxGSgTblNafTECh5KYxpQvJMWZ4Nu-AmBK6aDAcXw):
 - *Main gear*: 64
 - *Pinion*: 8
 - *Max headspeed*: 4500
@@ -154,7 +158,7 @@ set gyro_rpm_filter_bank_max_hz =      75,  75,  150, 150, 225, 300, 375, 450, 6
 ```
 
 Have a look at the *CPU Load*. Now type `save` and have another look. My *CPU Load* increased from around 7% to 10%.
-
+-->
 
 # Profiles
 
