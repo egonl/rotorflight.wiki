@@ -121,7 +121,7 @@ This is also a good moment to set 0deg collective. Set all angles to 0deg, attac
 
 # Configuring the Mixer
 
-The K110 has a main and a tail motor and uses a [120deg 3-servo CP swash](Mixers-for-different-swashplate-types#120deg-3-servo-cp-swash). Go to the *CLI* tab and paste this, then `save`.
+The K110 has a main and a tail motor and uses a [120deg 3-servo CP swash](CLI-Mixer-Setup#mixer-rules-and-swashplate-setup). Go to the *CLI* tab and paste this, then `save`.
  
 ```
 # mixer input
