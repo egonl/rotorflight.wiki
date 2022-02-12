@@ -83,11 +83,7 @@ To calculate the *motor RPM*, the FC has to know how many poles (magnets) each m
 
 ![k110-motor-setup](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/motor-settings.png)
 
-Also set *Governor Mode* to *MODE2* and click *Save and Reboot*.
-
-Now go to the *Mixer* tab and configure the rotors like this:
-
-![k110-motor-setup](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/rotor-settings.png)
+Set *Governor Mode* to *MODE2* and click *Save and Reboot*.
 
 # Determine the maximum headspeed
 
@@ -121,36 +117,13 @@ This is also a good moment to set 0deg collective. Set all angles to 0deg, attac
 
 # Configuring the Mixer
 
-The K110 has a main and a tail motor and uses a [120deg 3-servo CP swash](CLI-Mixer-Setup#mixer-rules-and-swashplate-setup). Go to the *CLI* tab and paste this, then `save`.
- 
-```
-# mixer input
-mixer input SR -1000 1000 1000
-mixer input SP -1000 1000 1000
-mixer input SC -1000 1000 1000
-mixer input SY -1000 1000 1000
-mixer input ST 0 1000 1000
+The K110 has a main and a tail motor and uses a [120deg 3-servo CP swash](https://github.com/rotorflight/rotorflight/wiki/CLI-Mixer-Setup#120deg-3-servo-cp-swash). Go to the *Mixer* tab and configure the rotors like this:
 
-# mixer rule
-mixer rule 0 add SC S1 500 0 
-mixer rule 1 add SC S2 500 0 
-mixer rule 2 add SC S3 500 0 
-mixer rule 3 add SR S2 866 0 
-mixer rule 4 add SR S3 -866 0 
-mixer rule 5 add SP S1 -1000 0 
-mixer rule 6 add SP S2 500 0 
-mixer rule 7 add SP S3 500 0 
-mixer rule 8 set ST M1 1000 0 
-mixer rule 9 set SY M2 1000 0 
-```
+![k110-motor-setup](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/rotor-settings.png)
 
-Now [calibrate the mixer](Manual-Setup-Mixer-Calibration). Since the swash plate was binding to the main shaft I reduced *Min* and *Max* SR and SP as well. I ended up with:
+Now [calibrate the mixer](https://github.com/rotorflight/rotorflight/wiki/Mixer#mixer-calibration). Since the swash plate was binding to the main shaft I reduced *Min* and *Max* SR and SP as well. I ended up with:
 
-```
-mixer input SR -900 900 730
-mixer input SP -900 900 730
-mixer input SC -1000 1000 800
-```
+![k110-motor-setup](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/mixer-control-inputs.png)
 
 # Add Modes
 
