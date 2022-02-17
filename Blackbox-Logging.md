@@ -26,4 +26,6 @@ After you've connected OpenLog/OpenLager, you should configure your helicopter f
 - Now you can assign a transmitter switch for logging under the _Modes_ tab. Find the _Blackbox_ mode and assign a range. You can choose a very broad range in order to log always. Click _Save_.
 - Configure what to log in the _Blackbox_ tab. Select _Serial Port_ as your _Blackbox logging device_ and a log rate of _500 Hz_ for OpenLog or _2 kHz_ for OpenLager. Under _Blackbox  debug mode_ you can specify what should be logged. There are a lot of choices, but you can select _GYRO_SCALED_ for PID tuning, _GOVERNOR_ for analyzing the governor or _CYCLETIME_ if you're interested in CPU time. Click _Save and Reboot_.
 
-When logging mode is active and `blackbox_mode` is set to `NORMAL`, logging will start when you arm your helicopter. To test your blackbox device, set `blackbox_mode` to `ALWAYS`. The log files can be read with the [Rotorflight Blackbox Explorer](/rotorflight/rotorflight-blackbox).
+When logging mode is active and `blackbox_mode` is set to `NORMAL`, logging will start when you arm your helicopter. You can set `blackbox_mode` to `ALWAYS` for testing purposes, but be aware that you won't see log files unless the FC is rebooted (using LUA or the Configurator).
+
+The log files can be read with the [Rotorflight Blackbox Explorer](/rotorflight/rotorflight-blackbox).
