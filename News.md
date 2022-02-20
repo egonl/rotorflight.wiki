@@ -1,3 +1,45 @@
+## Rotorflight snapshot 20220220 is ready
+
+**NOTE!** The Configurator can download the firmware automatically - no need to download it separately!
+
+**NOTE!** The Configurator now has all Rotorflight features available in the GUI!
+
+- The Configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
+
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+
+Changes to the firmware:
+
+- BLHeliSuite passthrough fixed
+- Fix for ground handling with Governor OFF
+- I-term relax defaults to RPY instead of RP
+- Filtered motor RPM reported in MSP_MOTOR_TELEMETRY
+- Support for Bi-directional motorised tail (for testing)
+- Motor control code refactored for bi-dir motors
+
+Changes to the Configurator:
+
+- MSP messages fixed for BLHeliSuite passthrough
+- Mixer tail range changed from 24deg to 100%
+- Fix for unconfigured mixer showing up as "custom"
+- RPM from frequency sensor shown on Motor Info
+- Governor settings correctly initialised
+- More reasonable Rates defaults
+- More help messages
+- Translations (locales) cleaned up
+
+Changes to the Blackbox:
+
+- Window title shows log filename
+
+Changes to the LUA Scripts:
+
+- MSP messages fixed for BLHeliSuite passthrough
+
+***
+
 ## Rotorflight snapshot 20220207 is ready
 
 **NOTE!** The Configurator can download the firmware automatically - no need to download it separately!
